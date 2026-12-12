@@ -191,17 +191,99 @@ The `experiments/` directory documents a rigorous, multi-phase empirical audit a
 
 ---
 
-## 9. Key Empirical Findings
+## 9. Empirical Metrics, Graphs & Section 5.3 Ablation Study
 
-From `experiments/phase6_manuscript_preparation/abstract.md`:
+All metrics, graphs, and statistical proofs below are computed directly from the audited experimental artifacts in `experiments/`.
 
-- **Cohort Reconstruction:** 32,018 radiographs across four public repositories (`Train`: 21,676; `Val`: 4,672; `Internal Test`: 4,828; `Quarantined External`: 842).
-- **Internal Classification Parity:** On the internal test set ($N=4,828$, 3 seeds), **Swin-Tiny** achieved $80.42\% \pm 0.80\%$ Macro-F1 vs **DenseNet121** $79.72\% \pm 0.52\%$ (difference $+0.70\%$, $95\%\text{ CI } [-2.46\%, +3.86\%]$, $p = 0.4402$ — not statistically significant), while DenseNet121 uses $4\times$ fewer parameters (6.96M vs 27.52M).
-- **Visual Retrieval (CBIR):** **DenseNet121** significantly outperformed Swin-Tiny on 600 test queries against 6,000 gallery images (**Precision@1:** $69.17\%$ vs $61.67\%$, $+7.50\%$, $95\%\text{ CI } [+3.83\%, +11.17\%]$, $p = 0.0008$).
-- **Medical Literature Retrieval:** Lexical **BM25** outperformed dense **MiniLM** on exact clinical headings (**mAP:** $0.9361$ vs $0.8524$, $p = 0.0408$).
-- **Evidence-Constrained RAG:** Reduced unsupported atomic claims to $13.04\%$ across 157 propositions with $66.67\%$ abstention on unanswerable queries, though upstream classification errors unconditionally propagate into generated reports.
-- **Explainability Limits:** Grad-CAM pointing-game hit rates against 942 radiologist-annotated RSNA pneumonia bounding boxes were only $26.11\%$ (Swin-Tiny) and $22.19\%$ (DenseNet121), with $>73\%$ of peak activations falling outside annotated pathology regions.
-- **External Validation Collapse:** On the locked external cohort ($N=842$), accuracy collapsed to **$38.12\%$** (Swin-Tiny) and **$30.64\%$** (DenseNet121) (Macro-F1: $32.64\%$ and $26.04\%$) due to unmodeled domain shift, pediatric anatomical divergence, and demographic-source confounding.
+### 9.1 Vision Classification & External Domain-Shift Drop
+> **Proof Artifacts:** [`architecture_comparison_reconciliation.csv`](experiments/phase5_1_1_final_numerical_reconciliation/tables/architecture_comparison_reconciliation.csv) | [`internal_vs_external_comparison.csv`](experiments/phase4_external_validation/metrics/internal_vs_external_comparison.csv)
+
+- **Internal Test Cohort ($N = 4,828$, 3 seeds):**
+  - **Swin-Tiny:** $80.42\% \pm 0.80\%$ Macro-F1 ($80.53\% \pm 1.01\%$ Accuracy)
+  - **DenseNet121:** $79.72\% \pm 0.52\%$ Macro-F1 ($80.24\% \pm 0.54\%$ Accuracy)
+  - **EfficientNet-B0:** $77.43\% \pm 0.56\%$ Macro-F1 ($77.98\% \pm 0.73\%$ Accuracy)
+  - **ResNet50:** $76.60\% \pm 1.44\%$ Macro-F1 ($76.52\% \pm 1.01\%$ Accuracy)
+  - *Swin-Tiny vs. DenseNet121 cross-seed difference:* $+0.70\%$ Macro-F1 ($95\%\text{ CI } [-2.46\%, +3.86\%]$, paired Student's $t$ $p = 0.4404$ — **not statistically significant**), while DenseNet121 uses $4\times$ fewer parameters (6.96M vs. 27.52M).
+- **Locked External Validation ($N = 842$) Performance Collapse:**
+
+| Model | Metric | Internal ($N=4,828$) | External ($N=842$) | Absolute Drop | Relative Change |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **Swin-Tiny** | Overall Accuracy | 81.61% | 38.12% | -43.48% | -53.28% |
+| **Swin-Tiny** | Macro-F1 | 81.01% | 32.64% | -48.36% | -59.70% |
+| **Swin-Tiny** | COVID-19 F1 | 94.75% | 8.02% | -86.73% | -91.54% |
+| **DenseNet121** | Overall Accuracy | 79.93% | 30.64% | -49.29% | -61.66% |
+| **DenseNet121** | Macro-F1 | 80.17% | 26.04% | -54.13% | -67.52% |
+| **DenseNet121** | COVID-19 F1 | 96.20% | 7.94% | -88.26% | -91.75% |
+
+---
+
+### 9.2 Localization Metrics (Grad-CAM vs. Radiologist Bounding Boxes)
+> **Proof Artifacts:** [`localization_recomputed_metrics.csv`](experiments/phase3_1_corrective_audit/localization_recomputed_metrics.csv) | [`localization_summary_metrics.json`](experiments/phase3_explainability/results/localization/localization_summary_metrics.json)  
+> **Evaluation Cohort:** $942$ RSNA pneumonia patients ($1,513$ radiologist-annotated bounding boxes).
+
+![Grad-CAM Localization Metrics](docs/figures/localization_metrics.png)
+
+| Localization Metric | Swin-Tiny Mean (95% CI) | DenseNet121 Mean (95% CI) | Difference (Swin − DenseNet) |
+| :--- | :---: | :---: | :---: |
+| **Pointing-Game Hit Rate** | **26.11%** (23.14% – 29.09%) | 22.19% (19.53% – 24.84%) | +3.93% (+0.11% – +7.54%) |
+| **Energy Mass Inside Box** | 14.23% (13.56% – 14.95%) | **21.51%** (20.56% – 22.51%) | -7.28% (-7.77% – -6.81%) |
+| **BBox Overlap IoU@0.5** | 13.56% (12.83% – 14.28%) | **18.82%** (18.01% – 19.66%) | -5.26% (-6.06% – -4.47%) |
+| **BBox Overlap Dice@0.5** | 22.32% (21.25% – 23.40%) | **29.65%** (28.51% – 30.82%) | -7.33% (-8.42% – -6.23%) |
+
+*Note:* Both models pass the Adebayo parameter-randomization sanity check ($\rho$ drops from $1.0 \to 0.049$), yet $>73\%$ of peak Grad-CAM activations fall outside radiologist bounding boxes, making Grad-CAM illustrative rather than causally diagnostic.
+
+---
+
+### 9.3 Retrieval Metrics (Visual CBIR & Medical Document RAG)
+> **Proof Artifacts:** [`visual_retrieval_ablation_results.csv`](experiments/phase5_ablation_statistical_analysis/visual_retrieval_ablation_results.csv) | [`medical_retrieval_ablation_results.csv`](experiments/phase5_ablation_statistical_analysis/medical_retrieval_ablation_results.csv)
+
+![Retrieval Metrics](docs/figures/retrieval_metrics.png)
+
+#### A. Visual Radiograph Retrieval (CBIR — 600 Queries vs. 6,000 Gallery Images)
+| Approach | Dim | P@1 | P@3 | P@5 | P@10 | R@1 | R@5 | R@10 | MRR | nDCG@10 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Frozen DenseNet121** | 1024-D | **69.17%** | 64.22% | **61.50%** | 58.22% | **0.035%** | **0.154%** | 0.291% | **0.7938** | **0.6027** |
+| **Frozen Swin-Tiny** | 768-D | 61.67% | **64.28%** | 60.30% | **59.20%** | 0.031% | 0.151% | **0.296%** | 0.7376 | 0.6017 |
+| **Spatial Baseline** | 256-D | 33.50% | 33.72% | 33.60% | 33.45% | 0.017% | 0.084% | 0.167% | 0.3525 | 0.3352 |
+
+*Statistical Proof:* DenseNet121 outperforms Swin-Tiny in Precision@1 by $+7.50\%$ ($95\%\text{ CI } [+3.83\%, +11.17\%]$, $p = 0.0008$).
+
+#### B. Medical Document Retrieval ($N = 24$ Clinical Queries, Deduplicated Document Ranking)
+| Approach | Latency | P@1 | P@5 | R@1 | R@3 | R@5 | R@10 | MRR | mAP | nDCG@10 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Lexical (BM25)** | **0.29 ms** | **95.83%** | **25.00%** | **81.25%** | **91.67%** | **95.83%** | **97.92%** | **0.9667** | **0.9361** | **0.9550** |
+| **Hybrid (RRF)** | 15.94 ms | 87.50% | 25.00% | 75.00% | 91.67% | 95.83% | 95.83% | 0.9181 | 0.8861 | 0.9134 |
+| **Dense (MiniLM)** | 15.61 ms | 83.33% | 24.17% | 70.83% | 89.58% | 91.67% | 95.83% | 0.8854 | 0.8524 | 0.8882 |
+
+---
+
+### 9.4 Generation Metrics (Qwen2.5-1.5B-Instruct RAG Ablation)
+> **Proof Artifacts:** [`rag_ablation_results.csv`](experiments/phase5_ablation_statistical_analysis/rag_ablation_results.csv) | [`phase5_1_rag_verification.csv`](experiments/phase5_1_independent_verification/tables/phase5_1_rag_verification.csv)  
+> **Evaluation Scope:** $30$ clinical answers; atomic claim-level audit ($N=88$ propositions in Config C, $N=69$ in Config D).
+
+![Generation RAG Metrics](docs/figures/generation_rag_metrics.png)
+
+| Configuration | Factual Consistency | Strict Groundedness | Citation Precision | Citation Completeness | Unsupported-Claim Rate | Hallucination Rate | Abstention Acc. (Unanswerable) | False Abstention |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Config A: No Retrieval (Parametric)** | 66.70% | 0.00% | 0.00% | 0.00% | 58.00% | 33.30% | 0.00% | 0.00% |
+| **Config B: Retrieval w/o Citations** | 79.20% | 75.00% | 0.00% | 0.00% | 25.00% | 16.70% | 0.00% | 0.00% |
+| **Config C: Retrieval w/ Citations** | 83.30% | 77.27% | 80.68% | 78.00% | 19.32% | 12.50% | 0.00% | 0.00% |
+| **Config D: Evidence-Constrained RAG** | **91.70%** | **85.51%** | **86.96%** | **88.50%** | **13.04%** | **2.50%** | **66.67%** | 4.17% |
+
+---
+
+### 9.5 Section 5.3 Ablation Study Design: Step-by-Step Pipeline Analysis
+> **Proof Artifacts:** [`end_to_end_component_analysis.md`](experiments/phase5_ablation_statistical_analysis/end_to_end_component_analysis.md) | [`phase5_final_report.md`](experiments/phase5_ablation_statistical_analysis/phase5_final_report.md)
+
+![Section 5.3 Pipeline Ablation & Domain Shift](docs/figures/ablation_5_3_pipeline.png)
+
+| Pipeline Stage | Added Component | Measured Capability | Measured Performance Drop / Vulnerability |
+| :--- | :--- | :--- | :--- |
+| **Step 1: Vision-Only** | `Swin-Tiny` / `DenseNet121` | **80.42%** / **79.72%** internal Macro-F1 ($N=4,828$) | Collapses to **32.64%** / **26.04%** Macro-F1 on external cohort ($N=842$) due to domain shift & pediatric divergence |
+| **Step 2: +XAI** | `ClinFusionGradCAM` | Passes Adebayo sanity check ($\rho: 1.0 \to 0.049$) | Only **26.11%** (Swin) / **22.19%** (DenseNet) pointing-game hit rate on 1,513 RSNA boxes ($>73\%$ peaks outside pathology) |
+| **Step 3: +Visual Retrieval** | `ImageRetrievalIndex` (FAISS) | **69.17%** P@1 / **0.7938** MRR (DenseNet121) | Visual similarity does not verify diagnostic correctness if query embedding is shifted; 60.7 ms full pipeline latency |
+| **Step 4: +Medical RAG** | `MedicalRAG` (BM25 / MiniLM) | **0.9361** mAP / **95.83%** P@1 (BM25) | Small curated corpus ($N=12$ docs); conditions on upstream predicted class $\hat{y}$ rather than ground truth |
+| **Step 5: Full System** | `Qwen2.5-1.5B-Instruct` (Config D) | **91.70%** factual consistency, **2.50%** hallucination, **13.04%** unsupported claims | **Cascading Error Vulnerability:** $P(\text{False Report} \mid \text{Classifier Error}) = 1.00$ ($888/4,828$ internal errors propagate 100% into fluent cited reports) |
 
 ---
 
