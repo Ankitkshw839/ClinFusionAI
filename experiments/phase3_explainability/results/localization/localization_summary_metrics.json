@@ -1,0 +1,16 @@
+{
+  "num_patients_evaluated": 942,
+  "total_bounding_boxes": 1513,
+  "swin_tiny": {
+    "pointing_game_accuracy": 0.2611464968152866,
+    "mean_energy_inside_box": 0.1422500665918009,
+    "mean_iou_50": 0.13557076774098165,
+    "mean_dice_50": 0.2231753479018665
+  },
+  "densenet121": {
+    "pointing_game_accuracy": 0.2218683651804671,
+    "mean_energy_inside_box": 0.2150710432184842,
+    "mean_iou_50": 0.1882104212244787,
+    "mean_dice_50": 0.29648610567497446
+  }
+}

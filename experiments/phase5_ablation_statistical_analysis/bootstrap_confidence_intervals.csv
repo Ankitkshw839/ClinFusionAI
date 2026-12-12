@@ -1,0 +1,17 @@
+family,comparison,metric,sample_size,point_estimate,ci_lower_2.5%,ci_upper_97.5%,bootstrap_iterations,significant_at_05
+Classifier Architectures,Swin-Tiny vs DenseNet121,macro_f1,4828,0.008369819779425525,-0.00037171680064166377,0.0173846716481806,2500,False
+Classifier Architectures,Swin-Tiny vs ResNet50,macro_f1,4828,0.03175732555271393,0.02170475768882741,0.04183864333976455,2500,True
+Classifier Architectures,Swin-Tiny vs EfficientNet-B0,macro_f1,4828,0.04222114808718058,0.03162545105272979,0.0535572166228034,2500,True
+Classifier Architectures,DenseNet121 vs ResNet50,macro_f1,4828,0.02338750577328841,0.014523251957472588,0.03267829077386304,2500,True
+Classifier Architectures,DenseNet121 vs EfficientNet-B0,macro_f1,4828,0.03385132830775506,0.023034081015847883,0.04552064821272695,2500,True
+Classifier Architectures,ResNet50 vs EfficientNet-B0,macro_f1,4828,0.010463822534466649,-0.0005119505546734792,0.02231846040654978,2500,False
+Visual Radiograph Retrieval,DenseNet121 vs Swin-Tiny,precision@1,600,0.0749999999999999,0.0383333333333333,0.1116666666666666,2500,True
+Medical Document Retrieval,BM25 vs MiniLM,map,24,0.0836805555555555,0.0027777777777777,0.1784722222222222,2500,True
+Medical Document Retrieval,BM25 vs MiniLM,ndcg10,24,0.0667565092003463,0.0069099159884725,0.1376966474281821,2500,True
+Medical Document Retrieval,BM25 vs MiniLM,recall5,24,0.0416666666666666,0.0,0.125,2500,False
+Medical Document Retrieval,BM25 vs Hybrid RRF,map,24,0.05,-0.0131944444444444,0.1229166666666666,2500,False
+Medical Document Retrieval,BM25 vs Hybrid RRF,ndcg10,24,0.0415879426415666,-0.0028906618172263,0.0958353091093208,2500,False
+Medical Document Retrieval,BM25 vs Hybrid RRF,recall5,24,0.0,0.0,0.0,2500,False
+Medical Document Retrieval,Hybrid RRF vs MiniLM,map,24,0.0336805555555555,-0.0031249999999999,0.0852690972222223,2500,False
+Medical Document Retrieval,Hybrid RRF vs MiniLM,ndcg10,24,0.0251685665587796,-0.0012231071502807,0.0634673179757986,2500,False
+Medical Document Retrieval,Hybrid RRF vs MiniLM,recall5,24,0.0416666666666666,0.0,0.125,2500,False

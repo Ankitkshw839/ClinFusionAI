@@ -1,0 +1,2 @@
+comparison,swin_correct_dn_wrong,dn_correct_swin_wrong,mcnemar_chi2,mcnemar_p_value,macro_f1_diff_mean,bootstrap_95_ci_lower,bootstrap_95_ci_upper,ci_spans_zero,empirical_bootstrap_p_value
+Swin-Tiny (E08) vs DenseNet121 (DN121_S456),307,226,12.0075,5.2987e-04,0.00824,-0.00061,0.01778,True,0.0700

@@ -1,0 +1,19 @@
+model_a,model_b,seed,mean_macro_f1_diff,ci_lower_95,ci_upper_95,ci_spans_zero,empirical_p_value,p_value_formatted
+swin_tiny,resnet50,42,0.03789,0.02696,0.04875,False,0.0,< 0.001
+swin_tiny,resnet50,123,0.032,0.02147,0.04302,False,0.0,< 0.001
+swin_tiny,resnet50,456,0.04531,0.03268,0.05717,False,0.0,< 0.001
+swin_tiny,densenet121,42,0.00907,-0.00145,0.01923,True,0.072,0.0720
+swin_tiny,densenet121,123,0.01858,0.00901,0.02812,False,0.0,< 0.001
+swin_tiny,densenet121,456,-0.00667,-0.01633,0.00313,True,0.196,0.1960
+swin_tiny,efficientnet_b0,42,0.03005,0.01902,0.04084,False,0.0,< 0.001
+swin_tiny,efficientnet_b0,123,0.04216,0.03108,0.05326,False,0.0,< 0.001
+swin_tiny,efficientnet_b0,456,0.01756,0.0063,0.02807,False,0.002,0.0020
+densenet121,resnet50,42,0.02882,0.01928,0.03853,False,0.0,< 0.001
+densenet121,resnet50,123,0.01342,0.00425,0.02289,False,0.006,0.0060
+densenet121,resnet50,456,0.05198,0.04054,0.0627,False,0.0,< 0.001
+densenet121,efficientnet_b0,42,0.02098,0.00964,0.03229,False,0.0,< 0.001
+densenet121,efficientnet_b0,123,0.02358,0.01307,0.03522,False,0.0,< 0.001
+densenet121,efficientnet_b0,456,0.02423,0.01388,0.0355,False,0.0,< 0.001
+efficientnet_b0,resnet50,42,0.00784,-0.00439,0.0191,True,0.204,0.2040
+efficientnet_b0,resnet50,123,-0.01016,-0.02179,0.00139,True,0.09,0.0900
+efficientnet_b0,resnet50,456,0.02775,0.01503,0.03975,False,0.0,< 0.001

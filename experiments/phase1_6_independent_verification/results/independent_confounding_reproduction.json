@@ -1,0 +1,14 @@
+{
+  "cramers_v_dev": 0.6914476490262603,
+  "chi2_dev": 29814.569662710026,
+  "dof_dev": 6,
+  "p_dev": 0.0,
+  "cramers_v_full": 0.6913555536066673,
+  "metadata_source_accuracy": 0.9774233637116818,
+  "resnet18_source_accuracy": 0.9484425349087003,
+  "swin_silhouette_disease": 0.01622093841433525,
+  "swin_silhouette_source": -0.0012295772321522236,
+  "pca_var_pc1": 0.10504571348428726,
+  "pca_var_pc2": 0.05500046908855438,
+  "reproduction_verdict": "VERIFIED"
+}

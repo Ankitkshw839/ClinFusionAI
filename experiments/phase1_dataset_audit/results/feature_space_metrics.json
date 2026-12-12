@@ -1,0 +1,12 @@
+{
+    "model_architecture": "swin_tiny_patch4_window7_224",
+    "sample_size": 750,
+    "embedding_dimensions": 768,
+    "pca_explained_variance_ratio": [
+        0.7992268204689026,
+        0.07637476176023483
+    ],
+    "silhouette_score_disease_grouping": 0.3155882656574249,
+    "silhouette_score_source_grouping": 0.6764490008354187,
+    "interpretative_finding": "High clustering alignment between COVID-19 disease and COVID-19 dataset origin confirms severe feature-space confounding in the trained Swin-Tiny model."
+}

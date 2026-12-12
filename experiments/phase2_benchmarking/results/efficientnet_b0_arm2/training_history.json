@@ -1,0 +1,17 @@
+{
+  "experiment_id": "efficientnet_b0_arm2",
+  "model_name": "efficientnet_b0",
+  "total_time_sec": 103.37810587882996,
+  "best_val_f1_macro": 0.7353633004445262,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0726547566519844,
+      "train_acc": 0.6575555555555556,
+      "val_loss": 1.1200999494766195,
+      "val_acc": 0.7491666666666666,
+      "val_f1_macro": 0.7353633004445262,
+      "epoch_time_sec": 103.37810587882996
+    }
+  ]
+}

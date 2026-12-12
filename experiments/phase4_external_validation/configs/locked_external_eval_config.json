@@ -1,0 +1,67 @@
+{
+  "phase": "Phase 4 — Locked External Validation",
+  "execution_timestamp": "2026-11-20T11:45:00Z",
+  "hardware": {
+    "device": "cuda",
+    "gpu_model": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_gb": 8.0,
+    "framework": "PyTorch 2.5.1+cu121",
+    "cuda_version": "12.1"
+  },
+  "dataset": {
+    "split_name": "external_test",
+    "manifest_path": "D:\\ClinFusionAI\\experiments\\phase1_5_dataset_reconstruction\\manifests\\external_test_manifest.csv",
+    "manifest_sha256": "1e3c4e315d6e19e68cf32a54d9b3501df54466ffaf2394627e1003b29dfe5acf",
+    "cohort_size": 842,
+    "source_breakdown": {
+      "Hawking32/Sethy": 842,
+      "underlying_kermany_pediatric": 809,
+      "underlying_sethy_sirm_covid": 33
+    }
+  },
+  "preprocessing": {
+    "pipeline": "Arm 2 Canonical",
+    "input_channels": 3,
+    "target_resolution": [224, 224],
+    "interpolation": "bicubic",
+    "aspect_preserving_letterbox": true,
+    "normalization": {
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "clahe_enabled": false
+  },
+  "class_mappings": {
+    "0": "Normal",
+    "1": "Non-COVID Pneumonia",
+    "2": "COVID-19"
+  },
+  "models": {
+    "primary": {
+      "name": "Swin-Tiny",
+      "architecture": "swin_tiny_patch4_window7_224",
+      "experiment": "E08",
+      "seed": 123,
+      "checkpoint": "D:\\ClinFusionAI\\experiments\\phase2_2_corrective_training\\checkpoints\\swin_tiny\\arm2_seed123\\best_model.pth",
+      "sha256": "de6d50554dc8f51d3e3f5b33d22814e68f52dce6be12b42ba8c13850e332a946",
+      "validation_calibration_temperature": 1.2687538862228394
+    },
+    "reference": {
+      "name": "DenseNet121",
+      "architecture": "densenet121",
+      "experiment": "DN121_S456",
+      "seed": 456,
+      "checkpoint": "D:\\ClinFusionAI\\experiments\\phase2_3_four_model_baselines\\checkpoints\\densenet121\\arm2_seed456\\best_model.pt",
+      "sha256": "56051862dfbccd9b82cba4ffde7b7f483baf44da10b24c7c2f3f75e8477e22a4",
+      "validation_calibration_temperature": 1.1301144361495972
+    }
+  },
+  "evaluation_protocol": {
+    "locked_inference_pass": true,
+    "allow_threshold_tuning": false,
+    "allow_post_hoc_temperature_fitting_on_external": false,
+    "batch_size": 32,
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 42
+  }
+}

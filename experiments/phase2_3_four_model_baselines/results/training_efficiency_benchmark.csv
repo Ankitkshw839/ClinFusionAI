@@ -1,0 +1,5 @@
+Architecture,Parameters (M),Total Training Time Mean (s),Total Training Time SD (s),Total Training Time (min),Epoch Time Mean (s),Epoch Time SD (s),Initial Train Loss (Epoch 1),Final Train Loss (Epoch 5),Initial Val Macro-F1 (%),Best Val Macro-F1 (%),Best Val Macro-F1 SD (%),Final Val Macro-F1 (%)
+Swin-Tiny,27.52,690.4,95.7,11.51,137.9,33.7,0.6134,0.2483,73.92,82.65,1.04,81.96
+DenseNet121,6.96,443.1,69.0,7.39,88.6,16.6,0.6871,0.2713,78.49,81.11,0.64,80.03
+ResNet50,23.51,428.3,62.2,7.14,85.6,15.0,1.0108,0.4139,71.66,79.35,0.49,79.13
+EfficientNet-B0,4.01,454.1,67.2,7.57,90.8,23.1,1.4728,0.3354,75.99,78.85,0.98,78.4

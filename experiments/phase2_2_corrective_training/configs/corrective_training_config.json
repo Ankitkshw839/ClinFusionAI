@@ -1,0 +1,30 @@
+{
+  "phase": "2.2",
+  "project_name": "ClinFusion AI Phase 2.2 Corrective Training",
+  "experiment_matrix": {
+    "architectures": ["efficientnet_b0", "swin_tiny"],
+    "preprocessing_arms": ["arm2", "arm4"],
+    "seeds": [42, 123, 456]
+  },
+  "training": {
+    "epochs": 5,
+    "batch_size": 32,
+    "learning_rate": 1e-4,
+    "weight_decay": 1e-2,
+    "lr_scheduler": "cosine_annealing",
+    "checkpoint_metric": "val_f1_macro",
+    "class_weights": "balanced",
+    "mixed_precision": true,
+    "subsample_train": 4500,
+    "subsample_val": 1200
+  },
+  "evaluation": {
+    "test_population_sub": 1200,
+    "test_population_full": 4828,
+    "source_breakdown": true
+  },
+  "quarantine_guards": {
+    "external_test_isolation": true,
+    "forbid_external_test_access": true
+  }
+}

@@ -1,0 +1,19 @@
+model,true_class,predicted_class,count
+Swin-Tiny,Normal,Normal,43
+Swin-Tiny,Normal,Non-COVID Pneumonia,8
+Swin-Tiny,Normal,COVID-19,253
+Swin-Tiny,Non-COVID Pneumonia,Normal,8
+Swin-Tiny,Non-COVID Pneumonia,Non-COVID Pneumonia,256
+Swin-Tiny,Non-COVID Pneumonia,COVID-19,241
+Swin-Tiny,COVID-19,Normal,3
+Swin-Tiny,COVID-19,Non-COVID Pneumonia,8
+Swin-Tiny,COVID-19,COVID-19,22
+DenseNet121,Normal,Normal,35
+DenseNet121,Normal,Non-COVID Pneumonia,91
+DenseNet121,Normal,COVID-19,178
+DenseNet121,Non-COVID Pneumonia,Normal,6
+DenseNet121,Non-COVID Pneumonia,Non-COVID Pneumonia,202
+DenseNet121,Non-COVID Pneumonia,COVID-19,297
+DenseNet121,COVID-19,Normal,4
+DenseNet121,COVID-19,Non-COVID Pneumonia,8
+DenseNet121,COVID-19,COVID-19,21

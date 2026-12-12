@@ -1,0 +1,92 @@
+[
+  {
+    "case_id": "EXT-NML-001",
+    "label": "Normal",
+    "description": "Healthy adult male, 42 years. No cardiopulmonary abnormalities. CTR 0.43. Clear costophrenic angles.",
+    "source_study": "MIMIC-CXR Large Radiology Dataset",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "institution": "Beth Israel Deaconess Medical Center, Boston, USA",
+    "year": 2019,
+    "similarity_basis": "Normal lung parenchyma, symmetric aeration, no consolidation"
+  },
+  {
+    "case_id": "EXT-NML-002",
+    "label": "Normal",
+    "description": "Female, 35 years. PA and lateral views both clear. No pleural effusion. Normal mediastinal contour.",
+    "source_study": "CheXpert: A Large Chest Radiograph Dataset",
+    "source_url": "https://stanfordmlgroup.github.io/competitions/chexpert/",
+    "institution": "Stanford University Medical Center, USA",
+    "year": 2019,
+    "similarity_basis": "Normal hilar shadows, clear lung fields"
+  },
+  {
+    "case_id": "EXT-NML-003",
+    "label": "Normal",
+    "description": "Male, 28 years. Pre-employment screening. Normal cardiac size, no infiltrates, no masses.",
+    "source_study": "NIH ChestX-ray14 Dataset",
+    "source_url": "https://nihcc.app.box.com/v/ChestXray-NIHCC",
+    "institution": "National Institutes of Health Clinical Center, USA",
+    "year": 2017,
+    "similarity_basis": "Clear bilateral lung fields, no pathological findings"
+  },
+  {
+    "case_id": "EXT-PNE-001",
+    "label": "Pneumonia",
+    "description": "Male, 64 years. Right lower lobe consolidation with air bronchograms. Fever 38.9°C. Streptococcus pneumoniae confirmed.",
+    "source_study": "RSNA Pneumonia Detection Challenge Dataset",
+    "source_url": "https://www.rsna.org/rsnai/ai-image-challenge/rsna-pneumonia-detection-challenge-2018",
+    "institution": "Radiological Society of North America",
+    "year": 2018,
+    "similarity_basis": "Lobar consolidation, air bronchograms, basal predominance"
+  },
+  {
+    "case_id": "EXT-PNE-002",
+    "label": "Pneumonia",
+    "description": "Female, 71 years. Bilateral patchy infiltrates. Community-acquired pneumonia (Mycoplasma). Responded to azithromycin.",
+    "source_study": "PadChest: A Large Chest X-Ray Training Dataset",
+    "source_url": "https://bimcv.cipf.es/bimcv-projects/padchest/",
+    "institution": "Hospital San Juan, University of Alicante, Spain",
+    "year": 2019,
+    "similarity_basis": "Bilateral infiltrates, interstitial pattern, atypical pneumonia"
+  },
+  {
+    "case_id": "EXT-PNE-003",
+    "label": "Pneumonia",
+    "description": "Child, 5 years. Left lower lobe opacity with volume loss. RSV-associated pneumonia. Recovered with supportive care.",
+    "source_study": "Chest X-Ray Images (Pneumonia) — Guangzhou Women and Children's Hospital",
+    "source_url": "https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia",
+    "institution": "Guangzhou Women and Children's Medical Center, China",
+    "year": 2018,
+    "similarity_basis": "Pediatric viral pneumonia, lobar opacity"
+  },
+  {
+    "case_id": "EXT-COV-001",
+    "label": "COVID-19",
+    "description": "Male, 55 years. Bilateral peripheral GGOs with crazy-paving pattern. PCR confirmed SARS-CoV-2. ICU admission.",
+    "source_study": "BIMCV COVID-19 Dataset (BIMCV-COVID19+)",
+    "source_url": "https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/",
+    "institution": "FISABIO Foundation & La Fe Hospital, Valencia, Spain",
+    "year": 2020,
+    "similarity_basis": "Bilateral peripheral GGO, crazy-paving, subpleural distribution"
+  },
+  {
+    "case_id": "EXT-COV-002",
+    "label": "COVID-19",
+    "description": "Female, 48 years. Subpleural consolidation both lower lobes. Peak phase (day 10). Mild oxygen supplementation.",
+    "source_study": "COVID-19 Image Data Collection (Cohen et al.)",
+    "source_url": "https://github.com/ieee8023/covid-chestxray-dataset",
+    "institution": "Mila - Quebec AI Institute, Montreal, Canada",
+    "year": 2020,
+    "similarity_basis": "Subpleural consolidation, bilateral lower lobe involvement"
+  },
+  {
+    "case_id": "EXT-COV-003",
+    "label": "COVID-19",
+    "description": "Male, 67 years. Progressive bilateral opacities, day 7 of illness. Reverse halo sign on CT. WHO severity: Moderate.",
+    "source_study": "SIRM COVID-19 Database",
+    "source_url": "https://www.sirm.org/en/category/articles/covid-19-database/",
+    "institution": "Italian Society of Medical Radiology",
+    "year": 2020,
+    "similarity_basis": "Progressive bilateral opacities, reverse halo sign, moderate severity"
+  }
+]

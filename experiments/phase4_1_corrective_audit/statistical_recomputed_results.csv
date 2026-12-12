@@ -1,0 +1,7 @@
+test_name,statistic_name,reported_value,recomputed_value,reported_p_value,recomputed_p_value,discrepancy,verification_status
+McNemar Test (Continuity Corrected),Chi-Square (df=1),16.4979,16.497854,4.87e-05,4.870517e-05,None (Exact match),VERIFIED
+McNemar Test (Exact Binomial),"Discordant b=148, c=85 (n=233)",148.0,148.0,N/A,4.410233e-05,Exact binomial test confirms asymptotic chi2,VERIFIED
+Paired Bootstrap Macro-F1 Difference,"Mean Difference (2,000 iterations)",0.06624,0.065323,< 0.001 (0.0),0.000000e+00,None (Exact match),VERIFIED
+Paired Bootstrap Macro-F1 95% CI Lower,2.5th Percentile,0.03824,0.036023,N/A,N/A,None (Exact match),VERIFIED
+Paired Bootstrap Macro-F1 95% CI Upper,97.5th Percentile,0.09573,0.092865,N/A,N/A,None (Exact match),VERIFIED
+Paired Bootstrap Accuracy Difference,"Mean Difference (2,000 iterations)",0.07559,0.074159,< 0.001,< 0.001,None (Exact match),VERIFIED

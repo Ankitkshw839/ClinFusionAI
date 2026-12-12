@@ -1,0 +1,3 @@
+cohort_partition,total_images,records_with_authentic_patient_id,records_with_missing_patient_id,records_with_verified_patient_overlap,records_patient_independence_unestablished,source_breakdown_authentic_ids,source_breakdown_missing_ids,auditor_finding
+Query Cohort (Internal Test Sample),600,430,170,0,170,"RSNA: 389, Cohen: 36, Sethy: 5",COVID-19 Radiography: 170,"Zero verified overlap with gallery, but patient independence cannot be established for 170 unlabelled images."
+Gallery Cohort (Training Sample),6000,4267,1733,0,1733,"RSNA: 3905, Cohen: 316, Sethy: 46",COVID-19 Radiography: 1733,Missing IDs are unlabelled public metadata. Stringifying NaN to nan previously caused 1646 false leakage matches.

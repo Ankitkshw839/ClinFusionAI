@@ -1,0 +1,135 @@
+{
+  "cohort_size": 842,
+  "class_counts": {
+    "Non-COVID Pneumonia": 505,
+    "Normal": 304,
+    "COVID-19": 33
+  },
+  "subcohort_counts": {
+    "Kermany_Pediatric_Pneumonia": 505,
+    "Kermany_Pediatric_Normal": 304,
+    "Sethy_COVID_Scrape": 33
+  },
+  "age_group_counts": {
+    "Pediatric (1\u20135 years)": 809,
+    "Adult / Web Scrape": 33
+  },
+  "swin_tiny": {
+    "total_errors": 521,
+    "error_rate": 0.6187648456057007,
+    "accuracy": 0.3812351543942993,
+    "high_conf_errors_count": 313,
+    "high_conf_error_percentage_of_all_errors": 0.6007677543186181,
+    "calibrated_high_conf_errors_count": 274,
+    "mean_confidence_on_errors": 0.8124075552552309,
+    "mean_confidence_on_correct": 0.7456904200378608,
+    "mean_calibrated_confidence_on_errors": 0.7683988576772803,
+    "mean_calibrated_confidence_on_correct": 0.6936259914038708,
+    "error_categories": {
+      "cat1_normal_to_covid": 253,
+      "cat2_normal_to_pneumonia": 8,
+      "cat3_pneumonia_to_normal": 8,
+      "cat4_pneumonia_to_covid": 241,
+      "cat4_covid_to_pneumonia": 8,
+      "cat5_covid_to_normal": 3,
+      "cat6_high_confidence_raw_errors": 313,
+      "cat6_high_confidence_calibrated_errors": 274
+    },
+    "subcohort_error_breakdown": {
+      "Kermany_Pediatric_Pneumonia": {
+        "errors": 249,
+        "total": 505,
+        "error_rate": 0.49306930693069306
+      },
+      "Kermany_Pediatric_Normal": {
+        "errors": 261,
+        "total": 304,
+        "error_rate": 0.8585526315789473
+      },
+      "Sethy_COVID_Scrape": {
+        "errors": 11,
+        "total": 33,
+        "error_rate": 0.3333333333333333
+      }
+    },
+    "confusion_breakdown": {
+      "Normal": {
+        "Normal": 43,
+        "Non-COVID Pneumonia": 8,
+        "COVID-19": 253
+      },
+      "Non-COVID Pneumonia": {
+        "Normal": 8,
+        "Non-COVID Pneumonia": 256,
+        "COVID-19": 241
+      },
+      "COVID-19": {
+        "Normal": 3,
+        "Non-COVID Pneumonia": 8,
+        "COVID-19": 22
+      }
+    }
+  },
+  "densenet121": {
+    "total_errors": 584,
+    "error_rate": 0.6935866983372921,
+    "accuracy": 0.30641330166270786,
+    "high_conf_errors_count": 66,
+    "high_conf_error_percentage_of_all_errors": 0.11301369863013698,
+    "calibrated_high_conf_errors_count": 35,
+    "mean_confidence_on_errors": 0.6085779005534029,
+    "mean_confidence_on_correct": 0.5499095684567163,
+    "mean_calibrated_confidence_on_errors": 0.5835170389650619,
+    "mean_calibrated_confidence_on_correct": 0.5293189995279608,
+    "error_categories": {
+      "cat1_normal_to_covid": 178,
+      "cat2_normal_to_pneumonia": 91,
+      "cat3_pneumonia_to_normal": 6,
+      "cat4_pneumonia_to_covid": 297,
+      "cat4_covid_to_pneumonia": 8,
+      "cat5_covid_to_normal": 4,
+      "cat6_high_confidence_raw_errors": 66,
+      "cat6_high_confidence_calibrated_errors": 35
+    },
+    "subcohort_error_breakdown": {
+      "Kermany_Pediatric_Pneumonia": {
+        "errors": 303,
+        "total": 505,
+        "error_rate": 0.6
+      },
+      "Kermany_Pediatric_Normal": {
+        "errors": 269,
+        "total": 304,
+        "error_rate": 0.8848684210526315
+      },
+      "Sethy_COVID_Scrape": {
+        "errors": 12,
+        "total": 33,
+        "error_rate": 0.36363636363636365
+      }
+    },
+    "confusion_breakdown": {
+      "Normal": {
+        "Normal": 35,
+        "Non-COVID Pneumonia": 91,
+        "COVID-19": 178
+      },
+      "Non-COVID Pneumonia": {
+        "Normal": 6,
+        "Non-COVID Pneumonia": 202,
+        "COVID-19": 297
+      },
+      "COVID-19": {
+        "Normal": 4,
+        "Non-COVID Pneumonia": 8,
+        "COVID-19": 21
+      }
+    }
+  },
+  "comparative_breakdown": {
+    "both_correct": 173,
+    "both_error": 436,
+    "swin_only_correct": 148,
+    "dn_only_correct": 85
+  }
+}

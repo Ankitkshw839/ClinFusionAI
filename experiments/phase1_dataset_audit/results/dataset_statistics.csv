@@ -1,0 +1,10 @@
+Metric,RSNA,COVID-19,Overall
+Total Analyzed Images,26684,3616,30300
+Identifiable Unique Patients,26684,0 (Unidentifiable; 3616 pseudo-IDs),26684 verified + 3616 unverified
+Unique Source Repositories/URLs,1 (RSNA/NIH),6,7
+Native File Format,DICOM (.dcm),PNG (.png),Heterogeneous (DICOM + PNG)
+Native Resolution (WxH),1024 x 1024 (100%),299 x 299 (100%),Bimodal (1024 vs 299)
+Native Bit Depth / Representation,"12/16-bit stored, MONOCHROME2",8-bit grayscale PNG,Mixed bit depths
+Mean Intensity (0-255 uint8),128.79 ± 23.44,139.52 ± 25.03,130.07 ± 23.89
+Mean Pixel StdDev,60.02,54.65,59.38
+Missing Metadata Fields,Bounding boxes missing for Target=0 (by design),"Missing patient ID, age, sex, view position, acquisition hospital",Severe clinical metadata deficiency in COVID-19 cohort

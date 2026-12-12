@@ -1,0 +1,5 @@
+Architecture,Parameters (M),Weights VRAM (MB),B=1 Latency (ms),B=1 Peak Alloc (MB),B=1 Peak Reserved (MB),B=32 Latency (ms),B=32 Per-Sample (ms),Throughput (img/s),B=32 Peak Alloc (MB),B=32 Peak Reserved (MB),Grad-CAM Latency (ms),Grad-CAM Peak Alloc (MB)
+swin_tiny,27.52,106.4,19.56,222.1,230.0,91.43,2.86,350.0,3391.0,3592.0,141.9,3376.9
+densenet121,6.96,277.3,29.46,409.3,422.0,61.83,1.93,517.6,4275.1,4480.0,138.48,4060.1
+resnet50,23.51,181.1,12.82,272.8,292.0,59.76,1.87,535.5,2800.6,2924.0,152.41,2745.7
+efficientnet_b0,4.01,237.2,17.46,324.7,344.0,32.23,1.01,993.0,2952.0,3176.0,129.91,2758.4

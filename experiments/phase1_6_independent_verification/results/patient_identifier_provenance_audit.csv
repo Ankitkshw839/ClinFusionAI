@@ -1,0 +1,5 @@
+source_dataset,total_images,non_null_patient_entries,unique_patient_strings,identifier_type,patient_independence_verifiable,clinical_notes
+RSNA,26684,26684,26684,AUTHENTIC_DICOM_GUID,True,"Native DICOM PatientID tag (e.g., 0004cfab-14fd-4e49-80ba-63a80b6bddd6), 1:1 image-to-patient"
+COVID-19 Radiography,3616,0,0,UNVERIFIABLE_ABSENT,False,"Patient identity absent in release. Filename numbers (COVID-1) are scrape indices, not verified patients"
+Cohen et al.,764,764,414,AUTHENTIC_CLINICAL_RESEARCH_ID,True,"Direct from clinical metadata.csv patientid, longitudinal studies grouped by Cohen_<id>"
+Hawking32/Sethy,954,954,954,EXAM_INDEX,False,Aggregated scrape folder indices; authentic patient independence unverifiable across source papers

@@ -1,0 +1,5 @@
+source,count,swin_acc,swin_f1,dn_acc,dn_f1
+RSNA,4162,0.802,0.4975,0.7785,0.4835
+COVID-19 Radiography,535,0.9645,0.3273,0.9907,0.3318
+Cohen et al.,118,0.6356,0.4072,0.661,0.3959
+Hawking32/Sethy,13,0.8462,0.4583,0.8462,0.4583

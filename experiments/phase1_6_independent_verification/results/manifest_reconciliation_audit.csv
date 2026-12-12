@@ -1,0 +1,5 @@
+split,total_images,unique_groups,unique_identifiers,normal_0,pneumonia_1,covid19_2,rsna_patients,cohen_patients,kaggle_unverifiable_patients,hawking_exam_indices,sources_breakdown
+train,21676,19300,21676,14383,4367,2926,18545,290,2526,84,"{'RSNA': 18545, 'COVID-19 Radiography': 2526, 'Cohen et al.': 521, 'Hawking32/Sethy': 84}"
+val,4672,4253,4672,3099,924,649,3977,59,555,15,"{'RSNA': 3977, 'COVID-19 Radiography': 555, 'Cohen et al.': 125, 'Hawking32/Sethy': 15}"
+test,4828,4273,4828,3221,979,628,4162,65,535,13,"{'RSNA': 4162, 'COVID-19 Radiography': 535, 'Cohen et al.': 118, 'Hawking32/Sethy': 13}"
+external_test,842,783,842,304,505,33,0,0,0,842,{'Hawking32/Sethy': 842}

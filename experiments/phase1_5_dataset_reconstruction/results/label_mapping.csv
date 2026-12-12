@@ -1,0 +1,10 @@
+target_class_id,target_class_name,source_dataset,source_original_label,mapping_rationale
+0,Normal,RSNA,Target=0 (No Lung Opacity / Normal),RSNA radiologist panel confirmed absence of pneumonia/lung opacity.
+1,Non-COVID Pneumonia,RSNA,Target=1 (Lung Opacity),RSNA radiologist-annotated lung opacities representing pneumonia before COVID-19 pandemic (2018).
+2,COVID-19,COVID-19 Radiography,COVID-19,RT-PCR positive / clinical COVID-19 positive chest radiographs.
+0,Normal,Cohen et al.,No Finding,Normal chest radiograph with zero abnormal radiological findings.
+1,Non-COVID Pneumonia,Cohen et al.,Pneumonia / Bacterial / Viral / Fungal,"Clinically confirmed bacterial, viral (influenza, SARS, MERS), or fungal pneumonia."
+2,COVID-19,Cohen et al.,Pneumonia/Viral/COVID-19,Confirmed SARS-CoV-2 viral pneumonia cases with clinical metadata.
+0,Normal,Hawking32/Sethy,NORMAL,Normal chest radiographs curated in Sethy et al. benchmark.
+1,Non-COVID Pneumonia,Hawking32/Sethy,PNEUMONIA,Non-COVID pneumonia radiographs curated in Sethy et al. benchmark.
+2,COVID-19,Hawking32/Sethy,COVID19,COVID-19 chest radiographs curated in Sethy et al. benchmark.

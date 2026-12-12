@@ -1,0 +1,54 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+
+# Logs, caches, and temporary outputs
+logs/
+cache/
+catboost_info/
+outputs/
+*.log
+
+# Datasets (large external/raw data & embedded repos)
+datasets/
+
+# Large model weights / checkpoints / vector DBs / indices
+models/Qwen2.5-1.5B-Instruct/
+checkpoints/
+vector_db/
+embeddings/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.index
+
+# Oversized generated CSV reports (>100MB GitHub limit)
+duplicate_detection_report.csv
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace

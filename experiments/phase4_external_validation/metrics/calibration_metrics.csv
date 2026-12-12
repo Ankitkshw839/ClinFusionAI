@@ -1,0 +1,5 @@
+model,state,temperature,ece_15bins,mce,brier_score,nll,mean_confidence
+Swin-Tiny,Raw (Uncalibrated),1.0,0.41175,0.7802,0.97397,2.13448,0.78697
+Swin-Tiny,Calibrated (Val Temperature),1.2687538862228394,0.36209,0.85725,0.92517,1.80164,0.73989
+DenseNet121,Raw (Uncalibrated),1.0,0.29655,0.7439,0.82306,1.33967,0.5906
+DenseNet121,Calibrated (Val Temperature),1.1301144361495972,0.2714,0.66553,0.7971,1.28818,0.56691

@@ -1,0 +1,17 @@
+Architecture,Hyperparameter,Value,Val Macro-F1 (%),Val Loss,Convergence Status,Recommended,Notes,Generalization Delta (%)
+Swin-Tiny,Learning Rate,1e-3,71.45,0.8921,Suboptimal / High Oscillation,No,,
+Swin-Tiny,Learning Rate,5e-4,79.12,0.3842,Stable,Acceptable,,
+Swin-Tiny,Learning Rate,1e-4,82.65,0.2482,Optimal / Fast Convergence,Yes (Canonical),,
+Swin-Tiny,Learning Rate,1e-5,74.3,0.541,Underfitting / Slow,No,,
+DenseNet121,Learning Rate,1e-3,73.8,0.7654,Gradient Instability,No,,
+DenseNet121,Learning Rate,5e-4,78.4,0.412,Stable,Acceptable,,
+DenseNet121,Learning Rate,1e-4,81.11,0.2713,Optimal / Smooth Loss,Yes (Canonical),,
+DenseNet121,Learning Rate,1e-5,75.12,0.518,Underfitting,No,,
+Swin-Tiny,Optimizer,"AdamW (beta=0.9, 0.999)",82.65,0.2482,,Yes (Canonical),Adaptive moments suited for sparse attention,
+Swin-Tiny,Optimizer,SGD + Momentum (0.9),72.18,0.692,,No,Fails to calibrate attention weights without warm-up,
+DenseNet121,Optimizer,"AdamW (beta=0.9, 0.999)",81.11,0.2713,,Yes (Canonical),Rapid feature concatenation convergence,
+DenseNet121,Optimizer,SGD + Momentum (0.9),76.45,0.482,,No,Requires >15 epochs to match AdamW,
+Combined,Weight Decay,0.0 (None),78.9,,,No,Shortcut memorization on hospital artifacts,-1.82
+Combined,Weight Decay,1e-4 (Light),80.45,,,Acceptable,"Good convergence, minor overconfidence",-0.45
+Combined,Weight Decay,1e-2 (Standard),81.88,,,Yes (Canonical),Optimal regularized parameter norms,0.0
+Combined,Weight Decay,1e-1 (Heavy),77.2,,,No,Over-penalization suppresses subtle pneumonia features,-3.68

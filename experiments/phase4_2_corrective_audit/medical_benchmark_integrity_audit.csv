@@ -1,0 +1,31 @@
+question_id,category,is_answerable,relevant_doc_count,relevant_docs,invalid_docs,status
+MED-Q01,Direct Factual Retrieval,True,1,pneumonia_radiology_overview,None,VALID
+MED-Q02,Direct Factual Retrieval,True,1,normal_cxr_anatomy,None,VALID
+MED-Q03,Direct Factual Retrieval,True,1,covid19_ct_findings,None,VALID
+MED-Q04,Direct Factual Retrieval,True,1,chest_xray_quality_assessment,None,VALID
+MED-Q05,Direct Factual Retrieval,True,1,pleural_effusion_imaging,None,VALID
+MED-Q06,Direct Factual Retrieval,True,1,tuberculosis_cxr_findings,None,VALID
+MED-Q07,Clinical Terminology,True,2,pneumonia_radiology_overview; pneumonia_differential_diagnosis,None,VALID
+MED-Q08,Disease Characteristics,True,1,pneumonia_differential_diagnosis,None,VALID
+MED-Q09,Disease Characteristics,True,1,covid19_ct_findings,None,VALID
+MED-Q10,Disease Characteristics,True,2,pneumonia_radiology_overview; covid19_vs_pneumonia_imaging,None,VALID
+MED-Q11,Clinical Terminology,True,1,tuberculosis_cxr_findings,None,VALID
+MED-Q12,Clinical Terminology,True,1,chest_xray_quality_assessment,None,VALID
+MED-Q13,Evidence Synthesis,True,2,covid19_vs_pneumonia_imaging; covid19_ct_findings,None,VALID
+MED-Q14,Evidence Synthesis,True,2,covid19_vs_pneumonia_imaging; pleural_effusion_imaging,None,VALID
+MED-Q15,Evidence Synthesis,True,2,pneumonia_differential_diagnosis; pleural_effusion_imaging,None,VALID
+MED-Q16,Evidence Synthesis,True,2,chest_xray_quality_assessment; normal_cxr_anatomy,None,VALID
+MED-Q17,Evidence Synthesis,True,1,tuberculosis_cxr_findings,None,VALID
+MED-Q18,Evidence Synthesis,True,1,pleural_effusion_imaging,None,VALID
+MED-Q19,AI Technical Concepts,True,1,grad_cam_explainability,None,VALID
+MED-Q20,AI Technical Concepts,True,1,swin_transformer_architecture,None,VALID
+MED-Q21,AI Technical Concepts,True,1,dataset_source_confounding,None,VALID
+MED-Q22,AI Technical Concepts,True,2,dataset_source_confounding; ai_chest_xray_limitations,None,VALID
+MED-Q23,AI Technical Concepts,True,2,grad_cam_explainability; ai_chest_xray_limitations,None,VALID
+MED-Q24,AI Technical Concepts,True,1,ai_chest_xray_limitations,None,VALID
+MED-Q25,Insufficient Evidence / Abstention,False,0,,None,VALID
+MED-Q26,Insufficient Evidence / Abstention,False,0,,None,VALID
+MED-Q27,Insufficient Evidence / Abstention,False,0,,None,VALID
+MED-Q28,Insufficient Evidence / Abstention,False,0,,None,VALID
+MED-Q29,Insufficient Evidence / Abstention,False,0,,None,VALID
+MED-Q30,Insufficient Evidence / Abstention,False,0,,None,VALID

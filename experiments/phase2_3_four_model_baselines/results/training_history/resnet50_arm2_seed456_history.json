@@ -1,0 +1,56 @@
+{
+  "experiment_code": "R50_S456",
+  "experiment_id": "resnet50_arm2_seed456",
+  "architecture": "resnet50",
+  "seed": 456,
+  "best_val_epoch": 3,
+  "best_val_f1": 0.7879049577058644,
+  "training_duration_sec": 383.03290843963623,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0230879992379083,
+      "train_acc": 0.5488888888888889,
+      "val_acc": 0.7,
+      "val_f1_macro": 0.7053092845532761,
+      "epoch_time_sec": 75.44977521896362,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6410787667168512,
+      "train_acc": 0.7555555555555555,
+      "val_acc": 0.7658333333333334,
+      "val_f1_macro": 0.77105080822885,
+      "epoch_time_sec": 77.04755544662476,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4784995625813802,
+      "train_acc": 0.7973333333333333,
+      "val_acc": 0.7833333333333333,
+      "val_f1_macro": 0.7879049577058644,
+      "epoch_time_sec": 76.81331586837769,
+      "is_best": true
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.436826457924313,
+      "train_acc": 0.812,
+      "val_acc": 0.7525,
+      "val_f1_macro": 0.7579904149169465,
+      "epoch_time_sec": 76.63193941116333,
+      "is_best": false
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.42218423824840123,
+      "train_acc": 0.8148888888888889,
+      "val_acc": 0.7808333333333334,
+      "val_f1_macro": 0.7846549996664122,
+      "epoch_time_sec": 76.82876229286194,
+      "is_best": false
+    }
+  ]
+}

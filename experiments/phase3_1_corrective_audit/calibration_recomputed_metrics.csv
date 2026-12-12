@@ -1,0 +1,5 @@
+model,state,temperature,ece,ece_95ci_lower,ece_95ci_upper,mce,brier_score,brier_95ci_lower,brier_95ci_upper,nll,nll_95ci_lower,nll_95ci_upper,mean_confidence,accuracy
+Swin-Tiny,Raw (Uncalibrated),1.0,0.03444,0.02634,0.04478,0.61669,0.25105,0.23909,0.2634,0.39506,0.37671,0.41315,0.84877,0.81607
+Swin-Tiny,Calibrated (Val Temperature Scaling),1.2687538862228394,0.01783,0.01445,0.02998,0.62719,0.24804,0.23738,0.25911,0.39087,0.37588,0.40611,0.81576,0.81607
+DenseNet121,Raw (Uncalibrated),1.0,0.02265,0.01846,0.03574,0.26423,0.27978,0.26801,0.29219,0.44287,0.42616,0.46092,0.81823,0.7993
+DenseNet121,Calibrated (Val Temperature Scaling),1.1301144361495972,0.0168,0.01329,0.0302,0.23771,0.27861,0.26757,0.29035,0.44338,0.42849,0.45954,0.79753,0.7993

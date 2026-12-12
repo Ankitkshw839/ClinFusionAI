@@ -1,0 +1,6 @@
+source_dataset,COVID-19,Non-COVID Pneumonia,Normal,All
+COVID-19 Radiography,3616,0,0,3616
+Cohen et al.,504,242,18,764
+Hawking32/Sethy,116,521,317,954
+RSNA,0,6012,20672,26684
+All,4236,6775,21007,32018

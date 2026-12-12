@@ -1,0 +1,9 @@
+experiment_code,experiment_id,architecture,preprocessing_arm,completed,epochs_completed,best_val_epoch,best_val_f1_macro,checkpoint_path,checkpoint_loads,internal_test_acc,internal_test_macro_f1,internal_test_roc_auc,config_match,status_notes
+E01,efficientnet_b0_arm1,efficientnet_b0,arm1,False,0,,,MISSING,False,,,,False,Not executed (Dry-run limited to Arm 2)
+E02,efficientnet_b0_arm2,efficientnet_b0,arm2,True,1,1.0,0.7353633004445262,D:\ClinFusionAI\experiments\phase2_benchmarking\checkpoints\efficientnet_b0_arm2\best_model.pth,True,0.7541666666666667,0.744595764170462,0.8996026041666667,True,"Completed (1 Epoch, sub_test N=1200)"
+E03,efficientnet_b0_arm3,efficientnet_b0,arm3,False,0,,,MISSING,False,,,,False,Not executed (Dry-run limited to Arm 2)
+E04,efficientnet_b0_arm4,efficientnet_b0,arm4,False,0,,,MISSING,False,,,,False,Not executed (Dry-run limited to Arm 2)
+E05,swin_tiny_arm1,swin_tiny,arm1,False,0,,,MISSING,False,,,,False,Not executed (Dry-run limited to Arm 2)
+E06,swin_tiny_arm2,swin_tiny,arm2,True,1,1.0,0.7094412476454212,D:\ClinFusionAI\experiments\phase2_benchmarking\checkpoints\swin_tiny_arm2\best_model.pth,True,0.7116666666666667,0.7090579386895718,0.920828125,True,"Completed (1 Epoch, sub_test N=1200)"
+E07,swin_tiny_arm3,swin_tiny,arm3,False,0,,,MISSING,False,,,,False,Not executed (Dry-run limited to Arm 2)
+E08,swin_tiny_arm4,swin_tiny,arm4,False,0,,,MISSING,False,,,,False,Not executed (Dry-run limited to Arm 2)

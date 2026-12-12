@@ -1,0 +1,46 @@
+{
+    "metadata_version": "unified_metadata_split.csv",
+    "total_images": 30300,
+    "nominal_patient_split_check": {
+        "train_unique_ids": 24240,
+        "val_unique_ids": 3030,
+        "test_unique_ids": 3030,
+        "train_val_id_overlap": 0,
+        "train_test_id_overlap": 0,
+        "val_test_id_overlap": 0,
+        "status": "PASS (Nominally 0 overlap based on string IDs)"
+    },
+    "rsna_cohort_patient_validation": {
+        "total_images": 26684,
+        "unique_patient_ids": 26684,
+        "patient_id_type": "DICOM PatientID (NIH/RSNA GUID)",
+        "verified_patient_level_split": true,
+        "train_val_overlap": 0,
+        "train_test_overlap": 0,
+        "val_test_overlap": 0,
+        "status": "VERIFIED_PATIENT_INDEPENDENT"
+    },
+    "covid19_cohort_patient_validation": {
+        "total_images": 3616,
+        "unique_pseudo_patient_ids": 3616,
+        "patient_id_type": "UNVERIFIED_PSEUDO_ID (Derived from filename stem)",
+        "verified_patient_level_split": false,
+        "underlying_metadata_fields": [
+            "FILE NAME",
+            "FORMAT",
+            "SIZE",
+            "URL"
+        ],
+        "unique_source_urls": 6,
+        "status": "CRITICAL_LIMITATION: True patient identifiers are absent from dataset source metadata. The COVID-19 split is an image-level split disguised as a patient-level split."
+    },
+    "cross_split_image_leakage": {
+        "flagged_leakage_pairs_count": 105148,
+        "status": "FLAGGED_FOR_INSPECTION"
+    },
+    "clinical_reproducibility_verdict": {
+        "rsna_split_validity": "CONFIRMED (Patient-level)",
+        "covid19_split_validity": "UNABLE_TO_VERIFY (Image-level due to missing source patient metadata)",
+        "journal_publication_risk": "HIGH. The claim in previous reports that 'No patient exists in both the training set and validation/test sets' across all 30,300 images cannot be defended under peer review because COVID-19 patient IDs are unidentifiable."
+    }
+}

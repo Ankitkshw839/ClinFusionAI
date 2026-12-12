@@ -1,0 +1,52 @@
+{
+  "protocol_name": "ClinFusion AI Controlled Preprocessing Benchmarking",
+  "preservation_rule": "Zero modification to raw image archives. All transformations applied on-the-fly via PyTorch Dataset / DataLoader pipelines.",
+  "experiment_arms": [
+    {
+      "arm_id": "ARM_1_BASELINE",
+      "description": "Direct resize (224x224) + ImageNet Z-Score Normalization (Reference baseline)",
+      "resize_method": "Bilinear direct resize",
+      "canvas_padding": false,
+      "clahe": false,
+      "percentile_clipping": false
+    },
+    {
+      "arm_id": "ARM_2_ASPECT_PRESERVED",
+      "description": "Aspect-ratio preserving letterbox padding to square + Bicubic resize (224x224) + ImageNet Z-Score",
+      "resize_method": "Bicubic with black letterboxing",
+      "canvas_padding": true,
+      "clahe": false,
+      "percentile_clipping": false
+    },
+    {
+      "arm_id": "ARM_3_CLAHE_ENHANCED",
+      "description": "Aspect-preserving letterboxing + Conservative CLAHE (clip=2.0, tile=8x8) + ImageNet Z-Score",
+      "resize_method": "Bicubic with black letterboxing",
+      "canvas_padding": true,
+      "clahe": true,
+      "clahe_clip_limit": 2.0,
+      "clahe_tile_grid": [
+        8,
+        8
+      ],
+      "percentile_clipping": false
+    },
+    {
+      "arm_id": "ARM_4_ROBUST_PERCENTILE_CLAHE",
+      "description": "1st-99th Percentile clipping + Aspect-preserving letterbox + CLAHE (clip=2.0) + ImageNet Z-Score",
+      "resize_method": "Bicubic with black letterboxing",
+      "canvas_padding": true,
+      "clahe": true,
+      "clahe_clip_limit": 2.0,
+      "clahe_tile_grid": [
+        8,
+        8
+      ],
+      "percentile_clipping": true,
+      "percentile_bounds": [
+        1.0,
+        99.0
+      ]
+    }
+  ]
+}

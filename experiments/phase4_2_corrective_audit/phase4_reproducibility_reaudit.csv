@@ -1,0 +1,15 @@
+artifact_name,file_type,file_path,exists,size_bytes,sha256_prefix,audit_status
+Swin-Tiny Primary Checkpoint,Checkpoint,D:\ClinFusionAI\experiments\phase2_2_corrective_training\checkpoints\swin_tiny\arm2_seed123\best_model.pth,True,110179947,de6d50554dc8f51d,PASS
+DenseNet121 Reference Checkpoint,Checkpoint,D:\ClinFusionAI\experiments\phase2_3_four_model_baselines\checkpoints\densenet121\arm2_seed456\best_model.pt,True,28398101,56051862dfbccd9b,PASS
+Train Manifest (Phase 1.5),Manifest,D:\ClinFusionAI\experiments\phase1_5_dataset_reconstruction\manifests\train_manifest.csv,True,6489873,8f253b5caf01b1aa,PASS
+Val Manifest (Phase 1.5),Manifest,D:\ClinFusionAI\experiments\phase1_5_dataset_reconstruction\manifests\val_manifest.csv,True,1398461,1f9d7e411b596f61,PASS
+Test Manifest (Phase 1.5),Manifest,D:\ClinFusionAI\experiments\phase1_5_dataset_reconstruction\manifests\test_manifest.csv,True,1449259,5fd936ee63dc5dee,PASS
+External Manifest (Phase 1.5),Manifest,D:\ClinFusionAI\experiments\phase1_5_dataset_reconstruction\manifests\external_test_manifest.csv,True,236747,1e3c4e315d6e19e6,PASS
+Medical Corpus JSON,Corpus,D:\ClinFusionAI\knowledge_base\medical_corpus.json,True,20880,c22f233a5de1ad8e,PASS
+Medical Retrieval Benchmark CSV,Benchmark,D:\ClinFusionAI\experiments\phase4_retrieval_rag\medical_retrieval_benchmark.csv,True,10046,29e4cf8e6385bb86,PASS
+RAG Question Benchmark CSV,Benchmark,D:\ClinFusionAI\experiments\phase4_retrieval_rag\rag_question_benchmark.csv,True,10046,29e4cf8e6385bb86,PASS
+RAG Generation Outputs CSV,Benchmark,D:\ClinFusionAI\experiments\phase4_retrieval_rag\rag_generation_outputs.csv,True,103804,cb027a404612b8e8,PASS
+RAG Claim Level Audit CSV,Benchmark,D:\ClinFusionAI\experiments\phase4_retrieval_rag\rag_claim_level_audit.csv,True,56124,8e8a90746aa0be75,PASS
+Visual FAISS Swin Index,FAISS Index,D:\ClinFusionAI\experiments\phase4_retrieval_rag\visual_retrieval\indices\swin_gallery.index,True,18432045,180371fb25f4b271,PASS
+Visual FAISS DenseNet Index,FAISS Index,D:\ClinFusionAI\experiments\phase4_retrieval_rag\visual_retrieval\indices\dn_gallery.index,True,24576045,7157628f08021d58,PASS
+Visual FAISS Spatial Index,FAISS Index,D:\ClinFusionAI\experiments\phase4_retrieval_rag\visual_retrieval\indices\desc_gallery.index,True,6144045,2d41f5c5fb908a1b,PASS

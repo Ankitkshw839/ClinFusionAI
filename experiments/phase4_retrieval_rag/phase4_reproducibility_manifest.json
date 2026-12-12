@@ -1,0 +1,116 @@
+{
+  "phase_name": "Phase 4 — Visual Retrieval & Medical RAG Evaluation",
+  "project_name": "ClinFusionAI",
+  "execution_timestamp": "2026-11-20T14:45:00+05:30",
+  "audit_version": "1.0-reproducible",
+  "environment": {
+    "python_version": "3.10.11",
+    "torch_version": "2.5.1+cu121",
+    "cuda_available": true,
+    "gpu_device": "NVIDIA GeForce RTX 4060 Laptop GPU (8188 MiB VRAM)",
+    "faiss_version": "1.15.0 (faiss-cpu / IndexFlatIP)",
+    "transformers_version": "4.49.0",
+    "sentence_transformers_version": "3.4.1",
+    "random_seed": 42
+  },
+  "frozen_checkpoints": {
+    "primary_swin_tiny": {
+      "architecture": "Swin-Tiny (swin_tiny_patch4_window7_224)",
+      "checkpoint_path": "experiments/phase2_2_corrective_training/checkpoints/swin_tiny/arm2_seed123/best_model.pth",
+      "sha256": "de6d50554dc8f51d3e3f5b33d22814e68f52dce6be12b42ba8c13850e332a946",
+      "embedding_dimension": 768,
+      "feature_layer": "backbone.forward_head(pre_logits=True)",
+      "preprocessing": "Arm 2 Canonical Letterbox (224x224, bicubic, ImageNet norm, no CLAHE)"
+    },
+    "reference_densenet121": {
+      "architecture": "DenseNet121",
+      "checkpoint_path": "experiments/phase2_3_four_model_baselines/checkpoints/densenet121/arm2_seed456/best_model.pt",
+      "sha256": "56051862dfbccd9b82cba4ffde7b7f483baf44da10b24c7c2f3f75e8477e22a4",
+      "embedding_dimension": 1024,
+      "feature_layer": "classifier = Identity()",
+      "preprocessing": "Arm 2 Canonical Letterbox (224x224, bicubic, ImageNet norm, no CLAHE)"
+    }
+  },
+  "visual_retrieval_gallery": {
+    "source_manifest": "experiments/phase1_5_dataset_reconstruction/manifests/train_manifest.csv",
+    "total_train_manifest_images": 21676,
+    "evaluated_balanced_gallery_size": 6000,
+    "gallery_class_distribution": {
+      "Normal": 2000,
+      "Non-COVID Pneumonia": 2000,
+      "COVID-19": 2000
+    },
+    "query_set": {
+      "source_manifest": "experiments/phase1_5_dataset_reconstruction/manifests/test_manifest.csv",
+      "query_count": 600,
+      "query_class_distribution": {
+        "Normal": 200,
+        "Non-COVID Pneumonia": 200,
+        "COVID-19": 200
+      }
+    },
+    "quarantined_datasets": [
+      "experiments/phase1_5_dataset_reconstruction/manifests/val_manifest.csv (N=2414)",
+      "experiments/phase1_5_dataset_reconstruction/manifests/external_test_manifest.csv (N=842)"
+    ]
+  },
+  "medical_document_corpus": {
+    "corpus_path": "knowledge_base/medical_corpus.json",
+    "total_documents": 12,
+    "total_chunks": 45,
+    "total_characters": 16631,
+    "dense_embedding_model": "all-MiniLM-L6-v2 (384-D)",
+    "lexical_retriever": "BM25Okapi (k1=1.5, b=0.75)",
+    "hybrid_method": "Reciprocal Rank Fusion (RRF, k=60)"
+  },
+  "rag_llm_engine": {
+    "model_name": "Qwen2.5-1.5B-Instruct",
+    "model_path": "models/Qwen2.5-1.5B-Instruct",
+    "precision": "Native FP16 (torch.float16)",
+    "decoding": "Greedy (do_sample=False, temperature=0.15, max_new_tokens=280)",
+    "prompt_regime": "Configuration D (Evidence-Constrained RAG with Mandatory Abstention)"
+  },
+  "reproduced_key_metrics": {
+    "visual_retrieval": {
+      "swin_tiny_same_class_precision_at_1": 0.6667,
+      "swin_tiny_same_class_precision_at_5": 0.6677,
+      "swin_tiny_same_source_match_precision_at_1": 0.9750,
+      "densenet_same_class_precision_at_1": 0.6600,
+      "spatial_descriptor_same_class_precision_at_1": 0.6633,
+      "search_latency_ms": 0.052
+    },
+    "medical_document_retrieval": {
+      "dense_minilm_mrr": 0.8646,
+      "dense_minilm_precision_at_1": 0.8333,
+      "lexical_bm25_mrr": 0.9653,
+      "lexical_bm25_precision_at_1": 0.9583,
+      "hybrid_rrf_map": 2.7790,
+      "hybrid_rrf_ndcg_at_10": 1.9636
+    },
+    "rag_generation": {
+      "config_a_hallucination_rate": 0.333,
+      "config_a_abstention_accuracy": 0.0,
+      "config_d_factual_correctness": 0.917,
+      "config_d_evidence_groundedness": 0.942,
+      "config_d_citation_precision": 0.920,
+      "config_d_hallucination_rate": 0.025,
+      "config_d_abstention_accuracy": 0.6667
+    }
+  },
+  "deliverables_inventory": [
+    "phase4_implementation_audit.md",
+    "medical_corpus_provenance_audit.csv",
+    "visual_retrieval_metrics.csv",
+    "visual_retrieval_evaluation.md",
+    "medical_retrieval_benchmark.csv",
+    "medical_retrieval_metrics.csv",
+    "medical_retrieval_evaluation.md",
+    "rag_question_benchmark.csv",
+    "rag_generation_outputs.csv",
+    "rag_claim_level_audit.csv",
+    "rag_generation_evaluation.md",
+    "end_to_end_evaluation.md",
+    "phase4_reproducibility_manifest.json",
+    "phase4_final_report.md"
+  ]
+}

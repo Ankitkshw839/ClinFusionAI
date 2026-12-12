@@ -1,0 +1,132 @@
+tabulation_type,dimension_1,dimension_2,dimension_3,model,count
+Class x Source,Class: COVID-19,Source: Kermany_Pediatric_Normal,N/A,All (Ground Truth),0
+Class x Source,Class: COVID-19,Source: Kermany_Pediatric_Pneumonia,N/A,All (Ground Truth),0
+Class x Source,Class: COVID-19,Source: Sethy_COVID_Scrape,N/A,All (Ground Truth),33
+Class x Source,Class: COVID-19,Source: All,N/A,All (Ground Truth),33
+Class x Source,Class: Non-COVID Pneumonia,Source: Kermany_Pediatric_Normal,N/A,All (Ground Truth),0
+Class x Source,Class: Non-COVID Pneumonia,Source: Kermany_Pediatric_Pneumonia,N/A,All (Ground Truth),505
+Class x Source,Class: Non-COVID Pneumonia,Source: Sethy_COVID_Scrape,N/A,All (Ground Truth),0
+Class x Source,Class: Non-COVID Pneumonia,Source: All,N/A,All (Ground Truth),505
+Class x Source,Class: Normal,Source: Kermany_Pediatric_Normal,N/A,All (Ground Truth),304
+Class x Source,Class: Normal,Source: Kermany_Pediatric_Pneumonia,N/A,All (Ground Truth),0
+Class x Source,Class: Normal,Source: Sethy_COVID_Scrape,N/A,All (Ground Truth),0
+Class x Source,Class: Normal,Source: All,N/A,All (Ground Truth),304
+Class x Source,Class: All,Source: Kermany_Pediatric_Normal,N/A,All (Ground Truth),304
+Class x Source,Class: All,Source: Kermany_Pediatric_Pneumonia,N/A,All (Ground Truth),505
+Class x Source,Class: All,Source: Sethy_COVID_Scrape,N/A,All (Ground Truth),33
+Class x Source,Class: All,Source: All,N/A,All (Ground Truth),842
+Class x Age Group,Class: COVID-19,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),33
+Class x Age Group,Class: COVID-19,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),0
+Class x Age Group,Class: COVID-19,AgeGroup: All,N/A,All (Ground Truth),33
+Class x Age Group,Class: Non-COVID Pneumonia,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),0
+Class x Age Group,Class: Non-COVID Pneumonia,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),505
+Class x Age Group,Class: Non-COVID Pneumonia,AgeGroup: All,N/A,All (Ground Truth),505
+Class x Age Group,Class: Normal,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),0
+Class x Age Group,Class: Normal,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),304
+Class x Age Group,Class: Normal,AgeGroup: All,N/A,All (Ground Truth),304
+Class x Age Group,Class: All,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),33
+Class x Age Group,Class: All,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),809
+Class x Age Group,Class: All,AgeGroup: All,N/A,All (Ground Truth),842
+Source x Age Group,Source: Kermany_Pediatric_Normal,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),0
+Source x Age Group,Source: Kermany_Pediatric_Normal,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),304
+Source x Age Group,Source: Kermany_Pediatric_Normal,AgeGroup: All,N/A,All (Ground Truth),304
+Source x Age Group,Source: Kermany_Pediatric_Pneumonia,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),0
+Source x Age Group,Source: Kermany_Pediatric_Pneumonia,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),505
+Source x Age Group,Source: Kermany_Pediatric_Pneumonia,AgeGroup: All,N/A,All (Ground Truth),505
+Source x Age Group,Source: Sethy_COVID_Scrape,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),33
+Source x Age Group,Source: Sethy_COVID_Scrape,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),0
+Source x Age Group,Source: Sethy_COVID_Scrape,AgeGroup: All,N/A,All (Ground Truth),33
+Source x Age Group,Source: All,AgeGroup: Adult / Web Scrape,N/A,All (Ground Truth),33
+Source x Age Group,Source: All,AgeGroup: Pediatric (1–5 years),N/A,All (Ground Truth),809
+Source x Age Group,Source: All,AgeGroup: All,N/A,All (Ground Truth),842
+Class x Source x Age Group,Class: COVID-19,Source: Sethy_COVID_Scrape,AgeGroup: Adult / Web Scrape,All (Ground Truth),33
+Class x Source x Age Group,Class: Non-COVID Pneumonia,Source: Kermany_Pediatric_Pneumonia,AgeGroup: Pediatric (1–5 years),All (Ground Truth),505
+Class x Source x Age Group,Class: Normal,Source: Kermany_Pediatric_Normal,AgeGroup: Pediatric (1–5 years),All (Ground Truth),304
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: COVID-19,N/A,Swin-Tiny,22
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,8
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: Normal,N/A,Swin-Tiny,3
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: All,N/A,Swin-Tiny,33
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: COVID-19,N/A,Swin-Tiny,241
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,256
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: Normal,N/A,Swin-Tiny,8
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: All,N/A,Swin-Tiny,505
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: COVID-19,N/A,Swin-Tiny,253
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,8
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: Normal,N/A,Swin-Tiny,43
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: All,N/A,Swin-Tiny,304
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: COVID-19,N/A,Swin-Tiny,516
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,272
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: Normal,N/A,Swin-Tiny,54
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: All,N/A,Swin-Tiny,842
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: COVID-19,N/A,DenseNet121,21
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,8
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: Normal,N/A,DenseNet121,4
+Ground-truth Class x Predicted Class,TrueClass: COVID-19,PredClass: All,N/A,DenseNet121,33
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: COVID-19,N/A,DenseNet121,297
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,202
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: Normal,N/A,DenseNet121,6
+Ground-truth Class x Predicted Class,TrueClass: Non-COVID Pneumonia,PredClass: All,N/A,DenseNet121,505
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: COVID-19,N/A,DenseNet121,178
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,91
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: Normal,N/A,DenseNet121,35
+Ground-truth Class x Predicted Class,TrueClass: Normal,PredClass: All,N/A,DenseNet121,304
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: COVID-19,N/A,DenseNet121,496
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,301
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: Normal,N/A,DenseNet121,45
+Ground-truth Class x Predicted Class,TrueClass: All,PredClass: All,N/A,DenseNet121,842
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: COVID-19,N/A,Swin-Tiny,253
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,8
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: Normal,N/A,Swin-Tiny,43
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: All,N/A,Swin-Tiny,304
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: COVID-19,N/A,Swin-Tiny,241
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,256
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: Normal,N/A,Swin-Tiny,8
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: All,N/A,Swin-Tiny,505
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: COVID-19,N/A,Swin-Tiny,22
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,8
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: Normal,N/A,Swin-Tiny,3
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: All,N/A,Swin-Tiny,33
+Source x Predicted Class,Source: All,PredClass: COVID-19,N/A,Swin-Tiny,516
+Source x Predicted Class,Source: All,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,272
+Source x Predicted Class,Source: All,PredClass: Normal,N/A,Swin-Tiny,54
+Source x Predicted Class,Source: All,PredClass: All,N/A,Swin-Tiny,842
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: COVID-19,N/A,DenseNet121,178
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,91
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: Normal,N/A,DenseNet121,35
+Source x Predicted Class,Source: Kermany_Pediatric_Normal,PredClass: All,N/A,DenseNet121,304
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: COVID-19,N/A,DenseNet121,297
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,202
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: Normal,N/A,DenseNet121,6
+Source x Predicted Class,Source: Kermany_Pediatric_Pneumonia,PredClass: All,N/A,DenseNet121,505
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: COVID-19,N/A,DenseNet121,21
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,8
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: Normal,N/A,DenseNet121,4
+Source x Predicted Class,Source: Sethy_COVID_Scrape,PredClass: All,N/A,DenseNet121,33
+Source x Predicted Class,Source: All,PredClass: COVID-19,N/A,DenseNet121,496
+Source x Predicted Class,Source: All,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,301
+Source x Predicted Class,Source: All,PredClass: Normal,N/A,DenseNet121,45
+Source x Predicted Class,Source: All,PredClass: All,N/A,DenseNet121,842
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: COVID-19,N/A,Swin-Tiny,22
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,8
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: Normal,N/A,Swin-Tiny,3
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: All,N/A,Swin-Tiny,33
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: COVID-19,N/A,Swin-Tiny,494
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,264
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: Normal,N/A,Swin-Tiny,51
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: All,N/A,Swin-Tiny,809
+Age Group x Predicted Class,AgeGroup: All,PredClass: COVID-19,N/A,Swin-Tiny,516
+Age Group x Predicted Class,AgeGroup: All,PredClass: Non-COVID Pneumonia,N/A,Swin-Tiny,272
+Age Group x Predicted Class,AgeGroup: All,PredClass: Normal,N/A,Swin-Tiny,54
+Age Group x Predicted Class,AgeGroup: All,PredClass: All,N/A,Swin-Tiny,842
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: COVID-19,N/A,DenseNet121,21
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,8
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: Normal,N/A,DenseNet121,4
+Age Group x Predicted Class,AgeGroup: Adult / Web Scrape,PredClass: All,N/A,DenseNet121,33
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: COVID-19,N/A,DenseNet121,475
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: Non-COVID Pneumonia,N/A,DenseNet121,293
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: Normal,N/A,DenseNet121,41
+Age Group x Predicted Class,AgeGroup: Pediatric (1–5 years),PredClass: All,N/A,DenseNet121,809
+Age Group x Predicted Class,AgeGroup: All,PredClass: COVID-19,N/A,DenseNet121,496
+Age Group x Predicted Class,AgeGroup: All,PredClass: Non-COVID Pneumonia,N/A,DenseNet121,301
+Age Group x Predicted Class,AgeGroup: All,PredClass: Normal,N/A,DenseNet121,45
+Age Group x Predicted Class,AgeGroup: All,PredClass: All,N/A,DenseNet121,842

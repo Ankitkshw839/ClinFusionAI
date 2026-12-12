@@ -1,0 +1,58 @@
+{
+  "swin_tiny": {
+    "total_test_samples": 4828,
+    "total_errors": 888,
+    "error_rate": 0.18392709196354598,
+    "category_distribution": {
+      "Normal_as_Pneumonia": 571,
+      "Pneumonia_as_Normal": 252,
+      "COVID-19_as_Normal": 23,
+      "Pneumonia_as_COVID-19": 21,
+      "COVID-19_as_Pneumonia": 18,
+      "Normal_as_COVID-19": 3
+    },
+    "source_distribution": {
+      "RSNA": 824,
+      "Cohen et al.": 43,
+      "COVID-19 Radiography": 19,
+      "Hawking32/Sethy": 2
+    },
+    "high_confidence_errors_count": 261,
+    "high_confidence_error_categories": {
+      "Normal_as_Pneumonia": 148,
+      "Pneumonia_as_Normal": 89,
+      "COVID-19_as_Normal": 10,
+      "Pneumonia_as_COVID-19": 10,
+      "COVID-19_as_Pneumonia": 3,
+      "Normal_as_COVID-19": 1
+    }
+  },
+  "densenet121": {
+    "total_test_samples": 4828,
+    "total_errors": 969,
+    "error_rate": 0.2007042253521127,
+    "category_distribution": {
+      "Normal_as_Pneumonia": 677,
+      "Pneumonia_as_Normal": 244,
+      "Pneumonia_as_COVID-19": 22,
+      "COVID-19_as_Pneumonia": 14,
+      "COVID-19_as_Normal": 7,
+      "Normal_as_COVID-19": 5
+    },
+    "source_distribution": {
+      "RSNA": 922,
+      "Cohen et al.": 40,
+      "COVID-19 Radiography": 5,
+      "Hawking32/Sethy": 2
+    },
+    "high_confidence_errors_count": 290,
+    "high_confidence_error_categories": {
+      "Normal_as_Pneumonia": 196,
+      "Pneumonia_as_Normal": 73,
+      "Pneumonia_as_COVID-19": 17,
+      "Normal_as_COVID-19": 2,
+      "COVID-19_as_Pneumonia": 1,
+      "COVID-19_as_Normal": 1
+    }
+  }
+}

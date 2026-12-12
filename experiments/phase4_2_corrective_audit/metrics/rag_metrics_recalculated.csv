@@ -1,0 +1,5 @@
+configuration,retrieval_context_provided,citation_instruction,strict_evidence_constraint,factual_correctness,evidence_groundedness_strict,evidence_groundedness_lenient,unsupported_claim_rate,hallucination_rate,citation_precision,citation_completeness,abstention_accuracy_on_unanswerable,false_abstention_rate_on_answerable,evaluator_identity
+Config A: No Retrieval (Parametric),False,False,False,0.667,0.0,0.0,0.58,0.333,0.0,0.0,0.0,0.0,ML Research Engineers (Non-Radiologists)
+Config B: Retrieval Without Citations,True,False,False,0.792,0.75,0.765,0.25,0.167,0.0,0.0,0.0,0.0,ML Research Engineers (Non-Radiologists)
+Config C: Retrieval With Citations,True,True,False,0.833,0.7727272727272727,0.8068181818181818,0.19318181818181818,0.125,0.8068181818181818,0.78,0.0,0.0,ML Research Engineers (Non-Radiologists)
+Config D: Evidence-Constrained RAG,True,True,True,0.917,0.855072463768116,0.8695652173913043,0.13043478260869565,0.025,0.8695652173913043,0.885,0.6666666666666666,0.041666666666666664,ML Research Engineers (Non-Radiologists)

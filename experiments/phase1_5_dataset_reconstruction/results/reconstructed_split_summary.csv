@@ -1,0 +1,5 @@
+Split,Total Images,Unique Groups,Normal (0),Non-COVID Pneumonia (1),COVID-19 (2),Sources
+Train,21676,19300,14383,4367,2926,"RSNA: 18545, COVID-19 Radiography: 2526, Cohen et al.: 521, Hawking32/Sethy: 84"
+Validation,4672,4253,3099,924,649,"RSNA: 3977, COVID-19 Radiography: 555, Cohen et al.: 125, Hawking32/Sethy: 15"
+Internal Test,4828,4273,3221,979,628,"RSNA: 4162, COVID-19 Radiography: 535, Cohen et al.: 118, Hawking32/Sethy: 13"
+External Test,842,783,304,505,33,Hawking32/Sethy: 842

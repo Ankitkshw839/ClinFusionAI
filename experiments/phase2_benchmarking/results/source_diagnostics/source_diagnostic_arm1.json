@@ -1,0 +1,37 @@
+{
+  "preprocessing_arm": "arm1",
+  "source_accuracy": 0.8837209302325582,
+  "sources": [
+    "COVID-19 Radiography",
+    "Cohen et al.",
+    "Hawking32/Sethy",
+    "RSNA"
+  ],
+  "confusion_matrix": [
+    [
+      288,
+      8,
+      2,
+      2
+    ],
+    [
+      14,
+      82,
+      5,
+      17
+    ],
+    [
+      3,
+      8,
+      0,
+      2
+    ],
+    [
+      2,
+      22,
+      0,
+      276
+    ]
+  ],
+  "confusion_matrix_path": "D:\\ClinFusionAI\\experiments\\phase2_benchmarking\\results\\source_diagnostics\\source_cm_arm1.png"
+}

@@ -1,0 +1,7 @@
+component,hardware,repetitions,mean_ms,median_ms,p95_ms,min_ms,max_ms,note
+"FAISS In-Memory Search Only (bs=1, k=10)",CPU (FAISS IndexFlatIP C++),300,6.3941743332785945,4.770649999045418,18.369615000665366,0.01920000067912042,30.6646000026376,Corresponds to previously reported ~0.05 ms figure
+Image Preprocessing (PIL read + letterbox + norm),CPU (Intel i7/Single Thread),100,35.8430519997637,47.21964999953343,55.48245000118186,5.266899999696761,68.85329999931855,Image decoding and geometric resizing
+"GPU Forward Feature Extraction (Swin-Tiny, bs=1)","GPU (RTX 4060 Laptop 8GB, sync)",100,26.9547689999672,26.23325000058685,32.16341500028647,18.567600000096718,41.935500001272885,Includes torch.cuda.synchronize()
+"GPU Forward Feature Extraction (Swin-Tiny, bs=64 per image)","GPU (RTX 4060 Laptop 8GB, batched)",1280,3.406085234385614,3.4165054687775864,3.4895478906094013,3.2086640625266227,3.6994281250031236,Throughput amortization under batching
+Full End-to-End Visual Retrieval Pipeline (Single Query),CPU + RTX 4060 GPU Full Pipeline,50,60.67894800005888,68.88700000126846,80.31464999803575,29.015500000241445,100.02540000277804,Realistic single-image query latency
+"Gallery Index Construction (6,000 vectors, 768-D)",CPU (FAISS IndexFlatIP),1,168.4320000022126,168.4320000022126,168.4320000022126,168.4320000022126,168.4320000022126,One-time gallery indexing latency

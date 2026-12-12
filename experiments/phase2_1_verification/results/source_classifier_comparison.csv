@@ -1,0 +1,5 @@
+arm,description,source_accuracy,source_predictability
+arm1,Naive Direct Resize,0.8837209302325582,Extremely High (Domain Biased)
+arm2,Aspect-Preserving Letterbox,0.9288645690834473,Extremely High (Domain Biased)
+arm3,Contrast Harmonized (CLAHE),0.9124487004103967,Extremely High (Domain Biased)
+arm4,Robust Outlier Clip + CLAHE,0.9261285909712722,Extremely High (Domain Biased)

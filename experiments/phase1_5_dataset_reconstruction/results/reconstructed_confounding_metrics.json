@@ -1,0 +1,32 @@
+{
+  "phase1_cramers_v": 1.0,
+  "reconstructed_cramers_v": 0.6914476490262603,
+  "metadata_source_accuracy": 0.9774233637116818,
+  "resnet18_source_accuracy": 0.8474758324382384,
+  "swin_silhouette_disease": 0.01622093841433525,
+  "swin_silhouette_source": -0.0012295772321522236,
+  "pca_variance_ratio": [
+    0.10504571348428726,
+    0.05500046908855438
+  ],
+  "contingency_matrix": {
+    "COVID-19": {
+      "COVID-19 Radiography": 3616,
+      "Cohen et al.": 504,
+      "Hawking32/Sethy": 83,
+      "RSNA": 0
+    },
+    "Non-COVID Pneumonia": {
+      "COVID-19 Radiography": 0,
+      "Cohen et al.": 242,
+      "Hawking32/Sethy": 16,
+      "RSNA": 6012
+    },
+    "Normal": {
+      "COVID-19 Radiography": 0,
+      "Cohen et al.": 18,
+      "Hawking32/Sethy": 13,
+      "RSNA": 20672
+    }
+  }
+}

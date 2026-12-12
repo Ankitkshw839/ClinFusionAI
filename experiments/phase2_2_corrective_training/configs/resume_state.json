@@ -1,0 +1,23 @@
+{
+  "phase": "2.2",
+  "project_name": "ClinFusion AI Phase 2.2 Corrective Training",
+  "status": "PAUSED_FOR_RESUMPTION",
+  "pause_timestamp": "2026-11-16T22:02:17+05:30",
+  "completed_experiments": [
+    "E01: efficientnet_b0_arm2_seed42",
+    "E02: efficientnet_b0_arm2_seed123",
+    "E03: efficientnet_b0_arm2_seed456",
+    "E04: efficientnet_b0_arm4_seed42",
+    "E05: efficientnet_b0_arm4_seed123",
+    "E06: efficientnet_b0_arm4_seed456",
+    "E07: swin_tiny_arm2_seed42"
+  ],
+  "remaining_experiments": [
+    "E08: swin_tiny_arm2_seed123",
+    "E09: swin_tiny_arm2_seed456",
+    "E10: swin_tiny_arm4_seed42",
+    "E11: swin_tiny_arm4_seed123",
+    "E12: swin_tiny_arm4_seed456"
+  ],
+  "next_to_run": "E08"
+}

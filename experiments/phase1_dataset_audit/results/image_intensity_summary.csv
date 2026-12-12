@@ -1,0 +1,4 @@
+source,label,count,mean_intensity,std_of_mean_intensity,mean_pixel_std,min_intensity_mean,max_intensity_mean,median_intensity_mean,p01_mean,p99_mean
+COVID-19,COVID-19,3616,139.52,25.03,54.65,3.7,240.16,147.6,15.03,221.21
+RSNA,Normal,20672,129.56,23.29,60.7,0.43,255.0,135.69,5.02,226.3
+RSNA,Pneumonia,6012,126.14,23.75,57.69,0.32,255.0,131.21,4.84,218.78

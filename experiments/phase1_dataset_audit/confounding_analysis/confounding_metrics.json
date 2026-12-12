@@ -1,0 +1,50 @@
+{
+    "chi_square_statistic": 30300.0,
+    "chi_square_p_value": 0.0,
+    "cramers_v": 0.9999834971243728,
+    "kruskal_mean_intensity_stat": 817.4468977933876,
+    "kruskal_mean_intensity_p": 8.686446310387916e-180,
+    "kruskal_pixel_std_stat": 628.707019665306,
+    "kruskal_pixel_std_p": 9.550655302693307e-139,
+    "metadata_source_classifier": {
+        "model": "LogisticRegression",
+        "features": [
+            "width",
+            "height",
+            "aspect_ratio",
+            "mean_intensity",
+            "std_intensity",
+            "median_intensity",
+            "p01_intensity",
+            "p99_intensity",
+            "file_size_bytes"
+        ],
+        "test_accuracy": 1.0,
+        "test_roc_auc": 1.0,
+        "test_precision": 1.0,
+        "test_recall": 1.0,
+        "test_f1": 1.0,
+        "confusion_matrix": [
+            [
+                2631,
+                0
+            ],
+            [
+                0,
+                399
+            ]
+        ]
+    },
+    "random_forest_accuracy": 1.0,
+    "feature_importances": {
+        "height": 0.43945437604297266,
+        "width": 0.3652981539083271,
+        "file_size_bytes": 0.17295714050887212,
+        "p99_intensity": 0.01724061884390865,
+        "p01_intensity": 0.002508801726904864,
+        "median_intensity": 0.0010940812261790245,
+        "std_intensity": 0.0010457660144847485,
+        "mean_intensity": 0.0004010617283509612,
+        "aspect_ratio": 0.0
+    }
+}

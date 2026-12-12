@@ -1,0 +1,54 @@
+{
+  "experiment_code": "E07",
+  "experiment_id": "swin_tiny_arm2_seed42",
+  "best_val_epoch": 4,
+  "best_val_f1": 0.8317338071522126,
+  "training_duration_sec": 581.1710712909698,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6118759672906664,
+      "train_acc": 0.7382222222222222,
+      "val_acc": 0.6933333333333334,
+      "val_f1_macro": 0.6971397657930782,
+      "epoch_time_sec": 173.08758068084717,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4234970291190677,
+      "train_acc": 0.8168888888888889,
+      "val_acc": 0.7758333333333334,
+      "val_f1_macro": 0.7786533942103882,
+      "epoch_time_sec": 104.54488587379456,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3500162232716878,
+      "train_acc": 0.8491111111111111,
+      "val_acc": 0.7691666666666667,
+      "val_f1_macro": 0.7731646864773799,
+      "epoch_time_sec": 104.933349609375,
+      "is_best": false
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.29543411297268335,
+      "train_acc": 0.8695555555555555,
+      "val_acc": 0.8325,
+      "val_f1_macro": 0.8317338071522126,
+      "epoch_time_sec": 107.08620357513428,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.24513260912895202,
+      "train_acc": 0.8926666666666667,
+      "val_acc": 0.8258333333333333,
+      "val_f1_macro": 0.8265106415423061,
+      "epoch_time_sec": 91.15099024772644,
+      "is_best": false
+    }
+  ]
+}

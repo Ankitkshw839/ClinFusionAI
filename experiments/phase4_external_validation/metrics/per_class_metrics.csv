@@ -1,0 +1,4 @@
+class_name,support,swin_sensitivity,swin_specificity,swin_precision,swin_f1,swin_roc_auc,dn_sensitivity,dn_specificity,dn_precision,dn_f1,dn_roc_auc
+Normal,304,0.14145,0.97955,0.7963,0.24022,0.46539,0.11513,0.98141,0.77778,0.20057,0.62604
+Non-COVID Pneumonia,505,0.50693,0.95252,0.94118,0.65894,0.84662,0.4,0.70623,0.6711,0.50124,0.6287
+COVID-19,33,0.66667,0.38937,0.04264,0.08015,0.52092,0.63636,0.41286,0.04234,0.0794,0.5846

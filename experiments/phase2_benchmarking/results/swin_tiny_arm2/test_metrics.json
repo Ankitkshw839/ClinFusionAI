@@ -1,0 +1,67 @@
+{
+  "accuracy": 0.7116666666666667,
+  "balanced_accuracy": 0.7116666666666666,
+  "precision_macro": 0.7849983198343754,
+  "recall_macro": 0.7116666666666666,
+  "f1_macro": 0.7090579386895718,
+  "precision_weighted": 0.7849983198343754,
+  "recall_weighted": 0.7116666666666667,
+  "f1_weighted": 0.7090579386895718,
+  "roc_auc_ovr": 0.920828125,
+  "confusion_matrix": [
+    [
+      183,
+      217,
+      0
+    ],
+    [
+      18,
+      379,
+      3
+    ],
+    [
+      26,
+      82,
+      292
+    ]
+  ],
+  "per_class_metrics": {
+    "Normal": {
+      "true_positives": 183,
+      "false_negatives": 217,
+      "false_positives": 44,
+      "true_negatives": 756,
+      "sensitivity": 0.4575,
+      "specificity": 0.945,
+      "ppv": 0.8061674008810573,
+      "npv": 0.7769784172661871,
+      "f1_score": 0.583732057416268
+    },
+    "Non-COVID Pneumonia": {
+      "true_positives": 379,
+      "false_negatives": 21,
+      "false_positives": 299,
+      "true_negatives": 501,
+      "sensitivity": 0.9475,
+      "specificity": 0.62625,
+      "ppv": 0.5589970501474927,
+      "npv": 0.9597701149425287,
+      "f1_score": 0.7031539888682745
+    },
+    "COVID-19": {
+      "true_positives": 292,
+      "false_negatives": 108,
+      "false_positives": 3,
+      "true_negatives": 797,
+      "sensitivity": 0.73,
+      "specificity": 0.99625,
+      "ppv": 0.9898305084745763,
+      "npv": 0.8806629834254144,
+      "f1_score": 0.8402877697841727
+    }
+  },
+  "loss": 0.6544120121002197,
+  "split": "test",
+  "num_samples": 1200,
+  "confusion_matrix_path": "D:\\ClinFusionAI\\experiments\\phase2_benchmarking\\visualizations\\swin_tiny_arm2\\test_confusion_matrix.png"
+}

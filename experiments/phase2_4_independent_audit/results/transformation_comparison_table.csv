@@ -1,0 +1,8 @@
+parameter,phase2_2_arm2,phase2_3_arm2,phase2_2_arm4,parity_status
+Input Mode Standardization,PIL Image.convert('L') (Grayscale uint8),PIL Image.convert('L') (Grayscale uint8),PIL Image.convert('L') (Grayscale uint8),IDENTICAL
+Percentile Clipping (1st-99th),NONE (if self.arm == 'arm4'),NONE (if self.arm == 'arm4'),"APPLIED (np.percentile 1.0, 99.0)",IDENTICAL across Arm 2
+Aspect-Preserving Geometry,Letterbox pad to square (fill=0),Letterbox pad to square (fill=0),Letterbox pad to square (fill=0),IDENTICAL
+Spatial Downsampling,Bicubic Interpolation -> 224x224,Bicubic Interpolation -> 224x224,Bicubic Interpolation -> 224x224,IDENTICAL
+CLAHE Contrast Equalization,"NONE (if self.arm in ['arm3', 'arm4'])","NONE (if self.arm in ['arm3', 'arm4'])","APPLIED (clipLimit=2.0, grid=(8,8))",IDENTICAL in CODE (Report Typo in Phase 2.3)
+Tensor Conversion & Channels,"to_tensor() [0,1] float32 + repeat(3,1,1)","to_tensor() [0,1] float32 + repeat(3,1,1)","to_tensor() [0,1] float32 + repeat(3,1,1)",IDENTICAL
+Channel Normalization,"ImageNet mean=[0.485,0.456,0.406], std=[0.229,0.224,0.225]","ImageNet mean=[0.485,0.456,0.406], std=[0.229,0.224,0.225]","ImageNet mean=[0.485,0.456,0.406], std=[0.229,0.224,0.225]",IDENTICAL

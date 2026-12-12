@@ -1,0 +1,10 @@
+Hardware Report - Phase 0
+=========================
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+VRAM: 8188 MiB (Total) / ~7640 MiB (Free)
+RAM: 16463 MB (Total) / ~6287 MB (Free)
+C: Free Space: ~10.7 GB (CRITICAL - DO NOT USE FOR STORAGE)
+D: Free Space: ~288 GB (PRIMARY STORAGE FOR ClinFusionAI)
+Python Version: 3.10.0
+PyTorch Version: 2.5.1+cu121
+CUDA Version: 12.1 (PyTorch build) / 12.8 (System Toolkit)

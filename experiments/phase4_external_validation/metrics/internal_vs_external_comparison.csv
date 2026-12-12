@@ -1,0 +1,11 @@
+model,metric,internal_test (N=4828),external_test (N=842),absolute_difference,relative_change_%
+Swin-Tiny,Overall Accuracy,0.81607,0.38124,-0.43483,-53.28
+Swin-Tiny,Macro-F1,0.81007,0.32644,-0.48363,-59.7
+Swin-Tiny,Normal F1,0.86181,0.24022,-0.62159,-72.13
+Swin-Tiny,Pneumonia F1,0.62094,0.65894,0.038,6.12
+Swin-Tiny,COVID-19 F1,0.94747,0.08015,-0.86732,-91.54
+DenseNet121,Overall Accuracy,0.7993,0.30641,-0.49289,-61.66
+DenseNet121,Macro-F1,0.80174,0.2604,-0.54134,-67.52
+DenseNet121,Normal F1,0.84484,0.20057,-0.64427,-76.26
+DenseNet121,Pneumonia F1,0.5984,0.50124,-0.09716,-16.24
+DenseNet121,COVID-19 F1,0.962,0.0794,-0.8826,-91.75

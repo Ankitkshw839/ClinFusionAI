@@ -1,0 +1,6386 @@
+{
+  "total_groups": 28609,
+  "multi_image_groups": 1065,
+  "multi_source_groups": 306,
+  "multi_class_groups": 285,
+  "multi_patient_groups": 645,
+  "conflicting_label_clusters": [
+    {
+      "leakage_group_id": "GRP_000017",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "00436515-870c-4b36-a041-de91049b9ab4.dcm",
+        "553e5581-e9ac-44da-9a81-a95ed7320afd.dcm",
+        "8f34b24c-0ee6-4588-b45a-0eeff6ac325d.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_000027",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "0088be53-27f2-4c30-882b-a73a3a5c8c71.dcm",
+        "236f9fa0-0a74-492d-b9ae-45f0d685ca9b.dcm",
+        "32a5977f-f8ab-41c9-9b51-5387248e4675.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000031",
+      "num_images": 408,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al.",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "009482dc-3db5-48d4-8580-5c89c4f01334.dcm",
+        "00f2de16-a231-40c3-9a5f-8198f530a4b0.dcm",
+        "017c7b5b-618e-4bc9-943c-04c6a988d992.dcm",
+        "02f6ab3b-7793-4d67-87e3-868911a399b7.dcm",
+        "03f43302-39f0-48a1-ae3d-0c6c611b9302.dcm",
+        "040d29d8-e737-4236-9466-649256f9ca53.dcm",
+        "042bde1a-88c1-4ae5-af0c-1a409e1e09ee.dcm",
+        "05ff7ddc-3fb7-4378-ac14-a10a08c64aaf.dcm",
+        "06a2ae98-575c-40c3-a32b-d0c80fee06c5.dcm",
+        "08a5a06e-f9a5-4e0d-abd2-e4d8ee005fb7.dcm",
+        "08a74d38-bb50-4c38-9e41-7fd0976d428d.dcm",
+        "08ae6c0b-d044-4de2-a410-b3cf8dc65868.dcm",
+        "0989935f-d8e5-4b59-a72e-077da14ba7f6.dcm",
+        "0a23debc-fa30-486f-9555-750be017ae75.dcm",
+        "0b424b41-7f38-4c70-840d-dbc5d6901c78.dcm",
+        "0b667844-0121-4eed-9a95-b670061a7a83.dcm",
+        "0bb3e7f7-bcb1-4dd5-b9ba-ce5c6eaa9ba0.dcm",
+        "0bbdddaa-499c-47cb-a6cc-a67faa4ec135.dcm",
+        "0bdf0a38-17a9-42e0-935f-f9240e1fab77.dcm",
+        "0c00260e-8326-458d-9e91-a731488717b2.dcm",
+        "0c652b5b-8d2e-4c10-8dcd-a47ad0caf39b.dcm",
+        "0f4c38f3-854f-4f74-9051-59c801a6c859.dcm",
+        "0f8c91da-7e03-480e-8760-1604b1d53c97.dcm",
+        "1149a2ab-1e6e-42a3-b850-27486c330a87.dcm",
+        "153b7c2b-4909-4dca-8579-9523582bc4fe.dcm",
+        "15c262ab-4ec6-4b19-8172-3aaf662e05c3.dcm",
+        "15caed66-ea48-488f-8c54-4f6debd7645d.dcm",
+        "15fb2749-8cc5-4bdc-b0f4-fca4e2443aa9.dcm",
+        "17924737-81b7-4dd1-9d9b-2d75af022f8f.dcm",
+        "17a8f738-d00a-4198-9c1d-29d3fd2e1145.dcm",
+        "17c89271-2986-4e49-be3c-b925e0925515.dcm",
+        "1800cf3a-5e9c-41b8-9a2f-d5b84259b6d8.dcm",
+        "181f1705-1f44-4768-8f36-547c4e7c4d90.dcm",
+        "183c08d2-a4e6-4e2e-80b4-a547d6f0ed5c.dcm",
+        "1874dc77-19f2-4694-aa8c-0e1beb958f4e.dcm",
+        "1912ce46-e8aa-4505-83b4-5a55066d5591.dcm",
+        "1ccf9c68-7db2-4170-b118-2b390c4bac7d.dcm",
+        "1dcc3cdf-c92f-42d1-a0fb-3d0ee823a67a.dcm",
+        "1f0d06c7-de90-491e-ab76-58f62575a35a.dcm",
+        "22cc0373-ff46-4c3c-847f-e9bd2afed4f5.dcm",
+        "23bbe0bf-8131-4082-b5d1-d9cc4dfeb188.dcm",
+        "23e9b940-daea-4092-a2c5-6c92bb615e25.dcm",
+        "25d3bbc4-580d-40d1-9b4f-b29bf9741b93.dcm",
+        "28335a47-9710-4435-ab96-62b50556f99b.dcm",
+        "2a4d8b72-ec29-4bf9-849c-3c518bd07ba4.dcm",
+        "2d8258d0-7dd4-4de2-a3f7-9501e25883e7.dcm",
+        "2ed28305-1b61-44f5-ba2c-a8f54635ddb2.dcm",
+        "3168b733-12d4-475e-8789-8c8b230743c4.dcm",
+        "322bc6ed-ee75-441f-b390-8cebf1f1fb82.dcm",
+        "33f3c9d7-b9ff-45a2-bb59-c6e9d5cf1454.dcm",
+        "3473faaf-3f36-433b-aa8f-4e69a9948d18.dcm",
+        "34795b7d-4e44-4ebf-80b6-7c9317569664.dcm",
+        "36664b0f-d7cb-438b-9318-0f890fb8129c.dcm",
+        "367afc86-b902-4146-b7d5-fa22ff6a9dd2.dcm",
+        "37ae5f8b-8504-479e-bdbd-58dc6158f0f6.dcm",
+        "37c522d1-93b0-4b70-9cf7-3ae932a7a70e.dcm",
+        "38158e52-8b85-4a90-b09b-92cb9ebaf70b.dcm",
+        "38d9077e-e395-4460-b7ea-513072d256db.dcm",
+        "396d1f4b-6370-48ba-a3ab-3a891085934c.dcm",
+        "39e0da85-7c4a-4309-9fc3-26fa0f56f950.dcm",
+        "3a0dc890-7a6b-47b7-bd54-832a2b7c9121.dcm",
+        "3c6c5d28-22ea-48f0-a2b5-f170b8908125.dcm",
+        "3cc73009-379c-4b44-984b-d0d117f4dd09.dcm",
+        "3d895c52-0627-42b3-ba67-41a08f387da0.dcm",
+        "3db844f1-9d7c-4072-a982-bc35e05ed46f.dcm",
+        "3e9f3a6f-7f74-4534-b56a-30325bf3c3e2.dcm",
+        "3f189f11-c1f4-47a9-a1b0-886fb7344bc1.dcm",
+        "3f5d46e2-0430-450d-ad40-6b905b283b5e.dcm",
+        "3f78f146-2666-454a-a91b-793dc0943de0.dcm",
+        "4013c4b4-5cd7-41bd-bed5-59c003251ea7.dcm",
+        "40519f48-dcee-454d-a460-5feb88b12ef5.dcm",
+        "4099327d-4b3f-4d64-bda2-9b696870ee01.dcm",
+        "41247428-2833-40c1-9fb2-4e1c59d165af.dcm",
+        "41451629-06df-4c86-b93a-e9f419b9e325.dcm",
+        "4150d141-c98e-4cc1-9a13-1d417e94fffd.dcm",
+        "419b2a4a-4349-4016-93f3-86700d7f503a.dcm",
+        "436e1ed4-19da-4d91-bae2-b06eec8c1a6a.dcm",
+        "43994237-06cd-4bd0-b1d6-5127e3bf0170.dcm",
+        "441f3b0e-190b-4a7a-8d49-e4ba5f2983f8.dcm",
+        "44e4beae-e4d8-432a-9d99-e21efc4664db.dcm",
+        "45ebc3a3-ab24-48c1-bc76-ced6a7f8e081.dcm",
+        "465297a5-dc57-41dd-b3e9-b4da72ca236f.dcm",
+        "4723e9c7-2812-46b0-962d-183008ed0ee8.dcm",
+        "4769fa12-e694-48ce-ad4e-0628e5dd75f0.dcm",
+        "4794359b-25af-4ed9-859d-3a0bdf1e4868.dcm",
+        "4811feff-f912-492c-bbf4-502709dfac6b.dcm",
+        "484481bb-92d7-4f31-930a-ef51f0ebf6ec.dcm",
+        "487fa774-01cd-460c-8a32-8382f995c2e5.dcm",
+        "48d473f6-a2f5-43a8-ac85-9929e2e7bc40.dcm",
+        "496d881e-186d-4035-9754-fc458d63e97c.dcm",
+        "4b59a919-a8db-432f-a60e-ce67bf52c6b1.dcm",
+        "4b8fa5cb-16c1-40e2-8ed4-cd6a40e24049.dcm",
+        "4c5b63e3-d3b4-4cab-9ff6-1e4ae56fd828.dcm",
+        "4c5e29bb-55e7-487b-9c4b-ca54a3551870.dcm",
+        "4c6f2598-e47b-4ad6-bcbe-facfbd761521.dcm",
+        "4cf194e3-ecb0-4c5e-b2e2-fe2af5469937.dcm",
+        "4d7b57bb-c221-43b4-a207-f921772e4d90.dcm",
+        "4d839a29-e065-431c-8cdc-9277432c966f.dcm",
+        "4dd61819-c62d-453f-b473-0e5f82a38e4c.dcm",
+        "4e6559b3-7e58-4344-8f63-d175e0807d4c.dcm",
+        "4f775298-30a8-4204-83e7-e15880dc2d93.dcm",
+        "502a594d-1ecc-4536-9fc4-2c95daf4816b.dcm",
+        "503cee4f-1ffe-478e-b3b7-0ced2ae1d5b0.dcm",
+        "508151f7-ef0b-460d-bc96-b71308c2159e.dcm",
+        "50cb2940-ba0f-4683-9d9e-e42ef3162c3f.dcm",
+        "5251daaa-5b65-431e-934a-cd5a75ad33d8.dcm",
+        "545ffe8b-d4c1-4545-bd2c-4b9114c31dcb.dcm",
+        "577c1d51-14c5-450c-b936-33e259a1bca3.dcm",
+        "590b390c-6d90-4ece-8875-247669e085a2.dcm",
+        "59894658-97ba-4ba2-9fde-50987588f1a7.dcm",
+        "599078da-05b6-4972-a2da-461d02dc5c96.dcm",
+        "5bf1b746-f4c1-41c8-aeeb-b19e42b0dd7b.dcm",
+        "5ca5e850-dfb4-42fb-b5ec-e78d78a55579.dcm",
+        "5e2379c8-e628-472a-876c-3d4136f64a6a.dcm",
+        "5e4e025c-28a8-4c86-8355-18a5895a7627.dcm",
+        "5ed1471a-5bed-43ca-948f-1c06b0b6de5e.dcm",
+        "5f137fa7-6539-499e-b0d5-0e481221bf5a.dcm",
+        "5f8e292d-940e-4f3a-9c5a-fda8338cdf84.dcm",
+        "60d9a224-16b8-49ea-adab-ace0359c257b.dcm",
+        "615aa2bd-c60b-473a-8e6f-d04f406dd034.dcm",
+        "647110e0-1f69-40c8-af7e-e8c3ad526495.dcm",
+        "65e163cd-4f84-4fcc-93b9-7c0c782ce95c.dcm",
+        "6698a813-373d-4d2a-9ecb-89ced5d2c1f8.dcm",
+        "67e6db21-bb11-42e2-ae31-e11ac0596d1a.dcm",
+        "68108123-8750-455d-ba82-667373a00be5.dcm",
+        "68ba8998-bbb0-41d8-bc50-bf4e37ae9ab3.dcm",
+        "6986d39a-4bb8-42f1-84ce-51273becda79.dcm",
+        "698e0d36-b52f-41d2-a65a-b42bbcf67b2a.dcm",
+        "69a6dd33-abbc-46f1-87e0-7b2a5a25bc2d.dcm",
+        "6accf9c4-1818-4ade-9cba-5c7d58be3978.dcm",
+        "6b110a37-e31c-437d-8886-c2e7cd5b2cb2.dcm",
+        "6b98cb48-d6f6-4854-921f-1be1a3b85401.dcm",
+        "6be9c747-a96b-4c54-a8a8-62483c92dd97.dcm",
+        "6c189f10-3da5-4b67-9bc6-51dcf05d4a4a.dcm",
+        "6c3fd3b4-399f-4c21-ae3f-aeadf589962a.dcm",
+        "6c8140b2-dfe0-4fcc-926b-d7be2196af10.dcm",
+        "6e0a4d03-07dd-4e0e-b8d4-9b4998500a70.dcm",
+        "6f3ccbda-6bc1-4bbf-aa49-f789335a22b3.dcm",
+        "6fd83e4a-1233-4be4-96b1-d610980ef0ae.dcm",
+        "6fffa5fe-5911-401c-a17f-ffc5f428c373.dcm",
+        "70424f6d-6b1c-475c-b735-4e368f0c8abd.dcm",
+        "71019686-932a-4b7f-b567-54d6020affc6.dcm",
+        "715caca1-d412-4e0b-bc4c-9828339191eb.dcm",
+        "74504e90-1547-40f1-9059-ade3f2576278.dcm",
+        "7464e292-ecd7-4806-957d-dbab928c9579.dcm",
+        "7468319a-de5b-4b80-87f4-5cb21ab84429.dcm",
+        "74a74448-93e8-4998-890c-25a2832469f5.dcm",
+        "7544fd0a-d7c3-42ac-88ab-449ab6fd0019.dcm",
+        "759add8c-3802-46f2-9cb6-06b092c4e9bb.dcm",
+        "7725f6fc-d01d-4f4c-b0da-dee26ed91f52.dcm",
+        "772f6c48-9dea-44f9-bd4e-e14c0cbef7e2.dcm",
+        "7897d5d2-f56c-4fc0-a036-f9b6f69933f8.dcm",
+        "7908d3ae-c10c-4bc1-a256-42a6b16e90d0.dcm",
+        "793ab674-6264-4f0f-ad35-0931967e86d3.dcm",
+        "7aa4a98a-abff-4b58-b20a-a2c43e5e8379.dcm",
+        "7c5d3a49-2f55-4d46-9357-0a2bba2fc63e.dcm",
+        "7e92a59a-e54d-4947-a3fa-c2369f7d43df.dcm",
+        "7f86fd30-6720-452f-9b42-a82db3cb1d57.dcm",
+        "80915b6d-b13b-4506-98b8-73f6c10dc32d.dcm",
+        "810c9bac-dab2-4cd3-9a1f-93760791b040.dcm",
+        "82c630ab-a9f1-4655-88ca-9d48d3a80bfd.dcm",
+        "82cd9979-23bc-422a-86a4-3987ffccf77b.dcm",
+        "8398c537-9abe-40e2-8d14-551ff9f7587b.dcm",
+        "85a070db-79ec-4c1c-be8f-cb0a684d9f7f.dcm",
+        "85aadfc1-5df3-4076-baf7-c511b627713d.dcm",
+        "86375503-9b51-4796-8806-d4573cd9a532.dcm",
+        "8710f4fd-56f7-49ea-af98-03aab0facd14.dcm",
+        "87cb5aac-ec60-4d29-8f0f-63ee1a43c5c5.dcm",
+        "87dd1f64-dd37-47e6-a2bd-8da9d37e55d6.dcm",
+        "89551f74-8f6e-4f00-884f-1e76ae4c0846.dcm",
+        "8a6d3ef0-a0ba-41a8-886d-b262b00880c3.dcm",
+        "8b2a0124-b7e2-4f8d-bc4d-5f954574856c.dcm",
+        "8be3494d-fe57-47d2-9dd1-ac5db3781850.dcm",
+        "8d0ab9e0-e16d-4394-8b14-5cb4992282be.dcm",
+        "8d428c40-37c4-4a95-bce1-eba03d848db4.dcm",
+        "8de26f7e-0485-412f-9761-c705fb70fb58.dcm",
+        "8f00dec7-85d2-48b7-995a-0a139798320c.dcm",
+        "9088231c-2869-4133-9cd9-d5ede17bcb6a.dcm",
+        "91ea2a5e-e293-4589-81f0-7d6124d20eae.dcm",
+        "91f83ae1-ca25-4777-93d5-72c5995085dd.dcm",
+        "923aa86d-acd7-4115-93a5-23c88ff5cf60.dcm",
+        "9349039d-f052-418e-be33-181237ca8a60.dcm",
+        "93ac49da-e6a4-47ce-8855-3d71a3bc7748.dcm",
+        "95429bc8-363f-49d5-90a3-b4fcbe15c043.dcm",
+        "971dde1a-f458-491c-8c1f-6a0221be4c29.dcm",
+        "97bcb1a3-d10b-402d-a3f0-2c9c4b7ed190.dcm",
+        "989e6d47-37b6-4f50-b875-607bf32db25a.dcm",
+        "98a275b9-9e3c-4adf-bce1-1920bdb47232.dcm",
+        "992fe163-9eed-42c7-aa23-4871eb857229.dcm",
+        "99ad8a84-90fd-460a-9818-263eab12ea0a.dcm",
+        "99ee2e4b-87c3-499c-8e9f-47c6777e60e6.dcm",
+        "9a7493e4-4a5b-4fcd-a3bb-13e724d02ace.dcm",
+        "9aa95c60-ae22-429c-9092-4121a55db655.dcm",
+        "9cd9df10-9991-4eb7-b512-33767409afc5.dcm",
+        "9d598377-c049-4aa2-a9b6-74f15b24424f.dcm",
+        "9e58a954-94fe-47bb-91d6-772163873124.dcm",
+        "9e6db100-5ccb-4a6b-a86c-507acf77e30b.dcm",
+        "9ef52df5-6e16-4448-9eab-9db6dba9bc01.dcm",
+        "9fa98c4a-50fb-46e2-bbc9-67e9c177a088.dcm",
+        "a11e3d4c-8248-452d-8f82-ce10a150416d.dcm",
+        "a1232a0d-19ec-41a6-9f93-c64bb3c44340.dcm",
+        "a1560b8d-89d7-40b0-a47a-981fdc1ae676.dcm",
+        "a183866e-17ce-442d-8e80-1c6bfb81e184.dcm",
+        "a1cffa9d-2487-4273-a0c9-21a67d73ceac.dcm",
+        "a2dce3de-9840-4529-8ee7-f871ece67b55.dcm",
+        "a3b2ac7d-5677-41d8-b884-b2494a1361e0.dcm",
+        "a46f2e04-c730-48a4-916f-2620194cd317.dcm",
+        "a4b25feb-c992-4481-b31e-6367c3dbabb2.dcm",
+        "a59dfd83-e071-490e-850b-4c93fe9c251f.dcm",
+        "a5a1d7a8-e44a-4514-b849-835c602eabc7.dcm",
+        "a5e40953-0f8e-4849-93af-918aa3a974e2.dcm",
+        "a70e224a-e2da-4263-848e-9da196c834af.dcm",
+        "a741b52c-2fe3-434e-bdf3-b012ee8aab48.dcm",
+        "a7ab8ce9-d78b-469e-b596-57aca317e826.dcm",
+        "a8177d0c-5688-40e0-b619-5fdb0f9c2f62.dcm",
+        "a926f112-b852-4ed9-9da8-9b3ae9282d39.dcm",
+        "a93fc3e1-1516-4fb1-8383-46269fee168b.dcm",
+        "aac98e99-3d0f-4bf2-a38b-15d4e764a3ce.dcm",
+        "aad4d661-7bc6-4dba-8c36-0c0c4f77a3b3.dcm",
+        "ac222f9d-d6d1-4e55-8741-9c1de48849d7.dcm",
+        "acbe37cf-0956-43c9-8d1f-097b5aa8c06e.dcm",
+        "ad153890-91bd-4c50-9fac-945401cfcdc6.dcm",
+        "adecfdaa-795c-4d5e-8318-7f02f00b9894.dcm",
+        "ae3638bb-b578-47ed-83d8-92455c7b3069.dcm",
+        "aec8c4ac-c66d-4523-a3df-278d0b7bead7.dcm",
+        "aecf37ea-fe82-4618-bf8e-650d83f2ba42.dcm",
+        "b0081521-3f7e-42af-bd27-b1e908a02b1c.dcm",
+        "b01cc638-77dc-4d41-b88a-1c7a9d041b17.dcm",
+        "b1358746-8e0b-47d6-b653-dcd10b317429.dcm",
+        "b272b6cd-34fa-48a6-96f5-d9123499c120.dcm",
+        "b34945a8-d965-4a56-b38e-968dcf2ae993.dcm",
+        "b607b534-48a2-445d-8579-29ef85752d16.dcm",
+        "b67edc5d-9809-4c86-b2f7-a0a4740d2feb.dcm",
+        "b848084c-ca9f-48b7-865b-3a1761fd9775.dcm",
+        "b92e34d3-0c05-44c2-a98f-add1637f5d4c.dcm",
+        "b936a067-9d6c-43b4-81a3-74ae3be03971.dcm",
+        "ba185597-bb80-4b69-938e-4bff4b87d366.dcm",
+        "ba99dd86-de1a-4bd6-a16e-b6a98e558507.dcm",
+        "bb00533c-5a94-41de-aafd-c1d86cf8e6b6.dcm",
+        "bb6e3490-e500-4174-9884-a98bbb945e2c.dcm",
+        "bbc1e8bf-b669-4629-9344-cf21dc40c972.dcm",
+        "bc0ec7cf-644a-4760-8b51-3defef773c82.dcm",
+        "bca2c151-2431-4595-80c7-75480a196c6e.dcm",
+        "bd0b7f64-8ae8-48c7-8753-aa128fd773ec.dcm",
+        "bd562b4a-0bcd-4d3f-8fe5-b8bfb3875b1c.dcm",
+        "be4fb03a-5028-40b3-8a3c-0508668b446c.dcm",
+        "be6abbfe-1620-4e7e-9b9a-ef8b6d8e5179.dcm",
+        "be9b51ee-5b5d-479a-8ae8-af16c56da0b2.dcm",
+        "bf3b8984-8af2-4ca9-8cdf-ae7ea79aa731.dcm",
+        "bfcf4f1d-95f3-4d21-abb1-e393ce66cacc.dcm",
+        "bfd8ef59-552b-479a-888c-1444384b828b.dcm",
+        "bfe43bfd-5d99-4216-83da-f0e6e918fe28.dcm",
+        "c3bef210-65b4-4bb1-bfa1-15ae213bfa8e.dcm",
+        "c3c2e187-9c3a-46c7-a7e2-6434580c2d99.dcm",
+        "c3d0379c-e6e1-443f-96e9-5086d51d5dde.dcm",
+        "c538cfaa-3ee3-4a05-a67d-0224e244bf34.dcm",
+        "c6478daf-f07c-4d32-a03f-c289c6d916b8.dcm",
+        "c699e783-cff8-4e69-a56a-e4894671c718.dcm",
+        "c6c3be6a-d660-471f-870f-ad784dbb02fa.dcm",
+        "c6fa9952-db9a-42be-9007-4bab222e6a6b.dcm",
+        "c742dbd0-c775-4bc5-a2f1-a45d191473ce.dcm",
+        "c89eeefc-0fe3-43c9-a6d8-0d34c33c376a.dcm",
+        "c8b19efa-518a-4109-9aca-19272ed9c534.dcm",
+        "caf4d7d0-d59f-46df-b95a-c7fbbb6b0996.dcm",
+        "cb549f09-ebee-4b34-8035-ff9756800541.dcm",
+        "cb8f5f20-10fa-4901-94cc-1b884d830c65.dcm",
+        "cbbb9dff-783f-4776-a06b-e1ff22cd6ad2.dcm",
+        "cbc1bba2-a09e-49eb-a8e5-169ebfca2317.dcm",
+        "cc4aafa8-b67b-41c1-a7c5-e7abb1f365df.dcm",
+        "cc96c2cc-bcf2-41a3-ae5b-6502be5fb2f7.dcm",
+        "cca612d6-7140-4420-919b-a0f18aec4315.dcm",
+        "cd579d2f-d3b5-46ea-a91c-ec5ddd59665f.dcm",
+        "cd7158ee-b4bf-4255-a916-c4f49aa5dd44.dcm",
+        "ce1dd088-986c-4ea7-9aa0-a7f022ab769c.dcm",
+        "d0183e7f-16b5-4dec-9190-2141bc78f683.dcm",
+        "d0218b7c-e2f1-413b-939c-14c6e02a195e.dcm",
+        "d05b6b06-c177-4411-9cbb-5d5b91e2ae40.dcm",
+        "d09cd5c9-7f1a-42e4-aa26-aa7cedac3f62.dcm",
+        "d11f1b9d-5015-4e99-bb94-c714de18b765.dcm",
+        "d131669f-1cac-49a0-b432-f3ca8671d38e.dcm",
+        "d1a35ffa-157f-4e1b-8656-72b40ecff775.dcm",
+        "d404b53e-93e4-4dab-8408-35713b4617f9.dcm",
+        "d44096fd-8f79-4823-8b54-59604ccb08dd.dcm",
+        "d448a509-7374-4682-8374-3b6fa243ac13.dcm",
+        "d4c4d222-b66e-46d0-8324-51d22ec81a9e.dcm",
+        "d54e2889-e703-469a-9bea-dd90c34d38a3.dcm",
+        "d593a9b5-6908-4b1f-9d69-f6839734a27b.dcm",
+        "d66dc3af-efc7-401b-8857-351b5b24ab9b.dcm",
+        "d6f778c4-3a9a-4b12-a4d5-a74d04ec431b.dcm",
+        "d7071fbe-b223-4a08-bab2-f378ed039c3e.dcm",
+        "d75b70c6-0082-44fb-82a4-7bc03145580e.dcm",
+        "d85b98d0-f007-4ac6-bd32-e7e2d705aa79.dcm",
+        "d8a9e6dc-7314-4ab7-b978-1b2879333bd0.dcm",
+        "d967c678-30f0-48b4-9563-167e746e972d.dcm",
+        "d9b01ff8-9c05-4d34-af56-689f0fbfef5e.dcm",
+        "da9d4b82-74b6-4a45-b1b6-7c93439f4b57.dcm",
+        "dbccf75d-552b-4c55-aeba-240ec8f82d34.dcm",
+        "dde097c7-02c2-47e0-b154-6d300adc1f7b.dcm",
+        "de54e3a7-5942-4fa9-941f-f147a26643e0.dcm",
+        "df5992a7-1853-49ae-a49e-c21263973cdf.dcm",
+        "dfb0b0dd-27fc-46a8-8c43-f24d0beebf4f.dcm",
+        "e005265a-b7f8-498b-b4f2-c1d162e9bb0f.dcm",
+        "e0323a9a-78e9-4177-b718-891d99c575cc.dcm",
+        "e32a1a4c-1b84-49d7-b32a-6f3f632e1937.dcm",
+        "e36afeec-266a-4aa8-9d47-72fcaa56cf30.dcm",
+        "e86715a3-dba7-479f-b8c3-fd3716578edf.dcm",
+        "e9c5bafe-67ff-47a6-8855-b2257ebddeec.dcm",
+        "ea16d87a-1406-46fe-af11-31c97cccc698.dcm",
+        "eadd770e-f476-4472-aad5-bc6dd92c5e02.dcm",
+        "eae9deb3-2bf7-4e52-aa43-e36b60cc676a.dcm",
+        "ebdce9e1-beba-4412-aa86-9b65c0e1f40d.dcm",
+        "ece3b4bd-20ed-4224-816c-1bc0f33301b4.dcm",
+        "ed9eb455-9856-42af-b719-a755f92da405.dcm",
+        "ee2997f6-3fa5-468d-b710-5adacaa75753.dcm",
+        "eff961ab-9e0a-4297-b4ef-c46617b86a2c.dcm",
+        "f0569475-3656-42fc-ac0a-7fc7ebd8ced7.dcm",
+        "f05d72e2-dfe0-4a1a-8c04-b34874b218d7.dcm",
+        "f0830feb-474c-4435-bc96-70bfd760bfb9.dcm",
+        "f0a1f49a-f67f-4716-97e0-840c83610f6f.dcm",
+        "f2456c22-36bd-40e2-b44a-8c153cf59960.dcm",
+        "f2d5e4d1-e845-488b-9d2a-d3de29920b81.dcm",
+        "f32a14a8-be06-42f0-b757-984c98f7e556.dcm",
+        "f3430463-8389-4ac6-8000-ced039977707.dcm",
+        "f3cad617-4b5e-46df-ba12-a0d2f434468f.dcm",
+        "f41e4af2-787c-4e1f-9d63-573c4665b90f.dcm",
+        "f468acf0-c324-44c8-b60f-65bb2ca843c5.dcm",
+        "f54cc1dd-2929-4b50-a0ed-6778734cd9a7.dcm",
+        "f5c92fed-e929-4944-8658-345ab207ef0b.dcm",
+        "f65f55d8-b3a2-4238-a3ec-f69d1775e85c.dcm",
+        "f6a05a24-1cd8-4eb1-ad7c-5d5fd5d885be.dcm",
+        "f7da035b-b3c6-4288-9e0f-82074cf5473d.dcm",
+        "f8339422-793f-40c2-8fec-34f8aa036bb0.dcm",
+        "f8fda666-c689-4416-bd0b-9c690511ca69.dcm",
+        "fa12fd68-820d-450b-9e36-589caa97a286.dcm",
+        "fa1c922d-6651-46bb-99c8-33c51ce612c6.dcm",
+        "fa252d6a-dfcf-41bb-8089-6fe5cd196abf.dcm",
+        "fa77a4cf-1db1-483f-af3d-c2be04c3e1f1.dcm",
+        "fb3e28f5-b1a3-4e67-82af-09e2746b5624.dcm",
+        "fc164842-b109-4f1f-9f60-e8f2358ddf00.dcm",
+        "fc5e51d0-cd76-45c1-a95b-a6bc6dd5b141.dcm",
+        "fca8b18a-9851-4115-af53-6d7540820888.dcm",
+        "fee51f1f-1143-4609-ad3f-baefbfbdc1f1.dcm",
+        "ff21f6b8-5ebc-4097-a402-54d203884923.dcm",
+        "ff3c2e94-b672-4bd2-8073-e9a4b6d9294d.dcm",
+        "COVID-1102.png",
+        "COVID-1105.png",
+        "COVID-1191.png",
+        "COVID-1194.png",
+        "COVID-1195.png",
+        "COVID-130.png",
+        "COVID-1305.png",
+        "COVID-1308.png",
+        "COVID-1311.png",
+        "COVID-175.png",
+        "COVID-1835.png",
+        "COVID-186.png",
+        "COVID-189.png",
+        "COVID-2277.png",
+        "COVID-2446.png",
+        "COVID-2533.png",
+        "COVID-2639.png",
+        "COVID-2945.png",
+        "COVID-2946.png",
+        "COVID-3244.png",
+        "COVID-331.png",
+        "COVID-3315.png",
+        "COVID-3353.png",
+        "COVID-3421.png",
+        "COVID-367.png",
+        "COVID-492.png",
+        "COVID-778.png",
+        "COVID-780.png",
+        "SARS-10.1148rg.242035193-g04mr34g04a-Fig4a-day7.jpeg",
+        "SARS-10.1148rg.242035193-g04mr34g04b-Fig4b-day12.jpeg",
+        "ryct.2020200034.fig5-day0.jpeg",
+        "ryct.2020200034.fig5-day4.jpeg",
+        "ryct.2020200034.fig5-day7.jpeg",
+        "1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-001-fig2a.png",
+        "1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-001-fig2b.png",
+        "1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4a.png",
+        "1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4b.png",
+        "covid-19-pneumonia-44-day-0.jpeg",
+        "covid-19-pneumonia-44-day-8.jpeg",
+        "wong-0002.jpg",
+        "wong-0003.jpg",
+        "wong-0004.jpg",
+        "16583_1_1.jpg",
+        "16583_3_1.jpg",
+        "000001-9-a.jpg",
+        "000001-9-b.jpg",
+        "000002-11-a.jpg",
+        "000002-11-b.jpg",
+        "000001.jpg",
+        "000002-16.jpg",
+        "000008-8.jpg",
+        "000009-5.jpg",
+        "000016.jpg",
+        "000017-1.jpg",
+        "000024-1.jpg",
+        "000025-1.jpg",
+        "22ebbc464e16ea1217228e3c9f4935_jumbo.jpeg",
+        "b3bf8a2639dc735c8b5c9d75be18a7_jumbo.jpeg",
+        "1538fbfe9d0872739b00f5a51e4fdc_jumbo.jpeg",
+        "49eca411aa2d4ccd73df21a209a551_jumbo.jpeg",
+        "COVID19(487).jpg",
+        "COVID19(566).jpg",
+        "COVID19(567).jpg",
+        "COVID19(568).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000045",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0100515c-5204-4f31-98e0-f35e4b00004a.dcm",
+        "51db6790-fd3a-4148-8dcd-efd11efadcdb.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000056",
+      "num_images": 125,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "01469010-0fab-4a07-86c6-962996ce2ca0.dcm",
+        "063f63c9-7e5b-4360-8d19-0060d849fdbc.dcm",
+        "06e30df6-253e-4a03-b16e-49305fb0f165.dcm",
+        "075ba3ee-9545-4f5b-8d97-e6d0ffd57e3b.dcm",
+        "0c5036ec-06d1-443c-ae90-779617e10cc7.dcm",
+        "0e1a2d64-c6fd-4b32-946c-b02a2d575c63.dcm",
+        "11b2df19-6f41-488f-8b84-4fdb6b81fd1b.dcm",
+        "11da9a9c-5b85-46a9-8c72-a612844d8db6.dcm",
+        "1260a8e0-dad4-4b75-8448-0c54c1e21f84.dcm",
+        "13ebcd6e-6a66-40c4-9d58-a5c177f8b037.dcm",
+        "2d8aa8bb-f2f3-4da0-93f6-5e92d02481ed.dcm",
+        "2f34acfd-e6bd-46ec-b575-4efa1df5ff8a.dcm",
+        "316fab3c-9214-470b-9fac-594f87ab92bf.dcm",
+        "319381e2-67f9-4fb1-85fc-a8999515f25b.dcm",
+        "3295c5b1-e285-407e-93c3-13f9fd636276.dcm",
+        "34033f0c-2a11-41f0-bd6b-116d3a2c3495.dcm",
+        "3537a092-af77-448a-9cfb-f28903403012.dcm",
+        "35655657-e359-45c4-bd56-1ce90ddaebed.dcm",
+        "37b37037-486d-494d-948a-5d66d308dd45.dcm",
+        "39efe67e-f7a2-4042-8525-062c18aa96f9.dcm",
+        "3cc57eeb-c3e0-407d-834f-2a1f417d157a.dcm",
+        "3f9cbb35-7549-47f6-838d-c079cb86bb42.dcm",
+        "3fa88194-1c6d-47fc-bada-33164240735f.dcm",
+        "43a001a3-43e0-4627-8f4e-194f570d1878.dcm",
+        "46a46b58-a96b-438b-9742-ade04045c9fb.dcm",
+        "490bfbde-9177-4544-bc0b-f5b33d3f6bb5.dcm",
+        "4ab48b9c-1a32-4c7e-ac5c-4eeb0105a9d0.dcm",
+        "4ed5b2b2-9aa1-49f2-84e6-4f634744039e.dcm",
+        "4ee90e83-36d0-410b-95a3-8eda193d7eb3.dcm",
+        "4f9042e1-9a6c-4c81-8006-c19faff7a248.dcm",
+        "52e21c71-71d1-40cb-9b5c-389fd41db723.dcm",
+        "543ca01d-ba30-40ce-80ed-96bc4a9ddba3.dcm",
+        "635e4332-bc10-421c-a5cb-7fc5ee1995b2.dcm",
+        "63f29622-7924-46cf-bffd-3508875ffbcf.dcm",
+        "65ae78e3-b034-42eb-8bda-e56a3390f317.dcm",
+        "6648e4d4-8073-454a-83a6-f3e7fe775a0b.dcm",
+        "66b315be-43f0-4476-90d3-8c148b6e18bd.dcm",
+        "67c8fe1f-1823-4ccb-adae-f87ea3193425.dcm",
+        "68502c9f-dc74-430c-a839-4625710a62b9.dcm",
+        "69affe5b-c780-4488-8e0b-4de2e1c014d5.dcm",
+        "6a17292a-fcef-423b-a7a2-046b6923d559.dcm",
+        "6a27df31-6544-4fb5-8ebb-11311e6393f9.dcm",
+        "6bde463a-d52c-4730-9833-091fc1fef528.dcm",
+        "6caee0d7-2339-4d52-a429-a098a6cbfe0a.dcm",
+        "6e318106-e492-45f7-9393-dd642359f08f.dcm",
+        "742bb3ca-01c7-4368-ac6a-1a276b2adbd9.dcm",
+        "74ead0c4-bddb-4660-8831-210c9c5b8d9e.dcm",
+        "766e9b9b-1eeb-44e1-90e6-5cc3062bff97.dcm",
+        "78043d25-8992-46b6-b846-ffbfafbe6b6a.dcm",
+        "7820e3bb-b904-4d1f-ab4a-2822209e62ee.dcm",
+        "78e4fc80-5353-45aa-883e-994764b6fcd1.dcm",
+        "7ba10ccd-c6a4-4a4e-a709-9cf7d6f7784a.dcm",
+        "7d642b47-1b85-4378-884a-6ad043173585.dcm",
+        "80582cf2-79e4-4dbc-bb99-69892d19b04f.dcm",
+        "89ec20d9-899f-4788-90c8-2f4c936b26b6.dcm",
+        "8c4913dd-4992-4c62-9e48-37f2fdcf6c18.dcm",
+        "8f486c13-cd02-4c32-8b23-8c492cc27cfd.dcm",
+        "900f15a4-2f0e-45bb-bc46-29bc13723d17.dcm",
+        "905105aa-6683-45ad-8f43-9f636fc8308c.dcm",
+        "92a6ef67-b95c-4e7c-9203-9fac022e24d4.dcm",
+        "93a599ef-84c1-479f-b8a8-a98a5689c511.dcm",
+        "93f035f7-32f7-44f6-8d9a-3fe67b03fe10.dcm",
+        "953fa799-1ba9-4e45-b4b1-2c1c39966412.dcm",
+        "992e0045-7de4-476b-bb57-91d860ef4f51.dcm",
+        "99816d02-463f-49a6-9d3d-894675a31058.dcm",
+        "9b1df62b-c463-4379-99dd-6e0fa8b89db5.dcm",
+        "9f3c08be-0b3a-413d-aade-4bc74cee30b7.dcm",
+        "a2ec39cf-b9ee-4e79-b6f9-c7a2ad78009f.dcm",
+        "a4a28a4f-9496-430c-8cc1-cff2b44ac359.dcm",
+        "a4fcc47d-f7aa-485e-b6c2-359f1341a9fc.dcm",
+        "ac282951-7cd1-4e12-9a60-d11351383af6.dcm",
+        "adea503e-89ce-4e46-97f2-e692bf9729ca.dcm",
+        "ae781ca0-acb7-4ab5-8566-cfd3b474ef42.dcm",
+        "aef642fe-7242-47b8-8aac-971eb052d9fb.dcm",
+        "b180c8c3-adad-4d7c-aa3e-1e352f95bee8.dcm",
+        "b1c0e005-6c1f-4231-b878-415b4cf1b578.dcm",
+        "b25d628e-9ace-4a6a-8105-407cc87d3cbf.dcm",
+        "b3ff1c48-e9c7-452e-8004-6d5f488e9179.dcm",
+        "b7b3da7f-7b03-4113-b832-e1aa2c46580a.dcm",
+        "b8cf9f96-ccb2-4465-a1ab-386ff38889f9.dcm",
+        "b9b65900-2ff9-4d1d-8dde-80990a82974f.dcm",
+        "ba652b03-e12d-4c42-bc2f-8a6865ecd164.dcm",
+        "bb410935-73c2-4088-acec-9cb69b898cd9.dcm",
+        "bc50a164-53f1-4e3d-9949-09133238944e.dcm",
+        "bc5260f2-1f64-4b80-8384-f836324c67e9.dcm",
+        "bcc8a986-05aa-4caf-b556-20a83daad924.dcm",
+        "c52238be-8bf4-42d2-98d1-361fe0447b14.dcm",
+        "c56bf90e-e3c4-4e0b-9d67-9fcbd82572db.dcm",
+        "c61e57d7-952d-49ba-9bb6-da27b034478a.dcm",
+        "c690b934-d426-4f97-a515-c6a29e0cd75c.dcm",
+        "caa20ea7-c5dd-4e93-bdde-b09a380fb314.dcm",
+        "cac1d90d-097e-4125-ba66-ebe2e56b6569.dcm",
+        "cf220ea1-8751-4c2c-9e3d-7d5430ef538f.dcm",
+        "d1d01959-a2d0-4168-b6bf-463b32923198.dcm",
+        "d3d8c07b-5efb-45e0-8b29-559cd2730333.dcm",
+        "d535a3c8-c4a4-4856-b5cd-17f6332eac8b.dcm",
+        "d73a6fca-3ece-4c87-83da-cc0c3ff5ad8b.dcm",
+        "d9eb090f-c64f-48a1-b38d-519d4dad2831.dcm",
+        "da232efe-5a6e-41d7-adac-27eeb671cb61.dcm",
+        "dcdfb34c-a7f5-4aff-bcbe-f3ae676152ff.dcm",
+        "ddbca073-a2df-4012-bdcf-428e3c159188.dcm",
+        "dec135f6-ab35-40d6-8731-fdf68fdd76c8.dcm",
+        "e2d04f6e-b30d-4454-8200-815b05343f2b.dcm",
+        "e4ccb223-a809-44d6-a56a-b3c1031c802a.dcm",
+        "e5b7af25-6d6c-4846-a83b-5e072bdfb573.dcm",
+        "e60ac83d-b202-4f51-9b5c-d0f8cf24ca15.dcm",
+        "e660384d-3cd7-4a42-bfa3-c64552f55e33.dcm",
+        "e8b77cef-4d4e-409c-9674-6c6c3dae8729.dcm",
+        "eb80a466-3ba1-44cc-8896-e150604a2b54.dcm",
+        "ee4288c1-fcff-4761-93e2-54d2e6fc771f.dcm",
+        "ef3ed802-8380-49e9-92d8-7750e6a7fe82.dcm",
+        "f2e4c367-947c-48ad-be63-2a1879f7b280.dcm",
+        "f3a3590f-55d7-4da6-80bc-2cb7736e8777.dcm",
+        "f65222d9-14c9-429f-b4a4-97faa79ad44c.dcm",
+        "f8aea454-db83-4024-ac88-400a1cc955e3.dcm",
+        "f9a41f85-2c42-4b7a-bc19-b0cf75e22d7d.dcm",
+        "fadb0cca-fc28-4db8-9cb9-acad066ed8fa.dcm",
+        "COVID-2783.png",
+        "COVID-2923.png",
+        "COVID-2952.png",
+        "COVID-3155.png",
+        "COVID-3205.png",
+        "COVID-3345.png",
+        "COVID-3418.png",
+        "COVID-704.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000087",
+      "num_images": 43,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al.",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "01d4fa0f-97a0-4522-b0d8-134400db2a3e.dcm",
+        "082fb468-30f1-43c1-ac04-62d16fdd883b.dcm",
+        "0cb05380-5ae8-46de-8585-41b5323d7c65.dcm",
+        "184ef9f7-6954-4834-817b-9dc9ee976847.dcm",
+        "321d8cc5-0fc3-43de-b12f-851515e800d5.dcm",
+        "32f1f953-db5b-459c-bb4f-4b785ee2c3a2.dcm",
+        "43450dc4-b305-41fd-98b0-0fca3c3a407c.dcm",
+        "47d2d336-d6c4-428c-8403-3d41a6290f10.dcm",
+        "576c787c-993e-48ce-9a7b-9ee90661a0f4.dcm",
+        "57835e6c-04e7-4e8f-9570-da0a6bef6b31.dcm",
+        "589b6a07-9b6d-4945-aa24-658ad0221d60.dcm",
+        "5b0c3016-c88d-4b19-82f8-bee204b8e12c.dcm",
+        "6a778bf7-2bbd-4804-9d81-38eca7019ffe.dcm",
+        "6d323ed6-62f7-4033-bad8-18c3091fc616.dcm",
+        "7081380a-00a7-49a5-b574-a7f8a41f582d.dcm",
+        "79319bc4-8e67-469b-8b9c-5ddfb2444749.dcm",
+        "79398af7-b117-4371-b174-9a7644c12e06.dcm",
+        "7e947811-1242-42b0-b378-d77487f3b9d7.dcm",
+        "7f81fcb5-397d-4a3e-acaf-6837b5fc19d6.dcm",
+        "8760b0b3-fbb7-4e33-a462-043098549f2b.dcm",
+        "8a6eb7c9-81ff-43c3-81d8-85922e96507e.dcm",
+        "8f664785-3fed-4146-a80b-e844738feff0.dcm",
+        "a108c5e8-49d7-4ec4-ac83-a5cb0442e536.dcm",
+        "aac8b420-f849-4c60-8486-0155f282633b.dcm",
+        "adf7e674-fb5f-4f3c-a302-961d784bdd48.dcm",
+        "b053417c-836f-4f6f-9224-f9dc286ee6d0.dcm",
+        "b06a0fe5-dd0c-448e-bbbd-b773b17e5537.dcm",
+        "b58e15a4-085f-4d55-91e6-7d219ff570b5.dcm",
+        "bf02deef-f65f-41ac-a126-48a4740e161e.dcm",
+        "c74ce920-5b41-4e9a-938b-abca4aff0c27.dcm",
+        "c7d977ec-9f80-440f-9b72-ec052152742d.dcm",
+        "da69ffb8-40fa-49ea-b11e-9ddff40845e8.dcm",
+        "dd50d374-59d8-4980-8e34-afc060445764.dcm",
+        "e6f5c238-2bfb-4ab3-af53-7966b0277665.dcm",
+        "ed6e3fd5-ac11-4733-befd-aac7c6db0a7b.dcm",
+        "fb8167ad-76f8-4f75-a422-90304c82f9d7.dcm",
+        "fe4f5b3e-c635-48b6-af5b-4b5d79283f3c.dcm",
+        "COVID-2062.png",
+        "COVID-3400.png",
+        "COVID-895.png",
+        "ansu-publish-ahead-of-print-10.1097.sla.0000000000003955-g001-a.png",
+        "ansu-publish-ahead-of-print-10.1097.sla.0000000000003955-g001-c.png",
+        "PNEUMONIA(3739).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000134",
+      "num_images": 7,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "0297e501-88b5-4ec0-a2fd-50a7c70b42eb.dcm",
+        "2a1f4a9f-7b41-4f50-bce3-abd130a42a69.dcm",
+        "44b3b62c-b52b-4a6c-bbad-bd16a4895b6a.dcm",
+        "638cda92-a9c2-4523-a564-4b2c89836c5b.dcm",
+        "8e52b303-1920-4d5d-8487-d86fb4e3e315.dcm",
+        "94a43547-4037-4921-9283-494aa0d5e268.dcm",
+        "e77dfc75-8bdd-4aee-967c-c7d97f9771f8.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_000135",
+      "num_images": 338,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "029a7647-5a1b-45fd-bae0-35e4fa49f785.dcm",
+        "049f7858-3eb5-46a6-a3f9-d19013ea9228.dcm",
+        "05ee72bf-6d12-4ac5-a47e-f43a7ea52a40.dcm",
+        "075686e1-bfe5-4901-b326-1a082ed6b937.dcm",
+        "085a25eb-1ebd-4bf1-b320-7833e7c37553.dcm",
+        "08732533-75c0-45e3-9565-f69307152c23.dcm",
+        "0abbde89-55e8-4b25-ba9b-17a99f84bae0.dcm",
+        "0c17944f-c5d6-4d88-9b77-a5f86d22447b.dcm",
+        "0e56c0b6-399e-43df-91ff-cff36f31c977.dcm",
+        "0fac1fec-6e05-48b6-bf0d-fd5148e4a6ff.dcm",
+        "10363aa1-6671-4c3f-b0ad-d2a7b868ec09.dcm",
+        "111ce23b-b829-4622-b737-68df649d7393.dcm",
+        "12f43927-7592-404e-87c7-4027e114e7ff.dcm",
+        "159b6cd1-8a7f-419a-a299-db96e99d8ab4.dcm",
+        "17c8f17a-b1df-4211-9713-7aff0013f4c1.dcm",
+        "18b3a0ce-d693-4953-992a-4f83bcf89697.dcm",
+        "19761fcf-760f-4a6f-b8ca-1ccf72fd8253.dcm",
+        "1b440724-2e24-4124-b7c7-0bc82015a674.dcm",
+        "1cadf040-18bb-424d-aa1f-2e6fa971277b.dcm",
+        "1dec61b5-720c-481d-a94a-0bb8706e1096.dcm",
+        "1df724c0-ccf5-4299-9037-81b1470f115a.dcm",
+        "1f0a35e1-1cd4-4d07-bacc-f22368f3cd08.dcm",
+        "1f70d7ed-d3aa-47d7-acc6-3bc978011e42.dcm",
+        "22fdcdc2-9d80-472e-b3b2-f5385004c16e.dcm",
+        "267daad6-b373-4a1a-94b5-c2dc02f506f6.dcm",
+        "292aa643-7569-4ef7-8a51-12b62440a2b0.dcm",
+        "2a640896-7f55-4136-95ed-1b8a9e208005.dcm",
+        "2e5dc881-3eef-4f78-96f8-2e240bbede2a.dcm",
+        "2edeeb31-ddea-40d0-9466-8f43c7cbc3d6.dcm",
+        "2f0e9e81-07d0-4fd3-903d-6223c2cfb1bb.dcm",
+        "3132440e-c4bc-4dc5-b7af-ef3e082ed989.dcm",
+        "316bacdf-2388-4daa-bfce-cc632dcb4f79.dcm",
+        "33103256-32f9-426f-9f6f-9963b097648d.dcm",
+        "332c629d-1d50-459d-ae88-4ede4f291b28.dcm",
+        "33c66fa9-6a08-4d0d-b309-88ce91a217c9.dcm",
+        "3454a6ae-2660-44c8-b15a-0f8a65ba0c6e.dcm",
+        "35ffa64a-fc84-4582-95ad-40d4eab93197.dcm",
+        "3628b7fe-f0d4-4e24-bdff-e811ff0105ff.dcm",
+        "3724385f-45aa-47f5-814c-dd4f591a146e.dcm",
+        "37914eb3-bbb2-4468-80aa-6a8482204fb1.dcm",
+        "388cc388-c2aa-4bfe-8a63-4565c626d951.dcm",
+        "38a1c8b7-dc85-4fef-902d-bee0005f996f.dcm",
+        "3975a050-fbfd-4783-baab-0fe9d9a1022c.dcm",
+        "3a19bdf2-b88b-4414-97bd-b24d79cdd53d.dcm",
+        "3a516419-d69d-423d-a1f1-f0f2572b6f41.dcm",
+        "3b1e6d35-ec24-41f0-b5cd-ae2c7f814e5e.dcm",
+        "3b81309b-5e5e-4d02-8eaf-265a770de5b7.dcm",
+        "3be0c383-ad5b-422e-a003-5676bc9d66df.dcm",
+        "3c3f7a08-29c4-4773-8ae1-e32418e018c9.dcm",
+        "400fa108-3349-420d-a9b2-407a6a846401.dcm",
+        "404397af-558a-4175-8beb-c594079e2e74.dcm",
+        "407f272e-826c-49b7-ac68-7066a121662f.dcm",
+        "40a41f0b-a687-43c8-bed0-1dc5a83eec71.dcm",
+        "41c35afe-fac7-4688-943c-7127cd7dd136.dcm",
+        "4220da96-cd03-47c3-b573-34610582789e.dcm",
+        "4283e25e-331f-4154-8e81-971631788c4f.dcm",
+        "46b883f0-54ec-40e9-963a-170936fbcf6c.dcm",
+        "4713b1ea-ff00-4443-afc2-8a6117cb9bd2.dcm",
+        "47566189-d996-49b4-bec9-1eab390d1649.dcm",
+        "47c78742-4998-4878-aec4-37b11b1354ac.dcm",
+        "4832fecc-3de6-47da-adee-11be7e213575.dcm",
+        "49ecfd4a-3d3f-463c-be3f-668347655f2a.dcm",
+        "4a2fc972-fdde-4f8f-b3d2-2895bdc75432.dcm",
+        "4b9dced6-3164-4811-bf8c-242400da9ac4.dcm",
+        "4baafcc1-54df-4628-9a60-70cc1c941701.dcm",
+        "4c0aedf3-846f-4895-8296-27d19a566917.dcm",
+        "4c9eec3f-a90b-49b0-91cd-81629ff80875.dcm",
+        "4d6f4e36-f9d7-40e1-b1c9-004d217b8019.dcm",
+        "4dead6d7-4f3a-4ac4-9ca6-772104bd4d23.dcm",
+        "4f84769c-3665-4117-aaab-021fa086a5d9.dcm",
+        "51766ab4-c931-427d-b8f5-33974a79abe2.dcm",
+        "51cf857c-0455-4890-a067-a97875f7dd26.dcm",
+        "520bff6f-90e0-4e51-b1a1-68229773e802.dcm",
+        "52592593-7ec1-4713-88c8-63636a61cc5c.dcm",
+        "52c13b33-0eb6-4d1e-932a-0b0fb56e391a.dcm",
+        "52d1f158-6cde-4676-94bf-bc5f8bab0cc6.dcm",
+        "52ef86be-c19b-4adb-b331-1629b72eee1e.dcm",
+        "53cd7c28-fe79-4537-99b5-e942987b67d1.dcm",
+        "54a73e25-c2ce-4109-87c1-2eac19cdc2fd.dcm",
+        "5534eab3-2d20-4921-a785-1afe09cabd4a.dcm",
+        "576f3fdc-8864-4709-b72f-a7b33fee8435.dcm",
+        "580c9692-7fe6-40c2-9f1c-2ac31c65f76e.dcm",
+        "5892021e-1c3c-4673-ac50-0ddd0dc858a0.dcm",
+        "5ac42837-95f3-4bc8-ab04-985a56318c58.dcm",
+        "5b23de86-c4a5-4c55-b38f-18155a87930a.dcm",
+        "5b3477db-9494-4617-acac-e2f28452ebb0.dcm",
+        "5b59235b-fe0c-4900-b7fd-927e8f4ec262.dcm",
+        "5c362c0e-dab1-4a4a-80c2-eca48c7c0dd0.dcm",
+        "5c4b0976-970f-4f53-b73a-eac330c0c7f2.dcm",
+        "5c666895-9341-42c3-8e52-af6d4650066c.dcm",
+        "5c66d723-37ec-47f4-a069-7cc4eabf64b5.dcm",
+        "5ce57ef6-b4b0-4ac7-a5d6-06c1c0b32c3d.dcm",
+        "5d1c02ee-d8be-411e-b89b-f7175833204b.dcm",
+        "5dd76a73-b748-45ad-ab44-248db530ae41.dcm",
+        "5eb932e2-3455-40fe-93db-ae44f897d9e0.dcm",
+        "5ee97dfc-c471-4583-8cd6-34864cbd61d5.dcm",
+        "5fb17b91-e490-4f40-bc6b-7955028058c8.dcm",
+        "6121d7b6-8d47-45d4-9706-bd42ae676534.dcm",
+        "6225426d-4e60-40f0-ab5a-7337c1ba5023.dcm",
+        "625f6a52-1eab-46e5-a8de-711dcc21a51a.dcm",
+        "63001e5c-b9ec-4df2-913a-540f18912428.dcm",
+        "634dc2f2-faf9-44da-a5f2-011870025110.dcm",
+        "635df94d-c90d-43ce-8792-67f4fee774b6.dcm",
+        "6452c673-1a45-429a-a2ca-df17ca4ec27e.dcm",
+        "64b8ea51-056b-4fa3-a1cd-8913f49424cb.dcm",
+        "64e25ecc-2a9f-44fe-bb82-1da009d38b51.dcm",
+        "652b519d-5eb4-4abc-93f7-15ae661a431f.dcm",
+        "68644ae1-22cf-4237-b7af-85d66df34672.dcm",
+        "68c02c6c-8426-4a07-ab77-7217078a6e6a.dcm",
+        "68f017b0-5e1a-4426-8214-22cce023f87f.dcm",
+        "68f722e5-6b7c-44f9-9224-079cc00a62b9.dcm",
+        "6966eddb-6e2c-4f3d-bb00-26f20bcf8c66.dcm",
+        "69810cef-52dc-4ce8-8b49-f7e9a271f0bf.dcm",
+        "6a6d8bb5-cfbc-4e3f-a812-9765fe83d72f.dcm",
+        "6b5b6132-0a02-4393-adb7-cbd029c30baa.dcm",
+        "6b80c461-49ac-4e42-af05-bbc7fcb1e0ad.dcm",
+        "6dad7d7d-5e28-408b-9315-a74c48d88097.dcm",
+        "6dbdb308-a3d0-49f2-a01c-85cf4cae3ef3.dcm",
+        "6dd82c53-30ac-42fb-aa7c-2bacdc03a766.dcm",
+        "6ec5234f-bd4b-486e-9669-fcda3d3234ba.dcm",
+        "6fa74ec7-50a1-4d00-a4fd-992155b7861d.dcm",
+        "70b6a2e6-77aa-4678-a3df-901dc49394a5.dcm",
+        "70c08cfa-8262-49e0-b965-f74b7f52daf1.dcm",
+        "70d2cfb4-2b97-469d-bb21-9b344c414dd4.dcm",
+        "728c8191-5ed6-40e1-80b5-a15fb3bc8eb2.dcm",
+        "737007e0-adbe-4773-8e57-da8a0c7b3f53.dcm",
+        "7478b0de-d067-48b2-b3e2-fd34319e0690.dcm",
+        "74e1aa2b-274a-4a42-aead-a86aa6d15df1.dcm",
+        "76b180ab-242f-45d3-bce1-68df00c5ef45.dcm",
+        "771bf213-6b2b-4189-bbc1-ed67bcdda83a.dcm",
+        "7738f4a5-a2fa-44eb-b96b-7d6e4a317327.dcm",
+        "78214c64-ebb6-4a9c-b4ca-ea65da449fd2.dcm",
+        "78ec6068-25e2-4965-a016-19efab9e9280.dcm",
+        "78f9f5cf-ffc4-48a0-8895-bde50f783bfa.dcm",
+        "79c5d2b3-0df0-4d85-b0f1-7936545c8c54.dcm",
+        "79f03dba-1c8f-4993-8065-8664494051ed.dcm",
+        "7a4e441c-4497-47af-ade0-396d45782e03.dcm",
+        "7b2a94d3-a4fa-4dae-849b-bf744489d889.dcm",
+        "7b473c22-390a-42f9-a6bc-b9e25ffa008c.dcm",
+        "7c427dbf-cb62-409f-a8ce-4847500e7001.dcm",
+        "7ca5c75a-1ec6-49a7-a3b0-93b6122a3170.dcm",
+        "7cac726b-b5ca-47f1-be37-7a4c1b10cbd5.dcm",
+        "7d258ae5-52ce-4973-9801-cc6350236c73.dcm",
+        "7dcad195-26c3-434c-a280-9896068db98b.dcm",
+        "7f5c524d-2d8f-4314-826d-10890906455a.dcm",
+        "7ff0e498-ab0c-40fb-8b1b-b6cbaf800a8d.dcm",
+        "8030afb0-b23e-4d19-b127-63f37e781ccb.dcm",
+        "826c7ade-8228-4f43-b5fc-a8b0591ba3e8.dcm",
+        "833ba05f-1f0b-480a-9dd1-eb92aa3e8041.dcm",
+        "83734475-2ce6-4340-ab60-a318bbddc218.dcm",
+        "8410625e-a27d-4826-b3fc-6f72cf25a9e4.dcm",
+        "8530beea-410e-4e64-8a6b-b2c089371fbc.dcm",
+        "85860936-89e0-422c-b4c0-b19eaef0f50a.dcm",
+        "85885488-7e02-4140-afac-7f673cff1090.dcm",
+        "8650a631-0b93-489d-a093-21f7ef9e11a5.dcm",
+        "872dd366-ad94-4bda-b7d3-0e7edf17e237.dcm",
+        "8a3e2134-d278-4b02-ba32-6b40351c4d62.dcm",
+        "8c3f8b0c-0029-4be1-a976-ca073b5fa73e.dcm",
+        "8d85ff98-36a9-4763-9238-1fe184b8409e.dcm",
+        "8da2a62e-732f-4646-a470-9a18af1204ad.dcm",
+        "8e8c55bd-96fe-4d8e-81f6-ba625c7d1a6d.dcm",
+        "8f719c99-d7f6-4e27-a5f6-3a259dc60b61.dcm",
+        "909e1bb8-f89e-472f-9b59-f2878ea7f928.dcm",
+        "91450066-9ebf-4ae2-bd26-359d5a59357b.dcm",
+        "917ea1aa-b1b2-402b-b831-cacf85756279.dcm",
+        "91d1abbd-b1e2-40cc-885f-891fef0ded1b.dcm",
+        "92857e5f-2cef-4b83-b61f-cef8d9a6c593.dcm",
+        "9326f250-c742-44df-8406-aa04112812f0.dcm",
+        "94684625-66f0-45a5-86fe-de050d116882.dcm",
+        "97217753-20da-4bc8-a64c-a35d183fae9c.dcm",
+        "97a550f3-1fc8-47ab-97e9-3a38dad20860.dcm",
+        "97bae038-f27d-4bfb-bc3e-17401b5a51b0.dcm",
+        "98013427-7361-46fd-a672-41822c72a562.dcm",
+        "989f83d9-9e10-45e0-b197-f46ce48d7a33.dcm",
+        "98f09d6b-283f-480e-9609-efcdb997eb8d.dcm",
+        "990d71d2-d9d0-4169-9b27-c77e8a046e33.dcm",
+        "99b81444-3f24-43d8-8dce-b4f238574d2d.dcm",
+        "9a0c5150-0b78-48d1-8bef-35daf1d683b5.dcm",
+        "9aa71e73-be35-4de7-8709-a3c53b936db1.dcm",
+        "9ac31fbf-6ca0-45e5-9d04-fd032c0d6c67.dcm",
+        "9b1a6d45-e0e8-40da-8327-149461e79b8f.dcm",
+        "9b4dfad1-4131-4e3f-bafb-4ea856b414f5.dcm",
+        "9bb53972-9fe8-40ff-b241-1603ba269df6.dcm",
+        "9c363f6d-ca24-41da-ac87-52bd65884df0.dcm",
+        "9dc1d341-d3a7-4745-bd02-6c877d696bf2.dcm",
+        "9e310044-aadf-4584-871c-b0db5fc0982e.dcm",
+        "9ea1cddd-4382-414d-809a-2364d508c569.dcm",
+        "9ede7426-5aa9-4b4a-85a5-ed3ffd486640.dcm",
+        "9f12306f-aeae-4898-b99a-2b15be3e81d7.dcm",
+        "a1214924-2cc5-481d-b329-bdacded69ff8.dcm",
+        "a2ed87b7-87a7-4474-b383-e192275123d4.dcm",
+        "a522d9a6-5460-44c0-aa7e-219d2143feb4.dcm",
+        "a62e6942-417d-4a66-b813-ece3decec0bf.dcm",
+        "a6ca60aa-c6e1-4993-8745-0a3ef5f44e66.dcm",
+        "a801c8d1-a5ca-4942-8bea-7e97703a7360.dcm",
+        "a8aae1e6-2a7a-443b-aaed-aecc02bb3e39.dcm",
+        "a8f1388a-3f0a-49b4-854f-ae82057d5e1f.dcm",
+        "a978e290-1094-4791-a697-cbff542c9469.dcm",
+        "aa549579-e945-4a1e-a334-e210f50f4848.dcm",
+        "aad7d17d-6d51-4eec-acd7-518e19b5f1cd.dcm",
+        "ac75480d-d4c7-4095-accb-51287ae30229.dcm",
+        "accb4735-367b-4d34-8899-375e0aed81ff.dcm",
+        "aceadc8e-a025-4184-af7c-20325cb516a3.dcm",
+        "acee926a-5141-461f-b0c7-edbbf8bf51c8.dcm",
+        "ad7ff8d9-6c8c-4569-894e-99b0210d042b.dcm",
+        "adca229f-0bee-40a2-9dbe-97501c87986b.dcm",
+        "ae625e8a-042f-451c-914a-1184aebaa97e.dcm",
+        "aed5aa2a-184b-4630-9b23-e640bb021e3d.dcm",
+        "b3a3b915-ac17-469c-87af-b7982ff3326f.dcm",
+        "b52ab92c-9e5a-4db9-98f9-5334f2e409a7.dcm",
+        "b76728e6-f44b-40bf-8688-e703d10d2039.dcm",
+        "b7d652ab-34e5-47c3-a8d6-8685ab32a7f7.dcm",
+        "b8020472-9c2d-44ce-a09b-f5795b95f230.dcm",
+        "ba88ad31-a61b-4f5c-83b7-3a22a509c131.dcm",
+        "bb272e4b-417c-457b-8a33-7c8b2278fdcc.dcm",
+        "bc87803a-38fc-48c1-9712-1ba098b5ecc1.dcm",
+        "bdb69d36-f0f3-467e-8d3a-8db2ac1d1308.dcm",
+        "be952e4a-3996-49a8-86f7-e8fa02a7e1c6.dcm",
+        "bf02491f-2614-420e-b8c1-8779dbf5624f.dcm",
+        "c28fc2ae-60ca-4638-ae32-29cc4af24e8b.dcm",
+        "c35dad3a-1b66-405f-8a3a-9f70b2981a38.dcm",
+        "c3713d1a-6d8e-47c8-ae09-6ae3a5cfc72d.dcm",
+        "c386e937-e121-4981-87f1-14afe0315fea.dcm",
+        "c39e60a0-f1dc-4a16-aae8-c6df8362a877.dcm",
+        "c39f0844-5e0c-4585-b05b-140caec4e078.dcm",
+        "c3bff4b1-efa9-4b87-a32d-bcbe6d31c4f2.dcm",
+        "c4361e74-54c2-497e-9b24-99eaa7243170.dcm",
+        "c5a4a6b6-0f40-47b3-88b1-ca38011134fa.dcm",
+        "c6975c70-af26-41ef-8a43-2f287176b566.dcm",
+        "c6cf1348-45b7-4faf-808b-18e5797194b7.dcm",
+        "c71f8271-7061-421f-bbe9-e3ec92cb32a8.dcm",
+        "c9c976bf-b105-4b7d-ba23-e2922186c95f.dcm",
+        "ca315c36-fd74-46dd-9307-0524e6b937bb.dcm",
+        "cc02cb11-03bf-455f-bbf9-a75b66c28127.dcm",
+        "cc6c1c5d-cdc3-4bd4-a10d-c8c0859e2908.dcm",
+        "d147d24a-84d9-445b-b9f6-60a8911d6e9b.dcm",
+        "d184dcdc-ee4e-4ec6-b1a7-bc253e5088b1.dcm",
+        "d2e74b2e-1913-4e83-a3c9-6803ebb94d3e.dcm",
+        "d2fbd895-1c87-4a86-9867-38a94032c4f2.dcm",
+        "d4a0c298-aed3-48ad-8f81-4ab8ba07fa78.dcm",
+        "d52ce67b-be7c-4349-8dc4-38562928d208.dcm",
+        "d596c11d-ea61-448e-bf60-94473370eb54.dcm",
+        "d7350314-1adb-43b1-bf6f-c48f32760e5e.dcm",
+        "d9d7d467-d727-4ab7-9df1-53cebad56ccf.dcm",
+        "da9bfdb4-a34a-4014-a4a3-b2687aef0166.dcm",
+        "db9ffc16-5076-4f41-8693-dd1d54a9daaf.dcm",
+        "dbe390c0-12cd-4c4c-998e-c97b4257e155.dcm",
+        "dcf84d28-ff38-4b87-950e-1aa518a598e9.dcm",
+        "dd84fb76-ce09-4dff-811e-a25e82bbbc3f.dcm",
+        "ddfce2d3-f6aa-4771-8718-1fba8c3add1d.dcm",
+        "df174c4e-d805-4182-81e4-75a2887d046b.dcm",
+        "e04df2ec-5a18-439d-ba91-e68969617372.dcm",
+        "e076d85a-34dc-49a7-a873-4f8d5a9c8534.dcm",
+        "e20489cb-8481-4722-8066-5a7506a7e7b1.dcm",
+        "e21e9a4c-d710-4a17-a467-c3ae9cdb4e29.dcm",
+        "e23b65df-54cc-4f90-a29e-402cfad1a1ea.dcm",
+        "e3bfcacf-6bb6-4af1-b49f-0a3b0cda6f96.dcm",
+        "e470b835-92bb-480b-8905-5d6ea3f1827b.dcm",
+        "e4f80d4e-e005-47fc-80ae-b4747464e4dc.dcm",
+        "e51897c6-933b-4ebb-aa97-ad71c7298de7.dcm",
+        "e63c36fd-cbdd-4eab-8e6f-e38b89a0d474.dcm",
+        "e65e2157-c879-4aad-9398-628b4f869eb1.dcm",
+        "e7176756-4a8a-492d-a11d-25e3e0f2dfbf.dcm",
+        "e724acd6-f197-42da-a58b-5bf19939819a.dcm",
+        "e8293694-de0e-46bf-b062-a32647c42c6b.dcm",
+        "e907682a-e610-4ea7-a460-c9bb7fffecce.dcm",
+        "e9801319-b305-48a4-8351-0b1ecd53c74b.dcm",
+        "e9d01262-68be-48c0-b278-3ada6fae8933.dcm",
+        "ea06d51d-a080-48aa-8008-aad760ae5d1b.dcm",
+        "ea0e4469-83a6-42df-b0b4-56776278ee14.dcm",
+        "ec09ddb3-9b0b-4749-9e0d-f94a4a7e5fed.dcm",
+        "eced1a65-891b-4918-a7d1-06f513baf580.dcm",
+        "ed24d1d0-9286-401b-8524-069db2ff64b2.dcm",
+        "edd31ca9-6d8a-427e-9342-ebc5ae9af212.dcm",
+        "f07012f0-57e8-4d02-951f-087ae7c8ce5c.dcm",
+        "f0b1868c-b52c-4558-8d72-a3e60e7d0072.dcm",
+        "f144cfd3-a0be-4c5f-aba6-0f211fcaa04a.dcm",
+        "f178cab2-d7e5-49e6-a548-74c08791d2bb.dcm",
+        "f195ff66-1c75-466f-a4af-1fcdd2c8a748.dcm",
+        "f1c0e838-08dd-4ec4-84a7-cedf9b87f592.dcm",
+        "f26e8bc4-46d5-49c4-b6a4-015c496a2dcb.dcm",
+        "f320219c-ef2e-486b-8a20-705e09f2ff66.dcm",
+        "f36f96b9-8d71-4c43-b585-24237da9d260.dcm",
+        "f4314c00-ee82-4457-9599-d8355c3894fa.dcm",
+        "f5f736d7-ce6f-4e5b-8374-aad9cbf4b86b.dcm",
+        "f770d37d-4f5c-4b0f-afdf-ffb9198a603d.dcm",
+        "f7aaf2ce-cceb-49f8-b62d-fe2a31665718.dcm",
+        "f8296520-afbd-40f5-b988-087201f8b2a9.dcm",
+        "f867328a-ebe2-4e08-8422-49bb6c6e5497.dcm",
+        "f88386c3-c170-4103-b132-ac31c1630054.dcm",
+        "f97972cb-b8f7-4363-9607-fd6c880250b9.dcm",
+        "fb63ea5a-86c0-4deb-b832-da7772d2a758.dcm",
+        "fb7c7c19-3c2c-452e-84ad-16a435b1ee6e.dcm",
+        "fbb70ec7-443b-4261-8c5a-44d3ffd9bb9e.dcm",
+        "fc4cd37e-7bae-425d-9465-bfdd0ecf0b63.dcm",
+        "fd5d1c97-9947-4703-bb8c-b5e5daeac9fe.dcm",
+        "fd91c06f-552a-4f14-96a5-36c6dace4679.dcm",
+        "fef72585-1a73-428d-9138-07f19fa8603c.dcm",
+        "ff615475-a82f-4fa0-8fa2-6fb1a32c9dc8.dcm",
+        "ff9c582d-938e-426b-8430-14183c3c1ded.dcm",
+        "COVID-1083.png",
+        "COVID-1516.png",
+        "COVID-1594.png",
+        "COVID-1641.png",
+        "COVID-1856.png",
+        "COVID-1886.png",
+        "COVID-1983.png",
+        "COVID-1995.png",
+        "COVID-2076.png",
+        "COVID-2146.png",
+        "COVID-2307.png",
+        "COVID-2397.png",
+        "COVID-2461.png",
+        "COVID-2553.png",
+        "COVID-2597.png",
+        "COVID-2644.png",
+        "COVID-2651.png",
+        "COVID-2778.png",
+        "COVID-3072.png",
+        "COVID-3082.png",
+        "COVID-3157.png",
+        "COVID-3162.png",
+        "COVID-3182.png",
+        "COVID-3238.png",
+        "COVID-3289.png",
+        "COVID-3320.png",
+        "COVID-3323.png",
+        "COVID-3325.png",
+        "COVID-3503.png",
+        "COVID-3512.png",
+        "COVID-3513.png",
+        "COVID-3549.png",
+        "COVID-3577.png",
+        "COVID-55.png",
+        "COVID-719.png",
+        "COVID-860.png",
+        "covid-19-pneumonia-93.png",
+        "40779_2020_233_Fig2_HTML-a.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000152",
+      "num_images": 10,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "02f1ea1a-375f-4d1a-bac5-dd7a4b41fdbc.dcm",
+        "502fe167-0beb-45ee-a6a8-3c3e7447f915.dcm",
+        "6d64791f-5f8d-4ac5-bea7-fba565c26b3c.dcm",
+        "83eeeb49-96b9-455a-89ab-425a0e5c471f.dcm",
+        "d0579960-5554-4bb9-94f8-e5c6bc598ea6.dcm",
+        "eda0cf24-b8a4-4e6b-96f1-d07b969b1aad.dcm",
+        "f71ca4fa-eabc-4ab1-b2e4-0535cdc25425.dcm",
+        "fcc073e9-7cb2-44ac-81f2-1ebb32c88dc1.dcm",
+        "COVID-1837.png",
+        "COVID-3390.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_000231",
+      "num_images": 10,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "04ce0574-5d18-4661-973f-7bfbb0707a1c.dcm",
+        "33d21874-f7b1-413c-8013-0b4a98d12fb9.dcm",
+        "3939cfba-1869-4c49-a79a-2f081ef2ca7b.dcm",
+        "39895c94-84ec-46b6-8a39-f57c99abdbca.dcm",
+        "5f056427-6cbb-4493-965d-f9a6c3481bf0.dcm",
+        "6aa3d9ab-9b25-4609-99ea-8fcb17d87a09.dcm",
+        "9c3ec0a7-6816-46e0-b797-8412bacea535.dcm",
+        "a038cb68-7a3c-4a5f-9b6e-4f6aa2957f7f.dcm",
+        "e77f1166-ed2e-4cc2-820f-c5c0e3a50abb.dcm",
+        "f461c59d-14a1-46d7-ae32-b2722a82880a.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000294",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "05d4d725-02a2-4c90-8ef8-463217889ba8.dcm",
+        "e30935ce-5d14-410f-bead-9ed974d5090b.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_000344",
+      "num_images": 41,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "065b79b6-9a76-4b92-9417-de09b3d97cd5.dcm",
+        "153a8af1-6d5c-42fc-b681-b81953d796b3.dcm",
+        "161d6c37-0efa-452d-8eb5-f2760016d333.dcm",
+        "239e9d1c-e5c1-4798-a6ba-64fd64e7c486.dcm",
+        "255bd0b6-8c03-4eac-8275-941ced8de709.dcm",
+        "2877c9be-1665-4131-ac0f-7b145696ebc5.dcm",
+        "385ecf1e-e97c-4d79-b80c-6d0c04f8bfe9.dcm",
+        "42538bc0-fae0-4c1f-bdf8-075dd4797d40.dcm",
+        "46b94836-225e-4959-9a7d-03ffb0dcfa4e.dcm",
+        "46e4fa94-81e9-4fa0-9a7c-cb8123b4ab61.dcm",
+        "49c82326-6e3f-4ad4-a755-4afb08da3066.dcm",
+        "4c38a298-94e2-460f-b40e-f8ec669afebb.dcm",
+        "5a7e8b9d-2461-416e-8a83-9b9ee8463564.dcm",
+        "5d6c60a5-3e2c-448f-8162-141eeb27098f.dcm",
+        "5eb64dd0-4989-4a8e-85e8-693d19ff85c0.dcm",
+        "6eb8ad82-c8a2-42dd-9d02-f11c8544d7a7.dcm",
+        "7257e3de-ff3d-4b37-9450-937abfae06dd.dcm",
+        "79d2fd30-abad-4848-b9d6-bb30d9269341.dcm",
+        "79e61065-3922-4c61-a56b-eaa574f406f2.dcm",
+        "8935fd81-a0de-4489-884e-5489faaddacb.dcm",
+        "92ef9a59-d770-40b6-9ef5-2f909d6cc1c8.dcm",
+        "9a4213ba-f410-46a1-87f0-56e0d4b9e767.dcm",
+        "a2b64497-d2c0-4de4-ac19-75bb9506f96b.dcm",
+        "a6b8c0fd-e23f-4937-9682-9487051c705c.dcm",
+        "b32a64b6-4185-4c87-bd47-729ee0c6e2af.dcm",
+        "b5383fbc-271d-48a0-8d17-83f2dfb2e52b.dcm",
+        "be40ab01-4817-4be5-9957-3b0a2220d253.dcm",
+        "c34ea5d9-c6ef-43bc-8df1-30918c113d99.dcm",
+        "c4567429-7189-4603-ae34-7cbf3a8b6c07.dcm",
+        "c7a86f8e-20da-4f75-a2f4-3dc176cf7f23.dcm",
+        "cd8c2fb8-1560-4e2d-bcfa-933088a9d33b.dcm",
+        "ce3ae888-398a-4fbe-a46e-8572a4925d86.dcm",
+        "cfda9975-acb2-4966-9340-a338a71dfcc5.dcm",
+        "d3fc662c-1f22-4b89-9ef3-822362650bb4.dcm",
+        "d4d78866-6c1a-4632-879b-191b01045cc1.dcm",
+        "e4251bdc-9ead-472e-96b5-7c010fc91246.dcm",
+        "e64a936d-e4e9-4aab-87e5-f5cd34d5ae4e.dcm",
+        "f0231db4-b1c4-4e58-9d11-2dae6e1473d9.dcm",
+        "fe894020-017c-41f7-9f64-99467937263a.dcm",
+        "pneumocystis-jiroveci-pneumonia-4-PA.png",
+        "pneumocystis-jiroveci-pneumonia-4-L.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000356",
+      "num_images": 7,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "068b608d-f71c-4859-b909-62c1665b507f.dcm",
+        "415f5493-d330-4239-b25c-cda4ef422683.dcm",
+        "768de2ea-9099-43bd-81d6-ad2b9e375e77.dcm",
+        "b652cdf0-6686-4ca4-9ae4-54bc846b4ecc.dcm",
+        "b89e287f-5a3a-4f27-baf9-38759fed98cb.dcm",
+        "ebffc558-8f27-4863-b797-5dd71a9118e0.dcm",
+        "ef1853cd-5b23-44d6-b810-4c016358a246.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000366",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0697baae-e475-4fa3-ad82-51b319a026cc.dcm",
+        "f62c81d2-f85c-432f-861d-1911b66d9727.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000381",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "06bc1519-c307-4a98-b00b-8329f2ddf615.dcm",
+        "437a35ad-8f70-4ba6-86da-de2a6805a2f1.dcm",
+        "f1e281c6-abc1-40cb-b4ca-64d61ccfa3f6.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000383",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "06bca03f-83e3-4847-9e30-57c49851d50b.dcm",
+        "5f8ecc2d-d8b8-4974-b327-7920315c55aa.dcm",
+        "8d806e05-11c5-4591-bb87-53edc3177c27.dcm",
+        "COVID-2159.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000396",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "06d5a58d-baf1-4937-bfc3-00db1fb2b1be.dcm",
+        "4a2abe71-8cd4-4d57-978d-2da7d67bd80d.dcm",
+        "b35d57ee-f22b-4c8c-b959-3ee8eecef555.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000424",
+      "num_images": 88,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al.",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "07120dca-52d2-4c79-84fd-a11f995df2fd.dcm",
+        "0b609c12-d05a-4cfe-8204-e0c75c300d0b.dcm",
+        "0bb1cb0e-7377-407d-845e-dce144852d32.dcm",
+        "1bd9de29-597c-4cba-8581-83355af4c667.dcm",
+        "288f94e4-143c-4eaa-8353-7a0fecb52437.dcm",
+        "32368c74-ec8b-423d-8656-7249ca60329a.dcm",
+        "32cdb1e1-83a5-458c-9643-2eb0c9da54da.dcm",
+        "3b27a391-cc42-47b3-aff6-206011e86628.dcm",
+        "433c5421-aff0-4b35-b520-1540c9efafe0.dcm",
+        "46b85714-694a-45cb-b72c-30ee15904016.dcm",
+        "4754adf8-4003-4bc5-840a-511b885b0a62.dcm",
+        "4c75f230-f5c5-4ea6-9431-6b592d665aaf.dcm",
+        "4d808ddb-afa5-48a4-8382-2545b566c70c.dcm",
+        "50943982-9ba0-49a3-a3dc-c8ab2d42dbba.dcm",
+        "524d6970-d373-404d-b6d7-16f4744a6220.dcm",
+        "549f9df8-168d-45dc-9c94-81e3ee9bd8aa.dcm",
+        "561d7e11-d3ac-4503-97fc-45b48e99afee.dcm",
+        "58dd0f68-9373-4b1d-8b25-337fdbea5468.dcm",
+        "5da4cb1e-6f48-4638-8fa8-2620d65a55f4.dcm",
+        "6019c601-e9cb-4604-b2e1-b50c80a29a0b.dcm",
+        "616211aa-c849-4d2f-bc4f-382f375feb27.dcm",
+        "64ee25da-af6c-4f39-8432-20a6bfb82568.dcm",
+        "6d1a0673-4f51-4e77-9a4f-95b78bec1e56.dcm",
+        "708af3b5-af63-45cc-8b46-3df0f52a80b1.dcm",
+        "72958adc-e186-4905-9017-d941681a250e.dcm",
+        "7404b1cd-bdc2-4f4a-b2ac-9b423e2d61a0.dcm",
+        "74e14225-6744-4587-b10e-3d14272e059c.dcm",
+        "7dfe6d14-a31c-483a-be83-7a705e45719f.dcm",
+        "873e1556-1944-42e3-9267-c3bad3387973.dcm",
+        "880f0e16-a8d8-4ff9-ba21-5cde5c2860f8.dcm",
+        "8bfa01c2-aa57-4cba-9793-4dc0e15ec2c0.dcm",
+        "9358d1c5-ba61-4150-a233-41138208a3f9.dcm",
+        "947e8c14-5f0c-4ac6-b6e8-cd1d06bfe1eb.dcm",
+        "94db32cc-3fb7-4d84-b4e5-f1fe63d6a529.dcm",
+        "955f70b4-4090-4b39-a297-872158a13907.dcm",
+        "9ca7b042-2838-4b6d-8220-96158f7dcb70.dcm",
+        "9ea70274-1e3d-4fe9-ad36-73334656b134.dcm",
+        "9f074665-e9df-4248-9114-5cb80522f175.dcm",
+        "a1fb1777-ab79-439e-9899-f00ffc301f53.dcm",
+        "a5333c4d-fa5f-4266-9778-f0fd9655fbb3.dcm",
+        "aa4a3a96-38d8-4b4a-82ba-670d17a6bb4c.dcm",
+        "ab2122ca-8213-4b54-b15f-66fee8aff602.dcm",
+        "ad446933-fb8e-4739-bb40-2063e796ffd8.dcm",
+        "bc405e86-e604-4c34-a6ea-32460f370967.dcm",
+        "c244f974-2859-4a60-910b-29061d94252b.dcm",
+        "c3d0505a-4e8e-42d7-b3d7-f9ab077465ec.dcm",
+        "c3d9ffbc-830b-4003-bbd1-b172a5ec09e3.dcm",
+        "c6013f00-4b64-4b06-8d88-9a378df9585f.dcm",
+        "ce1c3760-65f9-41f2-b0b5-b0db7ec8f992.dcm",
+        "d3d4bde9-54bc-45fc-9021-1d5a0a834c49.dcm",
+        "dc6b1f1a-26d4-4f28-a10e-c4f62eab4195.dcm",
+        "dd889560-0c25-4b6d-9108-074a1ae843c7.dcm",
+        "ddf1f5ef-7bb6-41b0-88d2-5105b0883067.dcm",
+        "de459db0-6f34-4e0e-997c-178cbb9dfc89.dcm",
+        "e1643f4f-42a8-42ae-99d4-f5de6b0b7073.dcm",
+        "e1d0fa67-a021-4655-b1ad-bc764c93b9b3.dcm",
+        "e3218c97-e918-4091-a957-d76548563f70.dcm",
+        "e56685ab-7fc2-40b7-ab70-c69da0e93449.dcm",
+        "e75f84e3-8223-47db-bc5b-3f93e5eba5c6.dcm",
+        "ec69eb2a-8d24-406c-8b20-6b2528af149d.dcm",
+        "ed321d27-7a28-4371-ad3f-17d9c5c3ad49.dcm",
+        "ef8f8b4c-418d-4eff-964a-f4276e7a3011.dcm",
+        "f25757a4-1613-4ebb-b0b2-c09d28908c73.dcm",
+        "f2fb646b-cedb-4841-8c6a-0b969e07ff52.dcm",
+        "f3f36e6b-8ce1-450e-b072-b61feabeebaf.dcm",
+        "f583fe64-e101-4a4d-a2d1-acaab5ae915f.dcm",
+        "fbdd9aa2-5da6-448a-8237-9907e0a379fc.dcm",
+        "fc5b76b1-3ab4-465e-a120-710a4e06cc39.dcm",
+        "COVID-1221.png",
+        "COVID-1496.png",
+        "COVID-1538.png",
+        "COVID-1819.png",
+        "COVID-59.png",
+        "COVID-611.png",
+        "COVID-638.png",
+        "kjr-21-e24-g003-l-a.jpg",
+        "yxppt-2020-02-19_00-51-27_287214-day8.jpg",
+        "yxppt-2020-02-19_00-51-27_287214-day10.jpg",
+        "yxppt-2020-02-19_00-51-27_287214-day12.jpg",
+        "article_river_e4d185c06e3511eaa2321d8ab357a1de-c1mn.png",
+        "16953_1_1.jpg",
+        "16953_3_1.jpg",
+        "16953_4_1.jpg",
+        "16953_5_1.jpg",
+        "COVID19(531).jpg",
+        "COVID19(573).jpg",
+        "COVID19(574).jpg",
+        "COVID19(575).jpg"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000549",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "08307845-ccbd-4616-b8e9-58532a766dbe.dcm",
+        "5c3d2e98-56df-408d-a597-359fb4115cc0.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000551",
+      "num_images": 6,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "0837bf4a-b300-4918-b6bd-d67e941bf16a.dcm",
+        "4365cc37-3900-4f87-8060-9f7e166168d4.dcm",
+        "61078ad6-393a-4dd7-b2b0-8e94b205425d.dcm",
+        "9c741b73-8143-4db5-9a29-d311e151d426.dcm",
+        "b7504b85-0975-431c-a3dc-015e668f43ba.dcm",
+        "COVID-2914.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000576",
+      "num_images": 49,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "087d375c-c266-4069-84dd-4d1d9d906539.dcm",
+        "09bf61e1-15ac-4425-9489-75165548f3df.dcm",
+        "0bcb0834-efa8-4fcc-9082-4a2dd4506dc2.dcm",
+        "297bc9fd-b7bd-4c9b-a46d-9131a3b9ffbb.dcm",
+        "34e19eb5-78d1-42b9-bc47-b043d97feefb.dcm",
+        "3ea080bf-4e81-4037-a686-fcf254a9e1bb.dcm",
+        "40473564-beaa-462c-8457-59058198bd25.dcm",
+        "416b2485-3152-47b8-9aba-2d33822f1200.dcm",
+        "43ae2446-0a65-4662-9b97-ccabfa759d58.dcm",
+        "49a0c701-8e14-4651-9184-91870fdcd073.dcm",
+        "4f39658c-3628-488f-bf5b-e72cd13c6ed3.dcm",
+        "52566b7d-cece-4595-8163-dcd6fcd26f8b.dcm",
+        "5c02ca9a-6875-4314-94a4-6184a7d7f6a9.dcm",
+        "727338a7-43b6-40cb-9b2a-d03d10f46325.dcm",
+        "740824df-92ff-4b09-a8be-dfd3eff172a7.dcm",
+        "799c5159-a2fb-4e25-8f90-13d3e1c66354.dcm",
+        "7c89b40b-7748-4209-bd78-27b4f374ec33.dcm",
+        "7f91ccc0-e863-4d57-b346-f96059772e7a.dcm",
+        "8075b09f-57f8-4e9e-bcf8-94dcc5d6fddc.dcm",
+        "81bcc055-58d9-498d-8363-27caf7ff4084.dcm",
+        "8fd28cb8-eb35-45a3-844e-e29d7d63850b.dcm",
+        "915023f7-c83f-4819-9982-7d5fd43296e0.dcm",
+        "97bf3573-c8c6-4f4b-98e5-95f3e30e5a37.dcm",
+        "a134c2bb-86bc-4438-bf4f-4a9cdbaafbda.dcm",
+        "b0b22e01-2288-41c4-9ba7-f3abcf2941eb.dcm",
+        "b2361c48-5c67-4473-9565-ea3a4ee7f597.dcm",
+        "b70eb540-c3f7-4655-9d70-00a143ffb5e5.dcm",
+        "ba30b9a4-bebd-4196-a972-e7178508b55e.dcm",
+        "c506805c-9dd3-42c0-8851-e35e0c8627b5.dcm",
+        "c8ad32ab-daa1-4ab6-843f-d9bd4fe81400.dcm",
+        "ca46e843-dd19-43f1-a133-4014e1cd9882.dcm",
+        "cad4c8a4-7c91-45ba-86e5-163e81b3075b.dcm",
+        "cd2f7adb-3ba8-4969-b9b5-44eb40930e8a.dcm",
+        "cff4d83e-2258-4c03-afe2-a17be50bdef8.dcm",
+        "d8b6ebcc-9ec0-458b-aeca-eb474578c575.dcm",
+        "e63c5cc6-3cf3-4325-aae2-0ef665f6372c.dcm",
+        "e97db161-c3fd-4577-9f90-c828d07c4faf.dcm",
+        "eb063533-8cc2-49d9-bf1f-0aa07b26dfd2.dcm",
+        "ec8965a5-1774-4644-8e58-dd62eacc160e.dcm",
+        "ec9556c0-ee07-47c1-96bb-56365df7493a.dcm",
+        "eed03dcf-b398-47cc-a4e0-4344fd848ed0.dcm",
+        "ef97b154-20bd-49be-b9b7-f7d2ddf3ec42.dcm",
+        "f2065bf4-bc0b-4b3d-b6f7-4845d7afbbb8.dcm",
+        "f35a1f9e-7b65-42cf-9678-7696737108c4.dcm",
+        "f385200a-1f87-41fa-bab5-79350e4c275c.dcm",
+        "fbf6ef2b-45e2-4f69-bd64-8ca05c929ab7.dcm",
+        "feb18c4a-f0b6-4987-8564-22ca37b19f6b.dcm",
+        "fee72484-77b0-4d59-ad08-5d8f497dde99.dcm",
+        "COVID-3219.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000710",
+      "num_images": 6,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "09bd30b6-8b2f-43b0-a40e-3fa32ba5787d.dcm",
+        "2598d635-68d5-40a8-9229-f8f242592a0a.dcm",
+        "5893d5cd-50f1-402a-a8ad-55a49f0f5ebf.dcm",
+        "8c69bdc1-3290-485d-adde-edb625349837.dcm",
+        "db26b992-3f94-4f49-a549-64b73527356f.dcm",
+        "efd12382-2f22-4c1a-8a74-93c099b9c2f4.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000728",
+      "num_images": 42,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "09de3f3c-b46f-4be4-b9a8-f767b000845b.dcm",
+        "2f8bdf8a-af90-43bf-8d5d-0b434cca29f9.dcm",
+        "3642d117-1150-46a2-9e21-1cc388f1db2f.dcm",
+        "3e04b613-1130-413a-bc92-3c6935c9f8dc.dcm",
+        "436bd184-55e5-421e-8e9a-5ae66d0e5e24.dcm",
+        "46080bfe-5559-4f5a-abed-29e6521639de.dcm",
+        "473cc35e-bf1d-4253-891e-5fab620cb47b.dcm",
+        "4b0cbffb-4974-411f-ae98-553830c360f0.dcm",
+        "59dd47af-6de9-4e38-a115-282e1604c9e8.dcm",
+        "5f1d47f7-b5e6-45fd-9393-fbfafb495c4f.dcm",
+        "5f23653b-0afd-4a1d-94fe-865d31302d97.dcm",
+        "623ec44c-890d-4ef1-8fa1-33c0ef771df9.dcm",
+        "6ba2c851-75c4-4228-a5a6-f0ecc785bd93.dcm",
+        "77c19750-2f89-4c77-85f9-6e9494e5e842.dcm",
+        "78a76d69-dd21-4743-948f-75ecc275642f.dcm",
+        "7970b714-abe9-44e3-a10a-223c15f24753.dcm",
+        "7b483fe4-6723-47d2-9387-4f94c017553e.dcm",
+        "865707e8-f2c1-47e8-a832-778ca4350c54.dcm",
+        "8adad269-d24c-4a1f-bc9a-e923da4dfc1e.dcm",
+        "8b1ab06f-9e86-4fbd-b34b-2a83bd811ab9.dcm",
+        "9405a1ba-63e1-4c5e-9430-4952d1d27496.dcm",
+        "948ad418-c89a-4476-8152-1e956ef27cbf.dcm",
+        "9de870b0-41ca-499b-8142-95457e7ae662.dcm",
+        "9fbd7b9f-ef1e-42ce-b594-1a3f017fb604.dcm",
+        "a515dbbc-e2f3-476a-a7f9-affa8720f176.dcm",
+        "aa78c204-135e-4605-8310-7202c41e08cc.dcm",
+        "b47d39df-6c53-4b24-8f63-6577deb5e798.dcm",
+        "b98ba929-fada-4ec9-bd10-1c0be267ee4d.dcm",
+        "c060c23e-dff3-4cbd-b823-b8e70b80b2b4.dcm",
+        "c75c896b-a714-4b15-9b0f-e688084c7b88.dcm",
+        "c8ec3767-eb38-4204-90ac-9c1060aba938.dcm",
+        "cad06d1b-2759-4c5b-9330-47ec69b2d547.dcm",
+        "cc2448c1-4102-4d04-90eb-4bf2385f3328.dcm",
+        "cf1fc4a2-aa47-4662-9118-9da725a17e84.dcm",
+        "d8e8cf3f-c1e6-4291-add7-9df2fa5b3d11.dcm",
+        "e63932eb-033b-46f1-aa55-6e913ccbe03a.dcm",
+        "e8ec602a-9238-4382-8a55-e010520bb3b0.dcm",
+        "fdfe5097-3eb4-444a-ba7b-f479c20fd4ab.dcm",
+        "COVID-1924.png",
+        "COVID-3295.png",
+        "d84789f9ece74ea65e7ec2c4faaaf3_jumbo.jpeg",
+        "981f82325fcc645a78a1732ab783f1_jumbo.jpeg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000802",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0ab261f9-4eb5-42ab-a9a5-e918904d6356.dcm",
+        "de11bfe7-e8e0-421a-89d5-b3fd0494801e.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000862",
+      "num_images": 20,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "0b4fba3d-aeaa-49d0-bbf1-e66f8f0142ff.dcm",
+        "0beac0c9-331a-4aad-9cec-099aff98c399.dcm",
+        "15c0c631-f3dd-43e8-935c-a360155eb669.dcm",
+        "1b1dc237-cefb-48f9-87ae-467e99fa9cf0.dcm",
+        "379ead0e-f5dc-435b-aea0-3cc8e808de11.dcm",
+        "414b65dc-d48a-43eb-bfe8-176b3f423520.dcm",
+        "46ce3e45-c61e-44f2-a5d9-a737f7be357f.dcm",
+        "4b912423-ef5e-45c9-90a3-b04fc7977653.dcm",
+        "6264ec94-8ba2-4e8c-8a60-78b57e02d1b3.dcm",
+        "6645c3fb-931b-4f97-a9b5-045f2ad438f5.dcm",
+        "7056b1e7-5787-4d5c-9a50-8f61fb544e52.dcm",
+        "99eb99db-2d71-4749-a64d-170e01243353.dcm",
+        "9b3f2b9a-5f17-43b5-9a01-279de84c174c.dcm",
+        "9fc1c3e2-9648-4795-862d-b3130c8c2614.dcm",
+        "cd86f0cb-06c7-4e52-8bb9-4cdf94f33951.dcm",
+        "ce754f11-8092-4b64-a32d-a5dac758844e.dcm",
+        "db750e84-7776-440f-a985-84f5fbfd010b.dcm",
+        "df0d1f3d-d200-4fc8-87b0-94f053a80a7b.dcm",
+        "ec3bdec5-13df-49c0-862a-c8dd8124bfce.dcm",
+        "COVID-2371.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_000870",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "0b5a918a-5625-4659-a2fb-6baa4b55df9a.dcm",
+        "78daac38-3778-42d1-890c-8c321ada2c11.dcm",
+        "82d370b8-4196-4b21-948c-8ed6764066ef.dcm",
+        "c53cb164-0613-4825-8dd1-3317b5e957c9.dcm",
+        "COVID-3259.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000876",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "0b696cf6-dac9-4890-810c-0303e6e221bd.dcm",
+        "4bb57856-c155-4099-bcd6-d254547994d2.dcm",
+        "7951d339-63c7-4eab-8720-6a50f60a0e38.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_000901",
+      "num_images": 9,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "0b9736d7-413f-4fe0-8ff3-163c290e2679.dcm",
+        "4b9312ba-a550-49b6-b460-4c32dc8f7ceb.dcm",
+        "67666c79-cae5-48e8-be25-95c4960db15e.dcm",
+        "76545b14-5b1c-42dd-9727-4baeb5212d94.dcm",
+        "e5410a3f-3fd3-4ac4-b6c0-b27db52aaa3f.dcm",
+        "6f36c4ad54047bc52b38fd8c9d1e22_jumbo.jpg",
+        "a459fb990719792f31ae2ece5665e6_jumbo.jpg",
+        "621f53af15cf08e6e13cb6812eead9_jumbo.jpg",
+        "facc859f173d0ae052a1a52997c6b5_jumbo.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000956",
+      "num_images": 48,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0c122fd9-6dc8-4224-baae-812ed5c4bd12.dcm",
+        "0cbb1188-a386-4965-a292-29ff93300c97.dcm",
+        "0f87bb25-447f-4c72-b91c-f85824435051.dcm",
+        "250a223e-0d4f-48f9-8698-321d58c1f0c3.dcm",
+        "2d85bce0-9c45-4ba4-832d-ac65bd3cb601.dcm",
+        "3811df6f-1111-4ee5-9565-f0fc197981f8.dcm",
+        "3b7f8762-a4db-472d-bdf2-baad45d06f86.dcm",
+        "3d59ea9f-a290-492e-8c93-114e488af4c2.dcm",
+        "3fc68a87-c737-419a-a871-8e78fec7f940.dcm",
+        "495d9a19-0d60-408b-b1b4-f5f17944fae2.dcm",
+        "4c43612d-dc22-473d-8194-6efa0110b39e.dcm",
+        "4de1459a-541e-4449-bbbd-38f829c4d4f5.dcm",
+        "4dfe5842-e83c-4533-8601-66945c8b0163.dcm",
+        "5191c1d7-b90e-46a1-b5e6-3459f03ece80.dcm",
+        "58adddbd-2331-4d93-bd95-f6325e1ea3d0.dcm",
+        "5a9f72d0-8b1a-4daf-90fd-243b2e76efe9.dcm",
+        "5f9bfb92-2930-414a-bbeb-8f63a9c73de3.dcm",
+        "6560b160-0f16-45ec-bac1-d753db15fc5a.dcm",
+        "73c48214-24be-4f07-9d5b-f3774de98ddb.dcm",
+        "74060000-8546-4dff-b85b-7de6eeeb04a4.dcm",
+        "79e2b56b-f9b4-4bc8-8c7e-82d1a7cefb26.dcm",
+        "85b36d29-0d52-4fda-87ec-a11c1bed039d.dcm",
+        "87fca20d-c5ef-4390-9ea0-7ad0bc6f5ad4.dcm",
+        "89218251-8007-42b6-8099-324efa7c75f6.dcm",
+        "8a57180c-4321-475a-8448-8db41045c604.dcm",
+        "8b3a7974-3b99-49c5-863a-f692944080b6.dcm",
+        "8b72b043-deee-42eb-939c-695bd75a6467.dcm",
+        "94eb76a4-a076-49e2-9d93-2cc248e4d665.dcm",
+        "9fb3a24b-206e-4d21-92e5-7818fac9105a.dcm",
+        "a16c339d-0eb4-4010-87a0-f422a08a00bb.dcm",
+        "a415726c-28b8-4227-829d-44794a37acfc.dcm",
+        "a90e1a15-1541-466d-8b16-9a7083fd8555.dcm",
+        "a9aad05a-1136-4ca4-b148-0d78cbdcaead.dcm",
+        "aa6b3cbe-e2a5-488e-836b-23a9fb31bc67.dcm",
+        "ab1f2146-1c03-4d96-bc80-d5aaefb9b95d.dcm",
+        "b2e3df58-d617-4bef-8a4d-ee9afba25281.dcm",
+        "ba33ab18-a3ff-4dd5-9aef-94e7f632dbc5.dcm",
+        "c955a70c-63da-4054-b0db-389c6dec87af.dcm",
+        "d26ac6d2-b842-4ae5-a806-6cc1451fb1ea.dcm",
+        "d563628b-cbde-4367-b71d-275634867e64.dcm",
+        "d7aaead6-13ee-4289-8791-beb5ab117da4.dcm",
+        "dce6a692-4798-4d0e-b183-bf981ce5da46.dcm",
+        "e14d98d0-6805-45cb-b4c2-2edeba5965b8.dcm",
+        "eb62badd-0421-432b-a6da-b5d6d5535be8.dcm",
+        "ec275056-a320-4a18-91ed-bb780e814bee.dcm",
+        "fb1e65f1-4b6a-4900-8b7e-ba69ed91574f.dcm",
+        "ff6cc5b2-1e0d-405d-a851-1d56da425660.dcm",
+        "fffba05a-1635-4545-9bbd-57ad4cfe8d27.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_000989",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0c523b07-6025-4d80-9de3-f435fd92002a.dcm",
+        "6e0ac228-0e49-4dd6-b5b1-bfd376b35365.dcm",
+        "7fc19f9d-a178-43d6-a63b-7706eb334147.dcm",
+        "ee3cfbb1-1dd2-463a-886f-3033dccbc645.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_001026",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "0cb52e59-3b50-41fb-a022-5b24741dbcfc.dcm",
+        "aa9ee7e3-71ef-48e3-9eac-46955dca641b.dcm",
+        "COVID-1868.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_001058",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "0d4cb628-fdfd-4a4f-838d-9054ed99cc9e.dcm",
+        "d0fee7f3-1d7e-436f-b294-316c06ab88f4.dcm",
+        "ef44e62f-3555-462d-8911-d9f1ac5d446b.dcm",
+        "COVID-664.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001073",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0d9f8e9e-3a29-472a-8a96-7c792d6f3edf.dcm",
+        "7e30d243-74d1-4ead-8c47-be631669b1ae.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001167",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "0f8f22cd-112a-47c5-8069-d767ed01b112.dcm",
+        "3b230c42-36a4-4f32-a891-2800c14e63a9.dcm",
+        "685d1b76-f4a4-439c-a1e5-145ac511d13c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001230",
+      "num_images": 19,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "10f8e8da-3c33-4c68-8c10-bba18360b166.dcm",
+        "22da0004-e69d-49c5-bde5-252ab5895da0.dcm",
+        "2db71952-47f3-455b-aed2-675ec9113cf3.dcm",
+        "37078fab-b7ea-4b7c-b777-906672cbc684.dcm",
+        "3a23c1d9-6a57-4760-bfc4-ab335af23a91.dcm",
+        "407850e1-f541-4f90-98fb-4bc2c7eb3245.dcm",
+        "4b92f925-74f7-4941-94d7-0883aebab46a.dcm",
+        "526aa316-dc9e-4bec-a1e4-dcb7e6c4502e.dcm",
+        "589bbf21-be25-45db-9014-7d4e650c7530.dcm",
+        "6a6247f6-5131-47e0-9f40-a2cc4b85503a.dcm",
+        "701a43dd-cdd4-44be-a41b-cb28b921366c.dcm",
+        "7dae5837-707b-47c8-9b91-823f68680867.dcm",
+        "a6a2cfa8-b17d-412a-b43c-6feac3befd61.dcm",
+        "a75e8b4b-4e89-4648-bdf2-4776fc865646.dcm",
+        "b11a86fc-8db1-4a1e-90f5-8c07ab29cd99.dcm",
+        "b36c4e27-b189-4ece-a632-4d077154b611.dcm",
+        "bec78094-d857-42e0-b4fb-c6a67ec1da8e.dcm",
+        "d0a352fb-62eb-4ebc-9dae-ebcca2bda6c4.dcm",
+        "dfd1de2b-4439-46cf-8fc4-5ab0a6a7cb76.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_001253",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "11a2e0cb-ee1f-4d53-a211-b8faff6bf888.dcm",
+        "e4148f01-792f-4d32-ba64-aca36756b91b.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001383",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "153dc47f-9a10-4cbe-a0eb-8a747cc6d8b8.dcm",
+        "5f0ea4e5-9435-4d09-b1cb-641ead9ffd32.dcm",
+        "d514ea44-ae23-4c0d-886f-a4f4cb909a9c.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_001394",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "15588680-1e41-4ba7-b785-b7e053d39adc.dcm",
+        "696e7d33-e966-462c-885f-65d496899f35.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001409",
+      "num_images": 6,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "15737cc0-fd06-4a89-9ce6-8b95bf0d6033.dcm",
+        "34d340bd-2928-41cb-8d2a-98ba84999a01.dcm",
+        "89e2d8bc-2e4f-4f5f-8e92-06119fa63cfc.dcm",
+        "9830541f-b95b-430b-bbc1-236af4c138b1.dcm",
+        "d9c7d6ac-d99f-4f2d-b50b-52b6df45d5a8.dcm",
+        "fbbb6d5c-ccfc-40d0-ad22-a124af7a7681.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001455",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "15cdf6d4-2978-4b2c-8b9a-0f3213370294.dcm",
+        "7b4f5dc1-3585-4cf8-83f9-39df3101feb4.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001530",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "1668be84-8c1e-4f22-9a54-b88d285043dc.dcm",
+        "7bd9ceef-73fa-4463-8266-479cca19ff9f.dcm",
+        "9b583922-f773-4fbd-9be5-35149a9a678f.dcm",
+        "a3fb5bad-9c30-4587-9dfa-46d134eebcfb.dcm",
+        "f72b17e863d0f958b65379b3669238_jumbo.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001536",
+      "num_images": 7,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "1677d8e0-7c1c-4052-923b-4fc0061c2ebd.dcm",
+        "32ceee8d-3208-4abc-b329-55f7d2264398.dcm",
+        "525ef0b0-b113-4fc3-b7f5-bafbe3dc0968.dcm",
+        "6467764a-7c47-4e5b-b558-589878b8c369.dcm",
+        "68af451d-8222-43c4-8753-2b70cbbfb194.dcm",
+        "a8c785a7-c983-452c-ab25-f595bb5678f0.dcm",
+        "f9ece63e-a771-49a6-bd6f-a78feb367f34.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_001540",
+      "num_images": 16,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "168563e7-4335-4c3f-9593-235df8fcd765.dcm",
+        "5a5d64d7-500c-46bd-9111-ee5825d84485.dcm",
+        "5e5e1993-62b0-4413-9534-e79735ebc270.dcm",
+        "7bcccda8-97a9-4cd7-bec4-d10f186b5698.dcm",
+        "7d88aae7-e8a9-4f56-985a-72f238754764.dcm",
+        "86e054aa-1863-46a0-9f9d-1a8ed005010d.dcm",
+        "9befba2c-b7f8-4b8e-b550-9b2e4eda5247.dcm",
+        "d6a2ad68-f1ce-441b-bf20-6c165e33dcd3.dcm",
+        "e047d647-ba4a-40cf-a44e-41b4a3982945.dcm",
+        "f5ba9b65-ab27-4b62-a451-bd60c45f9203.dcm",
+        "fd69f599-13ac-47fb-bd61-7cc8514792b9.dcm",
+        "000002-3.png",
+        "000005-3.png",
+        "000006-2.png",
+        "000007-2.png",
+        "000010-2.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001566",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "16d4d825-3334-424d-9bfe-0e6fb28c678a.dcm",
+        "af7ebb36-6ff3-4d40-9330-3bc530b1f7fe.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_001704",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "180edf81-c77b-415e-a34f-da706c7794c9.dcm",
+        "542836b4-9b88-4b90-85ce-e8a1f4971685.dcm",
+        "COVID19(493).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001770",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "189fec61-2bb1-46e3-a285-1dc3a09e8860.dcm",
+        "36ca4185-52e1-4cf3-b007-5c7680d2ae74.dcm",
+        "e3027475-6526-42ca-9284-2194811b5fda.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_001828",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "19377a2b-4f78-42f5-bbde-27c797d84cfb.dcm",
+        "42971cf3-7be4-490d-a369-cfa37a5cf39a.dcm",
+        "9791218b-e932-4580-a8eb-a835a596a338.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001848",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "1970f74f-59cc-4acb-b9e8-b507de257943.dcm",
+        "23997b8b-5726-4b2d-bd45-b15fc1c4c2af.dcm",
+        "58bf27e0-a307-4d29-a977-511340f4572f.dcm",
+        "f41059b2-fa86-4b20-ba04-e064e02afa2f.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001873",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "19b7a326-bfcf-4ba1-818a-62faec88e01f.dcm",
+        "e7f182ac-e84e-4e0a-89f9-be61ea3c66c2.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001891",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "1a42aa5f-54c6-4ada-b381-cdf65cfc69b1.dcm",
+        "3c7618b1-6a99-420c-82f1-5cbd55c16e19.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_001992",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "1caf3708-4998-4594-bf7f-ea4beb24b6f5.dcm",
+        "a5fc5c4e-57b6-49d9-86ee-7ebdf0710562.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002002",
+      "num_images": 7,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "1d06aef5-4b70-4148-82c0-9a7c156a274e.dcm",
+        "1f61f7dd-64ea-4e69-a59b-1b9624421f93.dcm",
+        "3d02606b-922b-4423-9a94-253410fc66d4.dcm",
+        "ad1f1071-2026-44e5-8938-0a8765c20775.dcm",
+        "c681fe7c-61b6-4f94-a2d8-7790e0248d4a.dcm",
+        "d41a14d6-7274-4ee1-b87d-1a14bd9634ce.dcm",
+        "COVID-3110.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_002074",
+      "num_images": 6,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "1f447431-e2b3-4d18-8c22-30684ab71ffb.dcm",
+        "4d9b900c-2dd1-4532-aeb2-9b5f68c4b838.dcm",
+        "6c93d95a-2f16-46ea-88d8-84906aa27d64.dcm",
+        "d90addc3-4722-4df8-9dce-e6cd4fe804f6.dcm",
+        "ff0090ff-4acb-4dc6-a937-86fa8f5e74da.dcm",
+        "COVID-119.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002084",
+      "num_images": 14,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "1f724a40-9826-4e46-84df-bf4c333c676e.dcm",
+        "3a363bfe-b666-48a3-b82a-b990f4989b20.dcm",
+        "5578a54c-a803-4558-954b-415ae6f18526.dcm",
+        "5bf4d8ea-3522-4c98-85fa-65e099ea09df.dcm",
+        "98c5dbe2-ce68-49dd-8947-3aa99e491336.dcm",
+        "9bf09456-da28-4206-9e8b-fc076b5fc0f3.dcm",
+        "b6e89c3b-bfa5-414c-851c-f155a5127dae.dcm",
+        "b9c07a28-107e-4d17-8694-ee497af8cec1.dcm",
+        "ce1bca7d-6c35-4778-b310-c3d916111534.dcm",
+        "decf8538-d62d-4a7d-97ab-683a1dcb4022.dcm",
+        "ef5e20e2-5a3c-4201-8541-7fa1f0d6b65c.dcm",
+        "fc0db61a-1db4-44ab-ae7c-ca4fafcacad9.dcm",
+        "COVID-2828.png",
+        "COVID-3262.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002152",
+      "num_images": 6,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "21934e87-a655-4371-bf85-a8a68370de79.dcm",
+        "405dcab3-d806-46ff-83bf-62829ed2710f.dcm",
+        "4a07a70b-2093-42a7-acd6-a6efe383fbc2.dcm",
+        "7f150b75-9a9c-44a6-94a2-4846c4154254.dcm",
+        "9d381e77-ebf3-479a-88fd-d1179361f312.dcm",
+        "COVID-1042.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002153",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "21acb261-5038-406a-bb35-054fe557f0ee.dcm",
+        "COVID-2772.png",
+        "COVID-2773.png",
+        "COVID-2774.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_002189",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "22ce653c-e7f4-45d5-9c5e-4abdc753b1b0.dcm",
+        "b87e3b2e-d7a1-4b29-86eb-0c08b1d3022a.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002261",
+      "num_images": 6,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "24a0f5b2-e762-4c07-ac23-b190fb0211ce.dcm",
+        "54b55fd2-35b2-47ae-80df-795c0f99f652.dcm",
+        "5fe3ceb8-babb-49be-b260-44937fae4b2f.dcm",
+        "792d8a75-62cb-4ad2-b8d6-e143cca5787f.dcm",
+        "b937f658-a71d-4c4b-abb8-665bf48067a8.dcm",
+        "baccc2b6-a7d5-4d89-a110-932adaa6a9ba.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002412",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "28775c77-80e8-4f8c-be85-7a44162b5c28.dcm",
+        "8c83f195-1cdc-4410-927b-29379b021d87.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002424",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "Cohen et al.",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "28c94c54-4279-431a-b329-c69104ee0d38.dcm",
+        "6ca5f98a-0f08-4375-b286-247da769ec05.dcm",
+        "9e9c45c2-8b4e-416b-aa50-c27962794bf6.dcm",
+        "fff49165-b22d-4bb4-b9d1-d5d62c52436c.annot.original.png",
+        "COVID19(514).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002435",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "290ba340-b0c0-44d5-ab13-e0e315504cac.dcm",
+        "c6b27b67-04e6-409a-a46f-ab0f2678357a.dcm",
+        "caa8b9fe-ab6b-49d6-9897-d46833013c6b.dcm",
+        "e3e796cd-5170-4e3c-9729-8edaff543254.dcm",
+        "COVID-515.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_002456",
+      "num_images": 18,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "29aec016-fae1-429c-b88c-58e10cd90d7b.dcm",
+        "4ae0ca16-68d6-4ae8-92b9-b73c8783f6d2.dcm",
+        "62efcd0b-fabd-4057-8ebf-4ea4c960ba1a.dcm",
+        "68c36cca-65a3-451b-9e47-4fda245588bc.dcm",
+        "7ee9ace4-3059-49c4-9356-705203289e46.dcm",
+        "807f9785-d0b1-46ed-9535-0b743cc89a33.dcm",
+        "a2d2585f-bc83-47c1-91b9-610bbf191868.dcm",
+        "ab8a1c5a-5968-4985-ac1f-23e2ec3b5206.dcm",
+        "b66d2c1c-4bd2-422f-827b-b6edd7f1d41d.dcm",
+        "e80a7eb1-664c-45de-91cd-8689e2590930.dcm",
+        "ef76af54-ff7a-483f-854f-3d8527e720ef.dcm",
+        "f78f155c-0caf-466b-ae36-1f365861b01d.dcm",
+        "COVID-2103.png",
+        "COVID-3322.png",
+        "COVID-799.png",
+        "COVID-802.png",
+        "41591_2020_819_Fig1_HTML.webp-day5.png",
+        "41591_2020_819_Fig1_HTML.webp-day10.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002487",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "2a6314e0-e011-4857-8bb8-1574e30fecd4.dcm",
+        "3b4a83a5-e755-4b20-b21c-0a0424095325.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002498",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "2add50fb-2329-4def-9121-31f84503337a.dcm",
+        "3a03d95c-fea8-471e-b7b8-e8efef2fd4a9.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002544",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "2c0efede-becf-44a0-b762-10e97cf178de.dcm",
+        "51e19fac-9f6a-41f2-8cb4-4820a427e7b5.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_002558",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "2c781913-5f24-4b0e-959c-6b7385c6fce0.dcm",
+        "e906f4a6-aa88-4a24-81e0-7a4a09bff224.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002562",
+      "num_images": 32,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "2c810189-ae70-403e-8846-3286925af6dd.dcm",
+        "318fa96e-6db2-417c-a058-55e033e957b8.dcm",
+        "3488c0cf-8257-454e-a9a8-fdcecc72d5ea.dcm",
+        "37b49b1f-fdf4-44b2-99a5-145c608eda8a.dcm",
+        "380bbb59-0158-4464-94c8-a3c19153cb0d.dcm",
+        "39552f5b-ee51-4a9a-9028-8fcdaae9baac.dcm",
+        "474d1df2-4567-4b12-ac6f-3f6693f53fc1.dcm",
+        "4c6bf128-c956-4a77-aadf-dc8f0f6ad4e7.dcm",
+        "605e9bcd-d180-4b9d-aea5-03e6b9ab07d8.dcm",
+        "61d95498-2d86-4852-a95c-90d66147ce7d.dcm",
+        "66dd2ba0-b107-4261-8acd-6a6a782f1d5f.dcm",
+        "67d69522-a9b7-4c02-86b3-2d0c6a031121.dcm",
+        "6d1efe52-1513-43c8-947f-158a33c0ad81.dcm",
+        "75c03c29-49bb-4512-9ab7-bb3ed6ebd54d.dcm",
+        "7e09b277-5e10-4ad5-9bb3-d72fe959e6db.dcm",
+        "852e6985-34e7-4e40-931d-d639cd87a671.dcm",
+        "876b162e-2997-43a6-9ac2-99ee6f3077a4.dcm",
+        "8bc63e87-a51f-445e-a7a3-91014a85b985.dcm",
+        "8df77461-c240-468f-810f-9796686a2c0c.dcm",
+        "9a041c2c-0bf9-4978-8720-58be5d7e71fe.dcm",
+        "ab09b1a0-4585-4917-9214-bc688caba9fa.dcm",
+        "b07a9877-908a-49d9-86e9-23bd91b6565b.dcm",
+        "b8fea483-0693-4666-a9a1-0afdfe167bdf.dcm",
+        "b9ec22f4-f273-486b-a2d4-132352dfdbc4.dcm",
+        "bdefd2ca-f267-49e7-8f0d-8e991265b888.dcm",
+        "d870e46f-6a1b-4697-acaf-123f7da43090.dcm",
+        "e28db7bd-964c-4be0-a724-4a8a641d440b.dcm",
+        "e6a58e74-2b7b-4acc-b15f-1af4cdbd9a4e.dcm",
+        "COVID-1104.png",
+        "COVID-2311.png",
+        "COVID-2399.png",
+        "COVID-3256.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002573",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "2cbefce6-6465-479c-ad23-8a4839719cdc.dcm",
+        "7c897de5-15ff-405c-a77c-c588e7e151c0.dcm",
+        "9a74e24a-7b2b-4318-99d3-d783e67dbbfe.dcm",
+        "COVID-2507.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002729",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "306ff5d4-1ea2-4ce1-9fc7-25a98fac5148.dcm",
+        "f9b9749d-3509-4678-bffa-e2c60a3f8384.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_002822",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "31bfce74-d914-4acd-9aeb-1155a3c52ecc.dcm",
+        "b91c5ce3-ca11-4e93-9e0f-bf1becf36b74.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002829",
+      "num_images": 26,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "31d34fd3-7d8f-4b3d-86bc-6b060f20d8ee.dcm",
+        "3ab2eb66-6fd0-4f00-acd8-f7a57f3d53d3.dcm",
+        "545ef4ff-a6c7-40b6-bc2a-34e71c758909.dcm",
+        "61366af6-2df8-4721-944d-ea0fdec6ed00.dcm",
+        "773b06e8-efab-4ee3-94c8-9ef0f01af291.dcm",
+        "7a5af47d-4b4a-446c-8b75-13126304095c.dcm",
+        "8d1ed81a-a903-4144-a7e6-e01115c440e4.dcm",
+        "9c17d2a3-8d62-455e-90b8-5da650837b01.dcm",
+        "9fbd26bd-6109-4c1b-b5c9-e217241f87c4.dcm",
+        "b2fdb4b5-24e5-49cb-ad01-84cf17f35c94.dcm",
+        "b6c715e6-7367-4189-a44a-42a8e085fdd5.dcm",
+        "b86e639a-5938-4126-b4fd-fc62f89ae7cf.dcm",
+        "b9866e78-1b04-4f5a-9970-c434ef113c73.dcm",
+        "c1fd8229-6d44-4bde-8137-690092433542.dcm",
+        "c77397c0-c913-4efd-8a03-afe76af020ed.dcm",
+        "c7ffa0e2-4c2b-4074-9872-088a651d7879.dcm",
+        "cbcb0489-3f9a-47c4-95ab-a7ed364d545a.dcm",
+        "ce84731f-95b7-473e-ad1b-125523a3a71e.dcm",
+        "cf6e0985-634a-4ad3-a0b1-703c6d840547.dcm",
+        "d183d75c-a407-487e-b7a9-9daff7a48a20.dcm",
+        "d9957c75-1071-4e38-914b-b152f89c3b57.dcm",
+        "e1d0bd10-2cfd-47c3-8eaa-f005b861f6f1.dcm",
+        "f473e66c-9d8e-4a04-bc05-f3359d5b014d.dcm",
+        "fd0be912-09ff-42f7-9e89-692c2638069f.dcm",
+        "fdae7287-6f51-406c-8592-e3825f9f3b8e.dcm",
+        "COVID-206.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002842",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "31eb47ce-891a-44f3-9031-96d8952b487c.dcm",
+        "efa863b3-24a7-4688-9015-e656c933d04c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002856",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "32187df2-931a-456c-a4b7-c447e2039f7a.dcm",
+        "44c339ba-67bc-493b-921f-77d85ce6383d.dcm",
+        "5dd5d930-f95f-4271-8a3f-7608203e92ab.dcm",
+        "COVID-2900.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002896",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "32721abb-10c7-4797-88c6-bf47d32e95e6.dcm",
+        "e76caea6-1cd8-4c33-b65c-aa012fdad5d1.dcm",
+        "COVID-3151.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002903",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "327af298-ff3a-44b9-b5bf-93ab3a5abb04.dcm",
+        "ab708945-6f3a-4652-85df-4f02d6079a75.dcm",
+        "f7f55fde-fecd-4120-90fc-d018fbf10f84.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002924",
+      "num_images": 9,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "32b0d04e-72fd-429a-8f71-6d1089e24415.dcm",
+        "4fab5087-c895-4671-8741-b5065fec928d.dcm",
+        "9f6aeb08-e848-49c4-9d98-a1464479598b.dcm",
+        "fbdac2cc-dbcc-40d5-9928-63cb5a80f585.dcm",
+        "COVID-214.png",
+        "COVID-517.png",
+        "COVID-56.png",
+        "COVID-82.png",
+        "2C26F453-AF3B-4517-BB9E-802CF2179543.jpeg"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_002973",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "33382d82-31fd-4a74-950a-1820412aa6c5.dcm",
+        "48e7614f-7e6f-4b42-9e48-c1c674c802e0.dcm",
+        "53bebf3f-df56-4f13-b65e-456497a6a741.dcm",
+        "698f4b2c-af7e-473a-bc11-ed5c158f9102.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_002986",
+      "num_images": 7,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al.",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "3355e305-dd26-43f8-95a0-d7b793854fef.dcm",
+        "646f59a0-eaf9-4c33-aebc-811da54a29b8.dcm",
+        "84ece471-d23a-4b93-b6b3-92ce921f2eae.dcm",
+        "COVID-1197.png",
+        "COVID-127.png",
+        "kjr-21-e24-g002-l-a.jpg",
+        "COVID19(530).jpg"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_003010",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "338a1c2f-60a7-4656-ba2c-8c99103da696.dcm",
+        "601ee9ee-e04c-4940-8343-33ebf56e69b0.dcm",
+        "7b77400d-1c7a-45a0-97ea-b46a47144b69.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_003043",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "33d3fd41-5339-4af9-add3-848f793a7683.dcm",
+        "a5df1553-7c85-46e6-9e0b-870d67d23eb7.dcm",
+        "fbb3b33c-0ce2-488c-b787-05b31358d66e.dcm",
+        "COVID-2787.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003098",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "345e6018-89b7-41d0-bd33-2350c1c60311.dcm",
+        "de1a09bf-91ec-445d-b9ac-ad5aa8d040bd.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_003107",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "34783bc6-c67c-45fc-81ca-202df5b71f38.dcm",
+        "e79c364c-a4a4-4201-b5fc-4b46701b5cf4.dcm",
+        "COVID-3392.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003181",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "350f4912-22e9-43d2-8ed6-18adc0f61b12.dcm",
+        "37280a31-74fe-474a-879e-d349dd211e18.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003196",
+      "num_images": 9,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "3525e9a3-8b21-434a-8aec-f216cc36b677.dcm",
+        "57ec4b6c-3b10-4f00-8644-26f808e0465c.dcm",
+        "73176c86-28cb-425b-9744-27b76446aabf.dcm",
+        "7e1d04b9-ea65-4ecf-a18a-5e624fcb788e.dcm",
+        "8343af52-ccde-4c09-8f26-588244518558.dcm",
+        "aa1c7baf-f4a6-4644-946f-ccbc000df81a.dcm",
+        "b95ddea5-0c01-4b30-817a-e3daa23c723a.dcm",
+        "ba872928-1561-404a-961b-32e8d1818e0d.dcm",
+        "d3a76ad6-faf0-4bd1-8b84-57dedbde959d.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_003213",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "355ca2f6-2947-4f1f-9d21-a876bd6df049.dcm",
+        "COVID-2233.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003243",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "359355a8-5981-406a-a8c3-3dcfdde9169e.dcm",
+        "3cf53cf7-6306-446c-8274-a487bdd3988f.dcm",
+        "4fe05d94-9634-4e85-9de7-fe0499bb7e43.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003250",
+      "num_images": 7,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "35a60fb3-459a-43a6-9c1f-066578ca5d63.dcm",
+        "COVID-101.png",
+        "COVID-178.png",
+        "COVID-181.png",
+        "COVID-98.png",
+        "8FDE8DBA-CFBD-4B4C-B1A4-6F36A93B7E87.jpeg",
+        "9C34AF49-E589-44D5-92D3-168B3B04E4A6.jpeg"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_003293",
+      "num_images": 6,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "36113737-c1e4-4261-96aa-5ebd75f3b60b.dcm",
+        "beaac9d6-d4b5-474f-9e32-06655242e973.dcm",
+        "11547_2020_1203_Fig2_HTML-a.png",
+        "11547_2020_1203_Fig2_HTML-b.png",
+        "11547_2020_1203_Fig2_HTML-c.png",
+        "11547_2020_1203_Fig2_HTML-d.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003299",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "36200569-a271-4fcf-819b-1bd00e626534.dcm",
+        "5cd6aa0a-1681-4b75-bd21-407ca3fb5229.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003362",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "36c67a1f-c782-4fae-b8d4-092bc51c6b05.dcm",
+        "7e006b85-fa67-4d45-8bb5-8f4e8c5f899b.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_003383",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "36fb7333-2dbf-4be3-a424-6739b2090dee.dcm",
+        "934548ab-edf4-4606-a0c8-2a787b222aae.dcm",
+        "99a21978-b49a-403a-9424-5745a90c8018.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_003406",
+      "num_images": 8,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "372dc27b-20c5-418a-b09d-8816843e940e.dcm",
+        "4d74f086-d45b-42d0-86e1-fca7b04664df.dcm",
+        "6df82c7a-a91e-487c-ae3a-9022b17d7c7a.dcm",
+        "6f7ad9a6-aeb8-49ec-ac6c-0bdbcf28fbd6.dcm",
+        "98ecc8d5-57c2-4426-85ba-40ba4760fc27.dcm",
+        "dd2d7639-394f-405a-8e0a-6d655823012c.dcm",
+        "e5da6d1f-76e3-44c7-8e01-3254633f3c2b.dcm",
+        "ee84aeca-9b5f-460e-af58-3ce02d9b601f.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_003440",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "377c27f9-b004-40b4-95b3-dc79b067314c.dcm",
+        "a72aeb349a63c79ed24e473c434efe_jumbo.jpg",
+        "c98c6fce880dbec0d1eb3045cec103_jumbo.jpg",
+        "ba45a47c3ef5060ec39891046be7ca_jumbo.jpg",
+        "65a95c1d86c9a79e3bf88d654c517c_jumbo.jpg"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_003504",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3817e718-4a42-4d67-a34a-ab1a4b9d52b3.dcm",
+        "6f84e6cf-b9ee-43d2-ab56-eae54adbcb88.dcm",
+        "d325fbfc-2b75-49c0-ad11-42f673673b49.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003523",
+      "num_images": 10,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "3838db1d-2236-4c84-b6bc-2c81606dd34d.dcm",
+        "435655ed-87ce-4814-80e8-95cceec2abf0.dcm",
+        "44532bc2-3b6b-4d5a-98a5-b250f5c98268.dcm",
+        "6dbed23a-5942-4f7f-b2d0-71621f8fcfd8.dcm",
+        "93351a14-30a7-494c-a02b-7f2d72c724c8.dcm",
+        "ee9c1ee7-38c3-45f0-ac3b-5bdda1fc4223.dcm",
+        "fe4d9dea-1e2e-4ef4-886d-bf9a668b7850.dcm",
+        "COVID-2160.png",
+        "COVID-3187.png",
+        "COVID-3519.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003547",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3866065a-3fb7-4253-97ef-930ab899a723.dcm",
+        "586841d0-2dd5-4e3f-b5de-62da10a5b9b7.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_003581",
+      "num_images": 6,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "38b147a7-352b-4adb-88b5-2449d362acae.dcm",
+        "5e4353af-72ec-46d4-80fd-33680fb59176.dcm",
+        "b5272c50-696d-4b11-8d2e-cb1618f1d3cc.dcm",
+        "c7471748-599f-4cf3-bd8f-3913c24ee6ea.dcm",
+        "c762013e-3fd2-4301-9af3-9a3b10ad1fcd.dcm",
+        "f693f17f-613f-4eec-8076-32b3d957557f.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003589",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "38b9ca81-a5a8-4a58-ba18-2b5709193cbb.dcm",
+        "ab83e64b-4204-405f-a77c-02f4fa01c6e6.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003642",
+      "num_images": 9,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "391e3cbd-2da7-4021-81e2-5ed9297fce3f.dcm",
+        "9f7377a2-d46e-4467-a936-f0d8fd8ea296.dcm",
+        "b28af7c9-9cb3-4cd9-8261-0d1815d1609e.dcm",
+        "bb47fccc-23c4-4264-bd35-616a3c44161e.dcm",
+        "cc1fb26e-b016-4f4a-b91a-46e3ec715dac.dcm",
+        "d7daa7db-879a-49ff-b996-942880192c25.dcm",
+        "d7e71ba0-e8d1-48ad-883d-fa7c869dad53.dcm",
+        "d8191ae1-4e44-498f-8c77-094f99fc14bf.dcm",
+        "COVID-79.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003660",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "393e9541-7b37-47cb-a706-a3e518f440af.dcm",
+        "b1831462-3f47-43e3-847a-e5c7db5cdd90.dcm",
+        "COVID-3589.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003771",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "3a4bdc29-1bbf-4dd9-9fe7-00c42a081bc1.dcm",
+        "54a32eda-f948-43a5-8cce-be83396589ad.dcm",
+        "a2616330-1f29-4019-928f-e2d62b3b737b.dcm",
+        "dc8a1d90-4ee9-4894-a68c-84a2f06dcb34.dcm",
+        "COVID-2120.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003783",
+      "num_images": 6,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "3a601e99-c913-4b8a-a909-f15944dc3ee7.dcm",
+        "a1d1d277-41a0-43ec-bee0-6d4bde45cca1.dcm",
+        "a5216c86-9455-4be0-999b-88701b96be65.dcm",
+        "d937f102-cf15-4beb-accf-5514beb70f28.dcm",
+        "d9c2358b-2f9f-4b13-962b-1b965316e801.dcm",
+        "fd2af0f9-4bfa-4f2a-87c4-4ba774e2fcec.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003850",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "3b0e1f3c-e7a6-478d-8a9c-461b76ee3953.dcm",
+        "COVID-1982.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003861",
+      "num_images": 8,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3b266180-6af2-4859-9576-17fd9ab9fff1.dcm",
+        "412dc6c0-afdb-462b-8960-469360bc4564.dcm",
+        "443a9c62-1b0b-40fb-bdbc-8913449b3980.dcm",
+        "49c3d5e2-cc76-47c7-a5c0-f444b54dee53.dcm",
+        "8f3b080b-1c92-4319-9778-267d8d55fe1f.dcm",
+        "9077f3f9-a623-4fec-beec-53b3ac5b095a.dcm",
+        "936f2425-bc13-49ce-a4a1-979fd314ab48.dcm",
+        "e923de59-4d66-4f84-8eee-8b5b793522ee.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_003905",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3b84f97b-fa88-424a-891c-e57c3b92c062.dcm",
+        "89b8ae25-5f32-436a-9a03-4b39a9a25879.dcm",
+        "d4e1dc31-00c9-4339-b0d1-ece6d32b13fa.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004050",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "3cd1e997-7951-48ad-bd81-3fb055c252f9.dcm",
+        "d9c09d71-4b04-4f5c-95f1-582f7d64467a.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004087",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3d259836-0ac3-4608-8384-ea7b8473709d.dcm",
+        "dad6c631-7bff-4bcf-bdbe-a91a9be2ac01.dcm",
+        "e575110c-c8f0-4bde-a5bf-17b714dc9d98.dcm",
+        "NORMAL(1488).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004258",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3ebe379f-90fc-44a7-9602-71c5abfdd50a.dcm",
+        "d4b686f6-f302-48d4-a803-15099a785ae2.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_004273",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3ee3b4b5-b782-4f60-bf1f-b62589e573e8.dcm",
+        "afa2fcb2-e578-45c7-97d4-cb56488d80c5.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004289",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3f151141-a3bb-47aa-a213-4a90e8c55502.dcm",
+        "6bfad602-a328-49ea-80cf-bb6db9d42652.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004337",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "3f7e55d4-fa63-42d3-8732-98d16f2e34be.dcm",
+        "aebf9717-f500-44ac-87cd-273f24e0c3ce.dcm",
+        "b5de935d-902c-441d-bf47-cde979d6f9eb.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004378",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "3ff23567-574c-4d4f-948c-9fb4591454b8.dcm",
+        "5f660838-c965-4463-b376-125bc785efa0.dcm",
+        "adbd0f93-b694-41f2-947e-44c7804cacb4.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004380",
+      "num_images": 22,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "3ff3fc6e-bef0-4d90-a4a5-0eb40c1f7710.dcm",
+        "446ed45f-a926-45ab-a93e-3e047c2c7440.dcm",
+        "89e4a086-64bd-4111-8aaa-e7954129b38a.dcm",
+        "b6628d2e-e8dc-427e-bcb4-a19cf31b9ec7.dcm",
+        "cc0be168-3b95-4a71-9e74-e2cf577dfb4d.dcm",
+        "ceaa8206-a6b0-434f-a126-c16af2df7d6a.dcm",
+        "cf8aa442-74cf-4610-8b1d-980d662bdcc4.dcm",
+        "e9978ac6-e87c-40fc-9d28-af8308380e25.dcm",
+        "faa89d54-2079-4711-9d65-1c9aa3f58f3f.dcm",
+        "COVID-545.png",
+        "PNEUMONIA(3436).jpg",
+        "PNEUMONIA(3523).jpg",
+        "PNEUMONIA(3618).jpg",
+        "PNEUMONIA(3631).jpg",
+        "PNEUMONIA(3656).jpg",
+        "PNEUMONIA(3681).jpg",
+        "PNEUMONIA(3721).jpg",
+        "PNEUMONIA(3749).jpg",
+        "PNEUMONIA(3767).jpg",
+        "PNEUMONIA(3769).jpg",
+        "PNEUMONIA(3786).jpg",
+        "PNEUMONIA(3808).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004413",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "40346c30-cf4a-4fe3-a6a1-935ac182a551.dcm",
+        "542c608d-0737-4def-9b71-f01054dec8bd.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_004459",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "409cfb1b-aaab-4715-8f96-c6abe19ad561.dcm",
+        "76c091fb-7149-448c-bf1d-ae3320317b33.dcm",
+        "7e39e357-39bb-4033-8059-107dd75ca783.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004460",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "409f6bd8-d30b-4149-a260-b9b724ee03f5.dcm",
+        "COVID-817.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004509",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "411512f2-3f23-4a4d-8c46-4431af121278.dcm",
+        "a2c7baa7-e6f5-4409-bf23-d96c54d6843b.dcm",
+        "c77b9870-e695-4f5f-b410-577f073279ef.dcm",
+        "df173df1-e168-4409-bc5d-9b1021e59f60.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004579",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "41ad1f3d-60ec-425e-aa10-5833893049e1.dcm",
+        "d1524efa-1ee4-48a7-8532-00a2cc94b96e.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004648",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "425f3402-d4c7-451e-a68d-db11e70e2183.dcm",
+        "COVID-3234.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_004693",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "42cc5dbb-b8c3-4eca-bb37-d74d56aace00.dcm",
+        "fb8a32a0-d1e5-4057-b1e0-2c26d5645d32.dcm",
+        "COVID-3383.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_004738",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "4358e6e5-77bd-43a4-b75a-d8e3c2fb949d.dcm",
+        "b33610c9-a152-47f8-8ee5-4f81dce62938.dcm",
+        "COVID-2760.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005015",
+      "num_images": 9,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "45e92e87-9e8e-4783-ba97-c032c17864da.dcm",
+        "aa886a54-00d6-4f04-91b8-498c5c1bbc65.dcm",
+        "af2cd4c9-097a-464f-8956-3e1a977696af.dcm",
+        "b0bd53e4-3e11-4583-8021-13d1ad1319b1.dcm",
+        "cd0890b1-db82-4e4b-9198-68d157fd9662.dcm",
+        "e7e77f9d-5f86-4e86-b943-015b4a85ef67.dcm",
+        "f50f3c2d-e52b-40d2-9acc-277cd996e673.dcm",
+        "ff69289a-dc4c-4c24-af25-b9a71dceac3f.dcm",
+        "COVID-2306.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_005302",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "488cfe7f-1ae1-4f41-ba6f-e9396ba85ecc.dcm",
+        "705c3feb-6faa-442a-a321-f8b14d1d2a2a.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005306",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "489a175a-4c5c-4b7f-8fdc-cd8514404dbe.dcm",
+        "df2f801a-f8db-45b0-94a0-5e82ff2f3646.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005327",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "48defac0-fab6-4c3f-9d1a-0ba441d599ec.dcm",
+        "573957bf-09b6-40d0-aca6-389696465e7b.dcm",
+        "584b8c84-e2e5-4a88-b650-d97308671fdd.dcm",
+        "COVID-2646.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005350",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "490e20d5-2401-4884-90c2-707ea9cffc36.dcm",
+        "93352cf0-4e4c-4b86-b132-c6f0c492537e.dcm",
+        "e5575a73-cc40-4c5c-9a6b-e47299e9fbad.dcm",
+        "COVID-3486.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005463",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "4a22a83a-187c-4c6d-a05f-cbb859681e1d.dcm",
+        "f0678ab1-7a59-46b9-ba2c-def9ad6b8d22.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_005483",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "4a4a1f48-9499-49b0-b04e-bf5adb0182e5.dcm",
+        "67abb6ec-929a-4e85-879f-e963d753a14a.dcm",
+        "81bb8c21-7660-4f78-bcb7-1ceb2347f2a8.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005502",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "4a7c218d-1374-4f0e-9c6a-97599dcfbdc3.dcm",
+        "6dc8b0d2-34f9-4570-a0c3-bb9b4715498a.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_005678",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "4c2a3eec-38e9-459a-980c-545d0c50f7bf.dcm",
+        "797be476-00ad-42b5-a860-9769d10aa1f4.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_006135",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "504747c5-833b-4cf8-9335-0dd6271ea530.dcm",
+        "COVID-2070.png",
+        "COVID-2885.png",
+        "COVID-2941.png",
+        "COVID-2942.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_006333",
+      "num_images": 6,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "525053c1-2415-45d6-a8c5-4b0de218fa29.dcm",
+        "714b86b6-779c-474e-88f2-060715186706.dcm",
+        "COVID-48.png",
+        "COVID-599.png",
+        "1F6343EE-AFEC-4B7D-97F5-62797EE18767.jpeg",
+        "fedd6c94d5dbd12d88c81a1020a3e4_jumbo.jpeg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_006510",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "53e39e01-4a64-447f-a08d-34b6230e48c8.dcm",
+        "6f5d9135-ffc5-4076-872d-ba8a5bf7e8e4.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_006791",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "5686fc75-54a1-477c-a9c7-e9a4e39b8e14.dcm",
+        "7bbc888f-2a6a-4f8a-8aa0-a42b1a4861d9.dcm",
+        "a0c64b6b-5c91-422e-96a6-5389d9c23cec.dcm",
+        "ab6f5973-db3c-4c21-8981-189792ea16ee.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_006856",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "57173a51-d8ed-4460-8785-0194db23f96d.dcm",
+        "580ac649-504a-472d-abb8-0d53d82fc801.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_006904",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "579bab13-8b07-40af-a61a-bd4a2f2ea041.dcm",
+        "ce8e0d85-44a8-4b05-b421-cc5c510aa7a5.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_006963",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "5823bee8-1a8d-42fa-9364-af32732f19a5.dcm",
+        "689bc10b-a3db-45c8-a409-b8cfe4c60090.dcm",
+        "980f7412-072b-4cc4-846d-99fc5607d70c.dcm",
+        "COVID-3227.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_007049",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "590aa5c7-9274-417c-9cc3-c33e69b19015.dcm",
+        "cfdfb1e0-9486-4cf5-94b0-5613ac403847.dcm",
+        "COVID-2665.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007100",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "59689a6c-7752-4b90-886a-33e23171d8f3.dcm",
+        "ef9dfe45-e82a-4d4b-baf9-b1d11dd9a483.dcm",
+        "COVID-120.png",
+        "COVID-520.png",
+        "93FE0BB1-022D-4F24-9727-987A07975FFB.jpeg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007142",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "59f0e3aa-30fa-442d-a92c-4f80ca84f550.dcm",
+        "COVID-3160.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007316",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "5bb67504-f09e-49f7-9c4c-03b43f034fa1.dcm",
+        "a7347f0f-76b6-4aa7-9c6c-07638e1f9b8e.dcm",
+        "d26d8a6d-63e2-4c0b-9dd6-178d624829c7.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007323",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "5bc6b92f-0a89-453d-8e0c-32566bbea8e3.dcm",
+        "COVID-2754.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007326",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "5bcc3bbb-bdc6-4a10-97e5-7041ae36ca1e.dcm",
+        "14d81f378173b86cc53f21d2d67040_jumbo.jpeg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007538",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "5dc0d1ca-756d-4053-9031-ed4d97fe36aa.dcm",
+        "957f9877-9539-43bf-8a52-956df8a2e3a7.dcm",
+        "f5b466b8-f96d-4b30-9989-ce0185c8e555.dcm",
+        "ffae40ab-fcfe-4311-a74a-89f605dba48b.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_007624",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "5e9ad61b-0f2f-4942-b09d-b27844af8d0e.dcm",
+        "pneumocystis-jirovecii-pneumonia-3-1.jpg",
+        "pneumocystis-jirovecii-pneumonia-3-2.jpg",
+        "pneumocystis-jirovecii-pneumonia-3-3.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007692",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "5f47b009-71fc-40d5-8c16-278331ecb652.dcm",
+        "d61c2dad-6c7e-4247-b984-66efbc79d23d.dcm",
+        "f4ed7b22-a757-4854-89a1-39284dd15975.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007829",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "607de530-cda7-4df4-9e06-9b5f1b20ad44.dcm",
+        "COVID-3543.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007830",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "607fe277-69f8-4958-bc45-4ecf5ebdfa07.dcm",
+        "fd358431-c2ec-4b19-a689-b2fd369d84e1.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_007851",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "60ae6dde-b322-4c93-ad89-1b061fa48098.dcm",
+        "e5f292ae-f1e5-497c-b0a0-68f1aa2196b2.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008366",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "655b50aa-398c-4021-b661-7625acdbdbc2.dcm",
+        "COVID-2578.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_008429",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "65f038e8-a727-472c-bb76-7a71cd4397f2.dcm",
+        "e7866d75-fed9-4a4f-9bc1-013f6880697a.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008455",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "661f42bd-2094-45f6-b106-9461968fdfc4.dcm",
+        "COVID-3458.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008567",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "66fbe46c-488b-4571-9c74-ee8742f09ccb.dcm",
+        "c79445dd-b47d-4576-80f4-ad6f868ca5a1.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008679",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "680d309d-3aa5-4883-ae61-1b211286f5a4.dcm",
+        "f56a56a5-e176-4cdb-843c-dffd1ebfca55.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008692",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "6829b50e-6124-4b09-bbb4-7f2d18b1fd4b.dcm",
+        "d9431971-23aa-451e-a643-a95ce034c3d3.dcm",
+        "fa1ec3fb-24de-464e-a770-df03963a7b68.dcm",
+        "COVID-1075.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008747",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "68d4ee73-479a-4e8c-beab-6822aa605a0f.dcm",
+        "7e2b8ceb-9db2-4159-9e63-96d734dd1218.dcm",
+        "COVID-3285.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008910",
+      "num_images": 4,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "6a395564-08b0-431f-a97c-514c18b0949e.dcm",
+        "7202cb18-cb1d-45eb-9060-207d4cd52b9e.dcm",
+        "d9b3d26e-1ea4-4964-81e7-0eff0ec336f7.dcm",
+        "f5848669-b012-4685-9bc2-3c76680f7289.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_008951",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "6a82ef54-9e27-4c55-afba-47298ad088c9.dcm",
+        "87c2b21c-7a98-492d-94c8-4f72620c5847.dcm",
+        "c3fd576c-20f1-4d10-a96f-8cea38100bb3.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_009066",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "6b650fba-bdf8-477b-841f-0527642f805c.dcm",
+        "93a3e425-4665-4852-b3f6-faf3e916ce58.dcm",
+        "bc37dfed-b008-44ec-a3dd-3327b9f20be0.dcm",
+        "COVID-3152.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_009444",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "6ecaa4cc-179e-4957-b96f-6117973c90d2.dcm",
+        "aeb6324d-08d5-426b-9a60-bc39d5151edb.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_009618",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "7086a7d5-056c-4752-8523-51929ca5e412.dcm",
+        "a7bfee8a-971f-4164-ad8f-8b65930a7da6.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_009631",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "70a5da55-11c3-428d-b307-1a4bfe0124f7.dcm",
+        "COVID-838.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_009697",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "712d1340-6f88-4996-93d3-83230815cdef.dcm",
+        "COVID-1383.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_009698",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "71306441-f037-44b8-a304-f23203348998.dcm",
+        "9a61bc75-01c7-496c-b5a9-b4ad264b7885.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_009774",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "71c99471-4012-425d-b52d-17f161aa1262.dcm",
+        "COVID-1585.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_009834",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "7259b733-6e40-41ec-8993-a0400b72a972.dcm",
+        "76cf9b95-b598-4788-9a10-77061046ef98.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_009908",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "730b6928-fd01-4955-b4be-bca1e1e9306f.dcm",
+        "COVID-2174.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_010104",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "74fc0444-3b29-4b22-8e3d-6a92f87f725f.dcm",
+        "eac0cd64-5c9e-4cb7-86b1-6d4c7eb60ad3.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_010130",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "75327d2c-054e-4cdf-ba41-043a9fc78d60.dcm",
+        "e7b5eabd-6f71-4282-8e5f-e4547264cd24.dcm",
+        "f760c946-a103-4991-a6e5-ff60c24cd99f.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_010410",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "7802355b-3429-4966-a06e-df5c0d14dacd.dcm",
+        "bf9b012d-915c-4026-b989-c05312833b38.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_010454",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "78758701-fdbb-467d-99af-a6a4f682236d.dcm",
+        "a9023293-e3bb-4516-9769-d3c5b9565e61.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_010694",
+      "num_images": 5,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "7ac15ebd-be55-4c7a-9035-34645d0cc1fd.dcm",
+        "995da17d-26ca-4913-9bef-0f8e5cf04b96.dcm",
+        "a6f5189c-de2c-46af-93ea-ede19e7c51cd.dcm",
+        "b208b6b8-807a-4325-8bb2-790e2e705ec6.dcm",
+        "ba8f1b16-bd3a-4011-b9ed-37c464c73f20.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_010792",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "7bb751e1-6d7d-4640-b48e-fb1ea39b0ad9.dcm",
+        "cf24b27f-989b-401c-b36f-f48d8404ea05.dcm",
+        "6b44464d-73a7-4cf3-bbb6-ffe7168300e3.annot.original.jpeg"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_010924",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "7ce2d1bc-7861-402d-a82e-dd6cea547dee.dcm",
+        "e89fc6c2-4a0b-4d88-b1b9-f60a7f17fba9.dcm",
+        "f2f6d2de-0a65-46f8-8353-3e0304a98732.dcm",
+        "COVID-3550.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_010930",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "7cf69a10-86d8-4933-9c97-b68b35d1a04d.dcm",
+        "COVID-3569.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_010975",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "7d5f828f-5c6a-4898-a64f-8364339f35cd.dcm",
+        "8d9114b8-00b1-4d7d-a311-e672c834e08c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_011149",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "7f0fc5c2-6da8-4d23-aed4-3c1f30c5344f.dcm",
+        "b7fecc2a-df32-457b-bfa7-141769dd48e7.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_011161",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "7f247a86-284c-4e6e-b0f3-ea5d3d8f081c.dcm",
+        "f4113fee-b7a0-472c-8f68-24e999fbf73a.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_011249",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "7fe911ee-72a4-47a5-b98f-3662e5ac778e.dcm",
+        "COVID-839.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_011307",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "806a128d-7a2d-48f3-9889-575911eaa129.dcm",
+        "COVID-3241.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_011383",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "813cd521-c500-4a60-bf8f-86d5ff7f956d.dcm",
+        "8f8feef4-b211-4d70-83eb-cef152569c34.dcm",
+        "a51ffe46-62bd-448b-8e8f-b32c2b08011c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_011432",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "81b9a9a8-1d31-4c5b-9136-2d85f1d99e84.dcm",
+        "9a1fe07c-88c3-4ec2-9713-09d3beaf9830.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_011634",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "83ad6202-77bb-40bc-b01d-6921d731f210.dcm",
+        "COVID-3317.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_011682",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "842eb0e1-5f81-4167-8e37-66d8dd5355bf.dcm",
+        "87f877e7-ad10-4b37-aac3-ff05c4dc7a6f.dcm",
+        "d4d34324-b5c9-4114-82d3-87b1de320014.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_011772",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "85444c90-e9d1-42cf-8ac4-f9968d27473d.dcm",
+        "f6795551-1ff4-4f68-850a-8f84b31fef4d.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_011950",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "871ebe50-8492-496d-a49d-510be81eb07a.dcm",
+        "8bcbe2a3-800a-47b0-8a2c-279c56eaf372.dcm",
+        "PNEUMONIA(3784).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012009",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "87acb368-8e85-4bf3-aa3a-17065d7960d2.dcm",
+        "COVID-3216.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012157",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "8917b2df-a22a-4da0-935c-397926ad5a1a.dcm",
+        "COVID-763.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012201",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "89875600-76f0-426e-96bc-0d9c84a4a2d0.dcm",
+        "COVID-3037.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012567",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "8cd4d1a3-e2ac-4475-9a06-33bdaa9876f7.dcm",
+        "dff6c869-9e87-49c9-a159-69718967a931.dcm",
+        "eb961991-d205-4a3b-9a8b-93707f4298c6.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012568",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "8cd59e79-9242-4364-8605-2dd2c162292f.dcm",
+        "b3c6be40-8ed6-4fcb-b688-bf1779be8f5d.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012670",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "8dce5367-bd3f-4652-ae2d-a114bd1a7e0f.dcm",
+        "eee3497c-fb69-4a48-96e6-c204b0ee9b84.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012682",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "8de60164-25c9-4fae-b7a7-8eeae8d34df0.dcm",
+        "b0e900dd-5c9c-4764-a429-3f18f056b4a1.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_012895",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "8fffd6af-9fa5-43fd-ae64-e74655077d8c.dcm",
+        "94b23215-2e44-4099-b82f-ce0e29f16ba9.dcm",
+        "COVID-2037.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_013388",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "94f9d892-9b5a-4926-817d-434deff737d3.dcm",
+        "COVID-2642.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_013655",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "978750fd-f31a-4b9d-9b29-272b2e1a2863.dcm",
+        "a681ac25-1798-4c81-8e28-a1c5014e00bf.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_013796",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "98cfe171-a88c-4386-9142-2e67381ab225.dcm",
+        "f88e605a-a637-4df6-a153-5c51bb304a73.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_013901",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "99af6822-9ace-4a71-9e1e-4de315370ad4.dcm",
+        "COVID-3061.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_014137",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "9c23a9cf-35dc-447e-bdbc-dc85a32f05e4.dcm",
+        "10.1016-slash-j.anl.2020.04.002-a.png",
+        "10.1016-slash-j.anl.2020.04.002-b.png",
+        "10.1016-slash-j.anl.2020.04.002-c.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_014345",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "9e5fc879-a2c3-4bac-a784-8e5c5a6b06f0.dcm",
+        "COVID-696.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_014717",
+      "num_images": 6,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "a1b04442-6cdb-42ea-9aba-7b813433dafe.dcm",
+        "bba5faff-f2f2-49c4-b5da-2d881320de34.dcm",
+        "000001.png",
+        "000002.png",
+        "000007.png",
+        "000008.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_014772",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "a24e4fa1-c3ee-4974-9c88-7b75b6a5138e.dcm",
+        "COVID-3546.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_014781",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "a269a604-2a1a-4a1c-afcb-f86f2f6c0c13.dcm",
+        "COVID-3066.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_014821",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "a2cd771c-cc13-4676-806e-73bd45e25373.dcm",
+        "fd4af787-7516-406e-8f06-671e28d791cb.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015063",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "a4dd6e05-6c14-486a-b565-6473eb06c6f3.dcm",
+        "COVID-3367.png",
+        "COVID-3601.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015101",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "a52ddada-a96e-4385-b798-8b9bf66cc3f0.dcm",
+        "ffd787b6-59ca-48cb-bd15-bcedd52cf37c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015172",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "a5de312f-1c37-451a-9d60-2089e0227b97.dcm",
+        "b9c99ffa-21b9-4f54-8312-f3952ec4afdc.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015182",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "a5ed04c6-41a3-40ea-a598-eaa6b11f8635.dcm",
+        "bf294753-f056-49b4-9aab-a486265a98bb.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015338",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "a752fb69-ef4b-449f-b1fc-2d0946c79c9c.dcm",
+        "b2b15756-fb84-41d3-b8c5-18b425ef54bd.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015477",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "a89d0ed5-5c57-4769-855e-6cfb7b9958c1.dcm",
+        "b9b5a3db-2692-4fbc-a083-f86a2f3f7e6f.dcm",
+        "c2e6f280-192a-4dfa-9091-6e2b0dece633.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015484",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "a8b5a123-6dbd-412e-a871-12f4f65a6a05.dcm",
+        "e3b95b4b-b2e4-47ff-9e2a-3af2e6fea49c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_015650",
+      "num_images": 4,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "aa4f6820-e76d-48f6-828d-483e34a4145e.dcm",
+        "e6063bd8-e46c-4430-a63c-03adc37511f7.dcm",
+        "e828055c-3f86-4771-b4dc-087f04b91b5f.dcm",
+        "COVID-932.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016194",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "af8b563a-6874-45b6-b1fa-8c047177a7aa.dcm",
+        "COVID-2087.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016238",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "affe6a7f-f695-4356-9381-fc4dbcdf82ea.dcm",
+        "COVID-2722.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_016265",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "b02fea6c-41b4-47e7-8c70-d20b005063bd.dcm",
+        "f39dcdae-cc69-479f-8616-964e3f293bd5.dcm",
+        "fdc60ffc-f5e3-4765-9a24-35b8813c8cb8.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016468",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "b20b2346-f86c-45b5-aeea-a4b10e35b764.dcm",
+        "COVID-2567.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_016715",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "b4686a9f-c3a6-4cba-9400-b35ba566b74e.dcm",
+        "COVID-894.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016748",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "b4a86f67-272e-4204-9dab-749ec2ec627f.dcm",
+        "c71ddca6-49d4-40f2-950d-eed2faefe141.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016821",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "b559eee2-5029-40f9-a97c-ff3cf9190aef.dcm",
+        "f4c7d67e-1025-46e0-bba5-cee068b8bd6c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016873",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "b5d4e417-034f-4c3c-9a92-b365842f7290.dcm",
+        "f171645d-065f-433a-ba6c-3afcbe007517.dcm",
+        "COVID-3218.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_016904",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "b6271674-f13d-4087-ae03-d6ae35381dfc.dcm",
+        "ca315192-becf-4218-bca9-bdfe4e882ada.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016946",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "b6acb029-963f-481c-81e3-f5f4f79ff7c6.dcm",
+        "e6124983-5035-4478-9429-7b04c5de614b.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_016963",
+      "num_images": 5,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "b6d66150-da36-4388-99bb-09e727f2eda1.dcm",
+        "baf2a126-f441-4566-9b85-59c1f2cdaf96.dcm",
+        "ef6b5be4-cb59-45da-94c3-9f9e1d4f004c.dcm",
+        "COVID-3454.png",
+        "COVID-6.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_017122",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "b84cd9ad-7357-47f3-910e-626667c183e5.dcm",
+        "COVID-2840.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_017182",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "b900d3e4-787b-44b3-9754-88f93db99c27.dcm",
+        "COVID-2554.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_017187",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "b9081e46-c32d-4a93-9eeb-2eb9e195d0c5.dcm",
+        "COVID-1204.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_017254",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "b9c3ed83-82f0-47da-9aed-aaff0034c718.dcm",
+        "COVID-2032.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_017273",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "b9ff75c0-2087-4791-84ee-e49811ca4889.dcm",
+        "COVID-2353.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_017778",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "be658bed-445c-4b31-a581-88ba0a008f4d.dcm",
+        "e4958b23-b9ef-45ad-afcb-888b4e4eb5eb.dcm"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_017784",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "be792f68-ad41-40fb-8f5c-babf29a9e0fc.dcm",
+        "COVID-1534.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_017864",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "bf3ef845-34ab-4b80-81e7-ac7a3b23485a.dcm",
+        "d5bf0dbb-c132-42b8-9ed7-4188d0698fd9.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_018156",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "c2eefdda-ae58-46e6-9923-42d4d084ebbc.dcm",
+        "COVID-3050.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_018369",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "c4d192b9-64a4-455c-94fc-64a874ea451c.dcm",
+        "de5cd980-fe4d-4271-984c-3ab285efcb48.dcm",
+        "COVID-674.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_018371",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "c4dcc930-7bdf-4d8a-99ed-13f557c93635.dcm",
+        "COVID-3449.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_018499",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "c5e921c1-4507-4d14-b9e3-3af736b9f0b9.dcm",
+        "COVID-3502.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_019135",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "cbf6a640-0b18-4b92-b363-7abb14588164.dcm",
+        "pneumocystis-jirovecii-pneumonia-2.jpg"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_019290",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "cd5abf04-df76-4139-a26f-0545c5e7ab89.dcm",
+        "COVID-3081.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_019555",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "d00de1f7-b96a-4d00-8e22-bc0a6ac67d44.dcm",
+        "f2f4c322-398b-4e19-826f-ec7303af2a69.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_019646",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "d0ee7bd1-36be-4093-a2bd-4e782b9461cc.dcm",
+        "COVID-2804.png",
+        "COVID-2805.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_020163",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "d62307ce-2535-4c0e-b7f1-5369cb77b461.dcm",
+        "f974aee2-90c8-4e12-bc06-6aa4a594e872.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_020359",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "d7d90260-5815-4af3-b1cd-7a90bf2fa101.dcm",
+        "COVID-1240.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_020524",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "d98b1677-b232-46a6-b951-45665257c68c.dcm",
+        "dc3f50d6-3e8c-4c5b-814b-3f2043165556.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_020604",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "da52346f-930f-4d7f-9848-fe26a7c0a727.dcm",
+        "COVID-3417.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_020833",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "dcba68e6-4f04-409c-a20d-311448813f5c.dcm",
+        "COVID-3306.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_021071",
+      "num_images": 3,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "df10aee9-878c-4782-8aea-de4369355fd6.dcm",
+        "e2e5f059-b210-4b5e-9dba-9a6a4e0df2c9.dcm",
+        "ea5cc41a-f379-4d12-ae6c-129149c99c7b.dcm"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_021145",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "dfddd047-8c03-4034-af8c-b4b0834cff3f.dcm",
+        "COVID-3116.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_021192",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "e02f00b9-c031-4ca7-abc6-97da619b08fb.dcm",
+        "f5ec1010-b315-453d-a163-2cc716ab182f.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_021375",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "e1ea50ee-d841-4819-b8ed-91b37efa1c72.dcm",
+        "COVID-3607.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_021631",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "e468a2c5-c178-43f1-8b4e-b6df7c3513f2.dcm",
+        "ebdce693-283b-462c-825e-a182c6063a85.dcm",
+        "COVID-1081.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_021633",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "e46bf3ce-4426-4f41-bcf5-4afb112164b5.dcm",
+        "COVID-1920.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_021696",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "e4f67b80-8cc3-4665-8eb4-09c7840b50ff.dcm",
+        "COVID-2994.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_021847",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "e63f1c8c-e4a5-427b-9c76-23241732376b.dcm",
+        "COVID-573.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_021928",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "e6ec8809-e44d-4802-9386-8f5ec351f03f.dcm",
+        "f0a61294-3bab-42a2-8b6c-489a696db8bc.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_022235",
+      "num_images": 2,
+      "sources": [
+        "RSNA"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "Normal"
+      ],
+      "images": [
+        "ea20f7ad-5958-4a6a-b871-89e747593fd8.dcm",
+        "f700d213-ca55-4297-9e4f-4b0cad996a7c.dcm"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_022451",
+      "num_images": 3,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "ebf780fa-3677-4611-a7a1-3b26386564d0.dcm",
+        "COVID-3211.png",
+        "COVID-3212.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_022571",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "ecffe588-b272-4acf-84e9-08e47c9afd3f.dcm",
+        "COVID-2652.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_022595",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "ed340654-2517-446c-afd8-54ec352c5eec.dcm",
+        "COVID-3457.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_022641",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "edaa303f-64c3-43db-8eee-f76b3fb37553.dcm",
+        "BMJ-37-163-g1.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_022724",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "ee8af718-99f4-4f8f-87ff-f08dced1bb09.dcm",
+        "COVID-2427.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_023039",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "f196d537-bdf4-42d1-89b6-b0eaadec130e.dcm",
+        "COVID-276.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_023061",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "f1bc26f1-19a5-4513-8a79-4083b27c0325.dcm",
+        "COVID-2791.png"
+      ],
+      "split": "test"
+    },
+    {
+      "leakage_group_id": "GRP_023493",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "f5fa9177-2573-40f8-9ab2-8a0f66b69978.dcm",
+        "COVID-3248.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_024334",
+      "num_images": 2,
+      "sources": [
+        "RSNA",
+        "COVID-19 Radiography"
+      ],
+      "classes": [
+        "Non-COVID Pneumonia",
+        "COVID-19"
+      ],
+      "images": [
+        "fe272c75-9f89-4733-a7b7-a0965bc30b53.dcm",
+        "COVID-2736.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_024737",
+      "num_images": 4,
+      "sources": [
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "COVID-19",
+        "Normal"
+      ],
+      "images": [
+        "COVID-1209.png",
+        "COVID-1505.png",
+        "665f7ed5dcf52f235d8abed8cc200c_jumbo.jpeg",
+        "071d06607edf81d70c940e043bce34_jumbo.jpeg"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_024850",
+      "num_images": 13,
+      "sources": [
+        "COVID-19 Radiography",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "COVID-19",
+        "Normal"
+      ],
+      "images": [
+        "COVID-1319.png",
+        "NORMAL(1276).jpg",
+        "NORMAL(1278).jpg",
+        "NORMAL(1292).jpg",
+        "NORMAL(1333).jpg",
+        "NORMAL(1334).jpg",
+        "NORMAL(1370).jpg",
+        "NORMAL(1383).jpg",
+        "NORMAL(1397).jpg",
+        "NORMAL(1453).jpg",
+        "NORMAL(1496).jpg",
+        "NORMAL(1523).jpg",
+        "NORMAL(1554).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_024883",
+      "num_images": 14,
+      "sources": [
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "COVID-19",
+        "Normal"
+      ],
+      "images": [
+        "COVID-1353.png",
+        "COVID-1379.png",
+        "COVID-1407.png",
+        "COVID-1434.png",
+        "COVID-467.png",
+        "COVID-470.png",
+        "COVID-473.png",
+        "COVID-476.png",
+        "COVID-479.png",
+        "covid-19-pneumonia-58-prior.jpg",
+        "covid-19-pneumonia-58-day-3.jpg",
+        "covid-19-pneumonia-58-day-7.jpg",
+        "covid-19-pneumonia-58-day-9.jpg",
+        "covid-19-pneumonia-58-day-10.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_026908",
+      "num_images": 3,
+      "sources": [
+        "COVID-19 Radiography",
+        "Cohen et al."
+      ],
+      "classes": [
+        "COVID-19",
+        "Normal"
+      ],
+      "images": [
+        "COVID-3410.png",
+        "COVID-749.png",
+        "F051E018-DAD1-4506-AD43-BE4CA29E960B.jpeg"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_027683",
+      "num_images": 3,
+      "sources": [
+        "Cohen et al.",
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "2c35005f.jpg",
+        "d009d61f.jpg",
+        "COVID19(463).jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027685",
+      "num_images": 3,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "ada8c494.jpg",
+        "8da14fff.jpg",
+        "1052b0fe.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027729",
+      "num_images": 2,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "10.1016-slash-j.hrcr.2020.04.015-fig3-a.png",
+        "10.1016-slash-j.hrcr.2020.04.015-fig3-b.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027731",
+      "num_images": 3,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "COVID-19",
+        "Normal"
+      ],
+      "images": [
+        "1-s2.0-S2214250920300834-gr1_lrg-b.png",
+        "1-s2.0-S2214250920300834-gr1_lrg-c.png",
+        "1-s2.0-S2214250920300834-gr1_lrg-d.png"
+      ],
+      "split": "val"
+    },
+    {
+      "leakage_group_id": "GRP_027732",
+      "num_images": 3,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "COVID-19",
+        "Normal"
+      ],
+      "images": [
+        "1-s2.0-S2213716520301168-gr1_lrg-a.png",
+        "1-s2.0-S2213716520301168-gr1_lrg-b.png",
+        "1-s2.0-S2213716520301168-gr1_lrg-c.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027734",
+      "num_images": 5,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "1-s2.0-S1341321X20301124-gr3_lrg-a.png",
+        "1-s2.0-S1341321X20301124-gr3_lrg-b.png",
+        "1-s2.0-S1341321X20301124-gr3_lrg-c.png",
+        "1-s2.0-S1341321X20301124-gr3_lrg-d.png",
+        "1-s2.0-S1341321X20301124-gr3_lrg-e.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027743",
+      "num_images": 2,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "1-s2.0-S1059131120301151-gr2-e.png",
+        "1-s2.0-S1059131120301151-gr2-f.png"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027777",
+      "num_images": 2,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "COVID-19"
+      ],
+      "images": [
+        "16755_1_1.jpg",
+        "16755_3_1.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027783",
+      "num_images": 2,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "000001-6.jpg",
+        "000002-4.jpg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027823",
+      "num_images": 2,
+      "sources": [
+        "Cohen et al."
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "02b973e10caa192fd4e6825ad4aeaf_jumbo-10.jpeg",
+        "d2c8a74b37d8d1581ea2a8fe865ef3_jumbo-10.jpeg"
+      ],
+      "split": "train"
+    },
+    {
+      "leakage_group_id": "GRP_027869",
+      "num_images": 5,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1277).jpg",
+        "NORMAL(1308).jpg",
+        "NORMAL(1391).jpg",
+        "NORMAL(1485).jpg",
+        "PNEUMONIA(3625).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_027883",
+      "num_images": 7,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1293).jpg",
+        "NORMAL(1314).jpg",
+        "NORMAL(1395).jpg",
+        "PNEUMONIA(3450).jpg",
+        "PNEUMONIA(3460).jpg",
+        "PNEUMONIA(3465).jpg",
+        "PNEUMONIA(3674).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_027934",
+      "num_images": 4,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1351).jpg",
+        "PNEUMONIA(3493).jpg",
+        "PNEUMONIA(3669).jpg",
+        "PNEUMONIA(3876).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_027942",
+      "num_images": 4,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1359).jpg",
+        "NORMAL(1381).jpg",
+        "NORMAL(1412).jpg",
+        "PNEUMONIA(3760).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_027993",
+      "num_images": 2,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1420).jpg",
+        "PNEUMONIA(3935).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_027998",
+      "num_images": 4,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1425).jpg",
+        "PNEUMONIA(3447).jpg",
+        "PNEUMONIA(3588).jpg",
+        "PNEUMONIA(3899).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_028018",
+      "num_images": 8,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1447).jpg",
+        "NORMAL(1476).jpg",
+        "NORMAL(1484).jpg",
+        "PNEUMONIA(3418).jpg",
+        "PNEUMONIA(3512).jpg",
+        "PNEUMONIA(3601).jpg",
+        "PNEUMONIA(3617).jpg",
+        "PNEUMONIA(3860).jpg"
+      ],
+      "split": "external_test"
+    },
+    {
+      "leakage_group_id": "GRP_028065",
+      "num_images": 2,
+      "sources": [
+        "Hawking32/Sethy"
+      ],
+      "classes": [
+        "Normal",
+        "Non-COVID Pneumonia"
+      ],
+      "images": [
+        "NORMAL(1503).jpg",
+        "PNEUMONIA(3574).jpg"
+      ],
+      "split": "external_test"
+    }
+  ]
+}

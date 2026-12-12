@@ -1,0 +1,54 @@
+{
+  "experiment_code": "E11",
+  "experiment_id": "swin_tiny_arm4_seed123",
+  "best_val_epoch": 5,
+  "best_val_f1": 0.8123488937492412,
+  "training_duration_sec": 817.7077116966248,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6589639593495263,
+      "train_acc": 0.6975555555555556,
+      "val_acc": 0.7508333333333334,
+      "val_f1_macro": 0.7565211619255322,
+      "epoch_time_sec": 187.98925304412842,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4270817634264628,
+      "train_acc": 0.8148888888888889,
+      "val_acc": 0.8133333333333334,
+      "val_f1_macro": 0.810732880800483,
+      "epoch_time_sec": 198.75866031646729,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3647048974831899,
+      "train_acc": 0.8473333333333334,
+      "val_acc": 0.81,
+      "val_f1_macro": 0.8091157200718966,
+      "epoch_time_sec": 142.93309140205383,
+      "is_best": false
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.32142212661107383,
+      "train_acc": 0.8584444444444445,
+      "val_acc": 0.795,
+      "val_f1_macro": 0.7961359441432622,
+      "epoch_time_sec": 143.66250920295715,
+      "is_best": false
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2748301209476259,
+      "train_acc": 0.8802222222222222,
+      "val_acc": 0.8116666666666666,
+      "val_f1_macro": 0.8123488937492412,
+      "epoch_time_sec": 144.01591181755066,
+      "is_best": true
+    }
+  ]
+}

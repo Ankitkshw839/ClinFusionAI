@@ -1,0 +1,10 @@
+{
+    "total_images_analyzed": 30300,
+    "exact_file_duplicate_pairs": 68,
+    "exact_pixel_duplicate_pairs": 84,
+    "perceptual_matches_hamming_le_2": 308991,
+    "total_flagged_unique_pairs": 308991,
+    "cross_split_leakage_pairs": 105148,
+    "cross_dataset_pairs": 44591,
+    "label_mismatch_pairs": 89255
+}

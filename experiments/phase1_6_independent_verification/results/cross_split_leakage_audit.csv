@@ -1,0 +1,7 @@
+split_1,split_2,image_identifier_overlap,file_path_overlap,leakage_group_overlap,verified_patient_overlap,status
+train,val,0,0,0,0,PASSED
+train,test,0,0,0,0,PASSED
+train,external_test,0,0,0,0,PASSED
+val,test,0,0,0,0,PASSED
+val,external_test,0,0,0,0,PASSED
+test,external_test,0,0,0,0,PASSED

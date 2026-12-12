@@ -1,0 +1,86 @@
+{
+  "phase": 2,
+  "experiment_version": "2.0.0",
+  "project_name": "ClinFusion AI Phase 2 Model Benchmarking",
+  "random_seed": 42,
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_gb": 8,
+    "num_workers": 4,
+    "mixed_precision": true
+  },
+  "dataset": {
+    "manifests_dir": "D:/ClinFusionAI/experiments/phase1_5_dataset_reconstruction/manifests",
+    "num_classes": 3,
+    "class_names": ["Normal", "Non-COVID Pneumonia", "COVID-19"]
+  },
+  "preprocessing_arms": {
+    "arm1": {
+      "name": "Naive Direct Resize",
+      "resize_method": "bilinear",
+      "target_size": 224,
+      "letterbox_padding": false,
+      "clahe": false,
+      "percentile_clipping": false
+    },
+    "arm2": {
+      "name": "Aspect-Preserving Letterbox",
+      "resize_method": "bicubic",
+      "target_size": 224,
+      "letterbox_padding": true,
+      "clahe": false,
+      "percentile_clipping": false
+    },
+    "arm3": {
+      "name": "Contrast Harmonized (CLAHE)",
+      "resize_method": "bicubic",
+      "target_size": 224,
+      "letterbox_padding": true,
+      "clahe": true,
+      "clahe_clip_limit": 2.0,
+      "clahe_tile_grid": [8, 8],
+      "percentile_clipping": false
+    },
+    "arm4": {
+      "name": "Fully Standardized (Outlier Clip + CLAHE)",
+      "resize_method": "bicubic",
+      "target_size": 224,
+      "letterbox_padding": true,
+      "clahe": true,
+      "clahe_clip_limit": 2.0,
+      "clahe_tile_grid": [8, 8],
+      "percentile_clipping": true,
+      "percentile_bounds": [1.0, 99.0]
+    }
+  },
+  "models": {
+    "swin_tiny": {
+      "architecture": "swin_tiny_patch4_window7_224",
+      "pretrained": true,
+      "batch_size": 32,
+      "learning_rate": 1e-4,
+      "weight_decay": 1e-2,
+      "dropout_rate": 0.2
+    },
+    "efficientnet_b0": {
+      "architecture": "efficientnet_b0",
+      "pretrained": true,
+      "batch_size": 32,
+      "learning_rate": 1e-4,
+      "weight_decay": 1e-2,
+      "dropout_rate": 0.2
+    }
+  },
+  "training": {
+    "epochs": 5,
+    "lr_scheduler": "cosine_annealing",
+    "checkpoint_metric": "val_f1_macro",
+    "class_weights": "balanced"
+  },
+  "guards": {
+    "external_test_isolation": true,
+    "forbid_external_test_tuning": true,
+    "forbid_external_test_model_selection": true
+  }
+}

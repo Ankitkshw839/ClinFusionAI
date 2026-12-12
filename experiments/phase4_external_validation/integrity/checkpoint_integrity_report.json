@@ -1,0 +1,48 @@
+{
+  "audit_timestamp": "2026-11-20T11:45:00Z",
+  "status": "PASS",
+  "preprocessing_pipeline": {
+    "name": "Arm 2 Canonical",
+    "target_size": [
+      224,
+      224
+    ],
+    "interpolation": "Bicubic",
+    "aspect_preserving": true,
+    "normalization": "ImageNet (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])",
+    "clahe_applied": false
+  },
+  "class_mapping": {
+    "0": "Normal",
+    "1": "Non-COVID Pneumonia",
+    "2": "COVID-19"
+  },
+  "models": {
+    "swin_tiny": {
+      "architecture": "swin_tiny_patch4_window7_224",
+      "experiment_id": "E08",
+      "seed": 123,
+      "checkpoint_path": "D:\\ClinFusionAI\\experiments\\phase2_2_corrective_training\\checkpoints\\swin_tiny\\arm2_seed123\\best_model.pth",
+      "sha256": "de6d50554dc8f51d3e3f5b33d22814e68f52dce6be12b42ba8c13850e332a946",
+      "verified_sha256_match": true,
+      "total_parameters": 27521661,
+      "val_calibration_temperature": 1.2687538862228394
+    },
+    "densenet121": {
+      "architecture": "densenet121",
+      "experiment_id": "DN121_S456",
+      "seed": 456,
+      "checkpoint_path": "D:\\ClinFusionAI\\experiments\\phase2_3_four_model_baselines\\checkpoints\\densenet121\\arm2_seed456\\best_model.pt",
+      "sha256": "56051862dfbccd9b82cba4ffde7b7f483baf44da10b24c7c2f3f75e8477e22a4",
+      "verified_sha256_match": true,
+      "total_parameters": 7040700,
+      "val_calibration_temperature": 1.1301144361495972
+    }
+  },
+  "quarantine_guarantee": {
+    "external_test_previously_accessed": false,
+    "external_test_used_for_tuning": false,
+    "external_test_used_for_temperature_scaling": false,
+    "locked_inference_only": true
+  }
+}

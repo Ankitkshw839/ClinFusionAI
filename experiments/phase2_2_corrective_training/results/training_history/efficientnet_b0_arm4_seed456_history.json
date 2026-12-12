@@ -1,0 +1,54 @@
+{
+  "experiment_code": "E06",
+  "experiment_id": "efficientnet_b0_arm4_seed456",
+  "best_val_epoch": 4,
+  "best_val_f1": 0.7832383135717013,
+  "training_duration_sec": 1152.4900124073029,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.4968242278628878,
+      "train_acc": 0.6622222222222223,
+      "val_acc": 0.75,
+      "val_f1_macro": 0.7468597773801987,
+      "epoch_time_sec": 223.8428988456726,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7401539919111464,
+      "train_acc": 0.7828888888888889,
+      "val_acc": 0.7666666666666667,
+      "val_f1_macro": 0.76693476330079,
+      "epoch_time_sec": 238.92210149765015,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.49610088186793855,
+      "train_acc": 0.8277777777777777,
+      "val_acc": 0.7675,
+      "val_f1_macro": 0.7639084365708596,
+      "epoch_time_sec": 244.17021322250366,
+      "is_best": false
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.40656538724899294,
+      "train_acc": 0.8468888888888889,
+      "val_acc": 0.7816666666666666,
+      "val_f1_macro": 0.7832383135717013,
+      "epoch_time_sec": 246.08476328849792,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3374326222340266,
+      "train_acc": 0.8706666666666667,
+      "val_acc": 0.78,
+      "val_f1_macro": 0.779976798382264,
+      "epoch_time_sec": 199.2714729309082,
+      "is_best": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+scenario,true_positives,sample_size,empirical_sensitivity,ci_lower_95,ci_upper_95,ci_width_pct,margin_of_error_pct
+Perfect (100%),33,33,100.0,89.57,100.0,10.43,5.21
+High (95%),31,33,93.94,80.39,98.32,17.93,8.96
+Moderate (90%),30,33,90.91,76.43,96.86,20.43,10.22
+Suboptimal (80%),26,33,78.79,62.25,89.32,27.08,13.54

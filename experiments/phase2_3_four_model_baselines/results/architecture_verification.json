@@ -1,0 +1,90 @@
+{
+  "resnet50": {
+    "total_params": 23514179,
+    "trainable_params": 23514179,
+    "input_shape": [
+      2,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      2,
+      3
+    ],
+    "feature_map_shape": [
+      2,
+      2048,
+      7,
+      7
+    ],
+    "backward_pass_passed": true,
+    "cam_layer": "layer4"
+  },
+  "densenet121": {
+    "total_params": 6956931,
+    "trainable_params": 6956931,
+    "input_shape": [
+      2,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      2,
+      3
+    ],
+    "feature_map_shape": [
+      2,
+      1024,
+      7,
+      7
+    ],
+    "backward_pass_passed": true,
+    "cam_layer": "features.denseblock4"
+  },
+  "efficientnet_b0": {
+    "total_params": 4011391,
+    "trainable_params": 4011391,
+    "input_shape": [
+      2,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      2,
+      3
+    ],
+    "feature_map_shape": [
+      2,
+      1280,
+      7,
+      7
+    ],
+    "backward_pass_passed": true,
+    "cam_layer": "conv_head"
+  },
+  "swin_tiny": {
+    "total_params": 27521661,
+    "trainable_params": 27521661,
+    "input_shape": [
+      2,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      2,
+      3
+    ],
+    "feature_map_shape": [
+      2,
+      7,
+      7,
+      768
+    ],
+    "backward_pass_passed": true,
+    "cam_layer": "layers.3.blocks.1.norm2"
+  }
+}

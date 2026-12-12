@@ -1,0 +1,187 @@
+source,patient_id,image_identifier,reason
+Cohen et al.,17,jkms-35-e79-g001-l-d.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,17,jkms-35-e79-g001-l-e.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,19,1-s2.0-S0929664620300449-gr3_lrg-a.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,19,1-s2.0-S0929664620300449-gr3_lrg-b.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,19,1-s2.0-S0929664620300449-gr3_lrg-c.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,19,1-s2.0-S0929664620300449-gr3_lrg-d.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,22,radiopaedia_org_covid-19-pneumonia-7_85703_0-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,23,radiopaedia_org_covid-19-pneumonia-14_85914_0-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,32,191F3B3A-2879-4EF3-BE56-EE0D2B5AAEE3.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,32,DE488FE1-0C44-428B-B67A-09741C1214C0.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,33,3ED3C0E1-4FE0-4238-8112-DDFF9E20B471.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,34,FC230FE2-1DDF-40EB-AA0D-21F950933289.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,34,66298CBF-6F10-42D5-A688-741F6AC84A76.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,35,925446AE-B3C7-4C93-941B-AC4D2FE1F455.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,35,6A7D4110-2BFC-4D9A-A2D6-E9226D91D25A.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,36,21DDEBFD-7F16-4E3E-8F90-CB1B8EE82828.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,38,5083A6B7-8983-472E-A427-570A3E03DDEE.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,39,396A81A5-982C-44E9-A57E-9B1DC34E2C08.jpeg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,63,kjr-21-e24-g001-l-b.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,63,kjr-21-e24-g001-l-c.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,64,kjr-21-e24-g002-l-b.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,64,kjr-21-e24-g002-l-c.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,65,kjr-21-e24-g003-l-b.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,66,kjr-21-e24-g004-l-a.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,66,kjr-21-e24-g004-l-b.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,119,coronacases_org_001.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,120,coronacases_org_002.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,121,coronacases_org_003.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,122,coronacases_org_004.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,123,coronacases_org_005.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,124,coronacases_org_006.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,125,coronacases_org_007.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,126,coronacases_org_008.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,127,coronacases_org_009.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,128,coronacases_org_010.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,129,radiopaedia_org_covid-19-pneumonia-4_85506_1-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,130,radiopaedia_org_covid-19-pneumonia-29_86490_1-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,131,radiopaedia_org_covid-19-pneumonia-29_86491_1-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,132,radiopaedia_org_covid-19-pneumonia-23_86359_0-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,133,radiopaedia_org_covid-19-pneumonia-10_85902_1-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,133,radiopaedia_org_covid-19-pneumonia-10_85902_3-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,134,radiopaedia_org_covid-19-pneumonia-36_86526_0-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,135,radiopaedia_org_covid-19-pneumonia-27_86410_0-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,136,radiopaedia_org_covid-19-pneumonia-40_86625_0-dcm.nii.gz,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,207,16751_2_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,207,16751_2_2.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,207,16751_3_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,207,16751_3_2.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,207,16751_3_3.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,208,16689_1_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,208,16689_1_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,208,16689_1_5.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,208,16689_1_6.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,209,16689_2_1.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,209,16689_2_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,209,16689_2_4.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,210,16745_2_2.PNG,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,210,16745_2_3.PNG,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,211,16745_3_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,212,16745_4_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,212,16745_4_3.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,213,16745_5_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,213,16745_5_3.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,214,16745_6_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,214,16745_6_3.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,215,16745_7_2.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,215,16745_7_3.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,215,16745_7_4.png,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,215,16745_7_5.PNG,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,216,16744_2_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,216,16744_2_2.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,216,16744_2_3.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,216,16744_2_4.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_1_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_2_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_2_2.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_3_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_4_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_5_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,217,16630_6_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,218,16631_1_1.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,218,16631_1_2.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,218,16631_1_3.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,218,16631_1_4.jpg,Non-X-ray modality: CT (axial CT slices excluded)
+Cohen et al.,221,a4318ac9.jpg,Unmapped finding: 'Unknown'
+Cohen et al.,384,6646071b.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,385,5359825d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,386,0cd9fcb6.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,386,ce09cfab.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,386,b0500187.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,387,40f355ec.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,387,e6eaadf0.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,387,34d999a9.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,387,fbb18dc0.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,388,54d57e77.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,388,a7e0a141.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,388,d806f9a1.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,389,19a01707.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,389,bf551b8b.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,389,1e534853.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,389,aa9655de.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,389,073a8f93.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,389,7a9ec606.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,390,88859dc1.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,391,3a81faf3.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,391,bcb814aa.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,392,76093afc.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,393,000012.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,397,000002-1.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,397,000003-1.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,397,000004-1.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,417,000001-4.png,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,418,000001-18.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,418,000002-8.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,419,000010.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,419,000009.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,421,000001-5.png,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,425d,1-s2.0-S0378603X1500248X-gr4e.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,429,fff13f3a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,430,c4a0e11a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,430,33ad0dcb.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,430,26e8db49.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,430,d2af569b.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,430,2ecd360d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,26b79d0d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,2086b9e1.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,3309d07c.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,341e2287.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,0ac7580d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,86ee6e6c.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,b03ef875.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,f875007a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,431,cb60786c.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,432,1d40779e.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,432,0cea09eb.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,433,27a70642.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,433,e53ea41a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,433,ce68550a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,434,2fdd55b8.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,434,f722466f.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,435,3964b961.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,435,7b68340a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,435,90c1e3ef.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,435,0957ce54.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,cfcdf8d9.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,24de8686.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,a228e110.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,d2c83bde.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,78af4c1d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,85540916.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,a8685b98.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,09258248.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,1e33b16c.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,430f21e7.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,587e7c1a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,98c24e39.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,7940dea2.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,f0a93ef2.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,183af0d0.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,4b907d01.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,40f67745.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,242a639e.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,e104f46d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,15d945b8.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,ba040c5e.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,436,b37c225f.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,437,23823ebc.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,437,e87352fc.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,438,27f5a41d.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,439,006f3a8a.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,440,1d6c4b7c.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,441,18017511.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,442,689836b5.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,443,1ae7877e.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,444,5f001e0b.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,444,e9877113.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,444,c873402e.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,444,5b324cc7.jpg,Unconfirmed/pending diagnostic status: 'todo'
+Cohen et al.,449,7185bd4a8cc3280902117d034c7653_jumbo.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,452,d815245ec98b5f0efc73b89daef72c_jumbo.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,452,045ffedbd437009cab794d412571b2_jumbo.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,453,616f829f195d0cd856616586c7c35e_jumbo.jpeg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,456,ffad3e6c27fe36031249c81647800f_jumbo.jpeg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,456,1936394ff48c23fd353a83c5abb0ac_jumbo.jpeg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,457,b2f42e0cdfcbe32f189eb467b05e24_jumbo.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'
+Cohen et al.,457,ca21ce8053252fb93cbbe0f7729ce3_jumbo.jpg,Distinct non-target pathology excluded from 3-class cohort: 'Tuberculosis'

@@ -1,0 +1,10 @@
+comparison,metric,model_1_mean,model_2_mean,mean_difference,bootstrap_95ci_lower,bootstrap_95ci_upper,bootstrap_resamples,paired_p_value,statistically_significant_at_05,sample_size_questions,interpretation
+BM25 vs MiniLM,map,0.9361111111111112,0.8524305555555557,0.08368055555555558,0.002777777777777782,0.17847222222222223,2500,0.0408,True,24,BM25 significantly outperforms MiniLM (p < 0.05)
+BM25 vs MiniLM,ndcg10,0.9549623853286531,0.8882058761283068,0.0667565092003463,0.006909915988472579,0.13769664742818216,2500,0.024,True,24,BM25 significantly outperforms MiniLM (p < 0.05)
+BM25 vs MiniLM,recall5,0.9583333333333334,0.9166666666666666,0.041666666666666664,0.0,0.125,2500,0.7744,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)
+BM25 vs Hybrid RRF,map,0.9361111111111112,0.8861111111111111,0.05000000000000001,-0.013194444444444448,0.12291666666666667,2500,0.1432,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)
+BM25 vs Hybrid RRF,ndcg10,0.9549623853286531,0.9133744426870866,0.04158794264156661,-0.0028906618172263726,0.09583530910932084,2500,0.0784,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)
+BM25 vs Hybrid RRF,recall5,0.9583333333333334,0.9583333333333334,0.0,0.0,0.0,2500,1.0,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)
+Hybrid RRF vs MiniLM,map,0.8861111111111111,0.8524305555555557,0.03368055555555556,-0.003124999999999994,0.08526909722222233,2500,0.0784,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)
+Hybrid RRF vs MiniLM,ndcg10,0.9133744426870866,0.8882058761283068,0.02516856655877968,-0.001223107150280762,0.06346731797579865,2500,0.0792,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)
+Hybrid RRF vs MiniLM,recall5,0.9583333333333334,0.9166666666666666,0.041666666666666664,0.0,0.125,2500,0.7744,False,24,No statistically significant difference at alpha=0.05 (CI includes zero)

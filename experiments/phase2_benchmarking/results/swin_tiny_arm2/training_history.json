@@ -1,0 +1,17 @@
+{
+  "experiment_id": "swin_tiny_arm2",
+  "model_name": "swin_tiny",
+  "total_time_sec": 104.54130864143372,
+  "best_val_f1_macro": 0.7094412476454212,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4950613783730401,
+      "train_acc": 0.6557777777777778,
+      "val_loss": 0.6457933187484741,
+      "val_acc": 0.7125,
+      "val_f1_macro": 0.7094412476454212,
+      "epoch_time_sec": 104.54130864143372
+    }
+  ]
+}

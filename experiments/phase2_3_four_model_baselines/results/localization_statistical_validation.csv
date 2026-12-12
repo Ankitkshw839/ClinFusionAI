@@ -1,0 +1,5 @@
+Localization_Metric,Swin_Tiny_Mean,Swin_95CI,DenseNet121_Mean,DenseNet_95CI,Difference,Diff_95CI,Test_Type,Test_Statistic,p_Value,Significant_05
+pointing_game_hit,0.2611,"[0.2325, 0.2909]",0.2219,"[0.1953, 0.2484]",0.0393,"[0.0021, 0.0754]",McNemar Chi2,4.1143,4.2522e-02,True
+energy_inside_box,0.1423,"[0.1357, 0.1494]",0.2151,"[0.2058, 0.2249]",-0.0728,"[-0.0776, -0.068]",Paired t / Mann-Whitney U / Wilcoxon,"t=-29.42, U=325434.0, W=27375.0",t:1.99e-135 | U:1.30e-23 | W:3.53e-120,True
+iou_50,0.1356,"[0.1285, 0.1428]",0.1882,"[0.1797, 0.1964]",-0.0526,"[-0.0608, -0.0442]",Paired t / Mann-Whitney U / Wilcoxon,"t=-12.64, U=340865.0, W=106355.0",t:6.13e-34 | U:3.00e-18 | W:1.14e-36,True
+dice_50,0.2232,"[0.2126, 0.2336]",0.2965,"[0.2847, 0.3082]",-0.0733,"[-0.0848, -0.0617]",Paired t / Mann-Whitney U / Wilcoxon,"t=-12.70, U=340865.0, W=107031.0",t:3.20e-34 | U:3.00e-18 | W:3.36e-36,True

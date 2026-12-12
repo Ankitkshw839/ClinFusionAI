@@ -1,0 +1,10 @@
+check_item,audited_value,expected_value,status
+Gallery image count,6000,6000,PASS
+Query image count,600,600,PASS
+Gallery source manifest,train_manifest.csv strictly,train_manifest.csv,PASS
+Gallery & Internal Test Path Overlap,0,0,PASS
+Gallery & Validation Path Overlap,0,0,PASS
+Gallery & External Test Path Overlap,0,0,PASS
+Gallery & Query Path Overlap,0,0,PASS
+True Verified Patient Overlap,0,0,PASS
+String nan artifact false leakage in Phase 4,1646,Documented artifact (unlabelled metadata stringified to nan),EXPLAINED_ARTIFACT
