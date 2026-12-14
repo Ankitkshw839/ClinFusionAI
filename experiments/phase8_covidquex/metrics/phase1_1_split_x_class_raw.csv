@@ -1,0 +1,4 @@
+original_split,COVID-19,Non-COVID Pneumonia,Normal
+Test,2395,2253,2140
+Train,7658,7208,6849
+Val,1903,1802,1712

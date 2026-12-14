@@ -1,0 +1,12 @@
+{
+  "n_ext_covid_total": 33,
+  "n_near_duplicates_union": 16,
+  "n_near_duplicates_phash_le_8": 16,
+  "n_near_duplicates_swin_gt_098": 0,
+  "n_near_duplicates_dn_gt_098": 0,
+  "n_ext_covid_clean": 17,
+  "swin_sensitivity_all": 0.6666666666666666,
+  "swin_sensitivity_clean": 0.4117647058823529,
+  "densenet_sensitivity_all": 0.6363636363636364,
+  "densenet_sensitivity_clean": 0.4117647058823529
+}

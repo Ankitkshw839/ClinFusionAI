@@ -1,0 +1,61 @@
+model,image_identifier,gt_class,pred_class_verify,covid_prob,peak_x,peak_y,outside_lung,in_letterbox_pad,in_outer_10pct_border,zone
+Swin-Tiny,PNEUMONIA(3832).jpg,Non-COVID Pneumonia,2,0.533951461315155,47,0,True,True,True,letterbox_pad
+Swin-Tiny,NORMAL(1361).jpg,Normal,2,0.9873145818710327,47,143,False,False,False,lung_region
+Swin-Tiny,PNEUMONIA(3526).jpg,Non-COVID Pneumonia,2,0.6229792833328247,0,47,True,False,True,outer_border
+Swin-Tiny,NORMAL(1486).jpg,Normal,2,0.9000962376594543,0,80,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3558).jpg,Non-COVID Pneumonia,2,0.6288042664527893,48,0,True,True,True,letterbox_pad
+Swin-Tiny,NORMAL(1520).jpg,Normal,2,0.5119484663009644,0,111,True,True,True,letterbox_pad
+Swin-Tiny,NORMAL(1464).jpg,Normal,2,0.8932263851165771,48,175,False,False,False,lung_region
+Swin-Tiny,NORMAL(1342).jpg,Normal,2,0.9461734294891357,0,80,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3544).jpg,Non-COVID Pneumonia,2,0.6730701327323914,0,48,True,True,True,letterbox_pad
+Swin-Tiny,NORMAL(1280).jpg,Normal,2,0.9500700235366821,144,112,False,False,False,lung_region
+Swin-Tiny,NORMAL(1395).jpg,Normal,2,0.4955691993236542,79,47,True,False,False,peripheral_anatomy
+Swin-Tiny,NORMAL(1515).jpg,Normal,2,0.984664261341095,0,112,True,False,True,outer_border
+Swin-Tiny,NORMAL(1580).jpg,Normal,2,0.9116162657737732,0,48,True,False,True,outer_border
+Swin-Tiny,NORMAL(1507).jpg,Normal,2,0.6075135469436646,0,48,True,False,True,outer_border
+Swin-Tiny,NORMAL(1392).jpg,Normal,2,0.9772607684135437,0,112,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3486).jpg,Non-COVID Pneumonia,2,0.8953222632408142,0,47,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3814).jpg,Non-COVID Pneumonia,2,0.91170334815979,48,48,True,False,False,peripheral_anatomy
+Swin-Tiny,NORMAL(1308).jpg,Normal,2,0.8453642725944519,0,48,True,False,True,outer_border
+Swin-Tiny,NORMAL(1442).jpg,Normal,2,0.9154385328292847,0,112,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3914).jpg,Non-COVID Pneumonia,2,0.9305370450019836,208,48,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3770).jpg,Non-COVID Pneumonia,2,0.722633421421051,79,47,True,False,False,peripheral_anatomy
+Swin-Tiny,PNEUMONIA(3483).jpg,Non-COVID Pneumonia,2,0.4963739216327667,0,47,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3921).jpg,Non-COVID Pneumonia,2,0.5730991959571838,0,48,True,False,True,outer_border
+Swin-Tiny,NORMAL(1360).jpg,Normal,2,0.9403186440467834,47,208,True,False,True,outer_border
+Swin-Tiny,NORMAL(1350).jpg,Normal,2,0.987209677696228,0,79,True,False,True,outer_border
+Swin-Tiny,NORMAL(1384).jpg,Normal,2,0.9679405093193054,0,79,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3696).jpg,Non-COVID Pneumonia,2,0.6201745867729187,0,79,True,False,True,outer_border
+Swin-Tiny,PNEUMONIA(3894).jpg,Non-COVID Pneumonia,2,0.9836575388908386,0,48,True,False,True,outer_border
+Swin-Tiny,NORMAL(1366).jpg,Normal,2,0.9253018498420715,0,47,True,False,True,outer_border
+Swin-Tiny,NORMAL(1356).jpg,Normal,2,0.9336175918579102,0,79,True,False,True,outer_border
+DenseNet121,PNEUMONIA(3760).jpg,Non-COVID Pneumonia,2,0.8523469567298889,47,79,False,False,False,lung_region
+DenseNet121,PNEUMONIA(3850).jpg,Non-COVID Pneumonia,2,0.8280742168426514,0,80,True,False,True,outer_border
+DenseNet121,NORMAL(1284).jpg,Normal,2,0.7241872549057007,208,175,True,False,True,outer_border
+DenseNet121,NORMAL(1392).jpg,Normal,2,0.4359246492385864,112,47,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3720).jpg,Non-COVID Pneumonia,2,0.49753308296203613,176,176,False,False,False,lung_region
+DenseNet121,NORMAL(1327).jpg,Normal,2,0.43899840116500854,47,48,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1400).jpg,Normal,2,0.6895995736122131,48,175,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3884).jpg,Non-COVID Pneumonia,2,0.7443168759346008,176,144,False,False,False,lung_region
+DenseNet121,NORMAL(1466).jpg,Normal,2,0.4722202718257904,47,48,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1417).jpg,Normal,2,0.7166608572006226,48,48,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1399).jpg,Normal,2,0.822342574596405,47,48,False,False,False,lung_region
+DenseNet121,PNEUMONIA(3559).jpg,Non-COVID Pneumonia,2,0.8210662603378296,0,80,True,False,True,outer_border
+DenseNet121,NORMAL(1479).jpg,Normal,2,0.6792112588882446,208,47,True,False,True,outer_border
+DenseNet121,PNEUMONIA(3533).jpg,Non-COVID Pneumonia,2,0.6907080411911011,47,112,False,False,False,lung_region
+DenseNet121,PNEUMONIA(3652).jpg,Non-COVID Pneumonia,2,0.5464372038841248,176,48,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3610).jpg,Non-COVID Pneumonia,2,0.662264347076416,47,48,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3929).jpg,Non-COVID Pneumonia,2,0.7606922388076782,47,48,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1443).jpg,Normal,2,0.6456124186515808,176,175,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3622).jpg,Non-COVID Pneumonia,2,0.42686372995376587,208,47,True,False,True,outer_border
+DenseNet121,PNEUMONIA(3864).jpg,Non-COVID Pneumonia,2,0.5619614124298096,0,48,True,False,True,outer_border
+DenseNet121,NORMAL(1405).jpg,Normal,2,0.5632835030555725,176,47,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1267).jpg,Normal,2,0.7409744262695312,208,79,True,False,True,outer_border
+DenseNet121,PNEUMONIA(3529).jpg,Non-COVID Pneumonia,2,0.5938775539398193,47,79,False,False,False,lung_region
+DenseNet121,NORMAL(1287).jpg,Normal,2,0.6312785744667053,47,48,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3750).jpg,Non-COVID Pneumonia,2,0.5382887721061707,0,48,True,False,True,outer_border
+DenseNet121,NORMAL(1319).jpg,Normal,2,0.8070650696754456,176,176,True,False,False,peripheral_anatomy
+DenseNet121,PNEUMONIA(3868).jpg,Non-COVID Pneumonia,2,0.5027630925178528,175,176,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1378).jpg,Normal,2,0.7962608933448792,48,48,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1437).jpg,Normal,2,0.7117090225219727,176,175,True,False,False,peripheral_anatomy
+DenseNet121,NORMAL(1476).jpg,Normal,2,0.6548898220062256,176,175,True,False,False,peripheral_anatomy

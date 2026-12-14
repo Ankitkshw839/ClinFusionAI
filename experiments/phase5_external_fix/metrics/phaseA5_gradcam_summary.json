@@ -1,0 +1,27 @@
+{
+  "DenseNet121": {
+    "n_cases": 30,
+    "outside_lung_count": 24,
+    "outside_lung_pct": 80.0,
+    "in_letterbox_pad_count": 0,
+    "in_outer_10pct_border_count": 8,
+    "zone_counts": {
+      "peripheral_anatomy": 16,
+      "outer_border": 8,
+      "lung_region": 6
+    }
+  },
+  "Swin-Tiny": {
+    "n_cases": 30,
+    "outside_lung_count": 27,
+    "outside_lung_pct": 90.0,
+    "in_letterbox_pad_count": 4,
+    "in_outer_10pct_border_count": 24,
+    "zone_counts": {
+      "outer_border": 20,
+      "letterbox_pad": 4,
+      "lung_region": 3,
+      "peripheral_anatomy": 3
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "internal_test",
+  "n": 4828,
+  "area_frac_mean": 0.3038016001404963,
+  "area_frac_std": 0.07423760759794104,
+  "area_frac_p05": 0.1892398756377551,
+  "area_frac_p50": 0.3007114955357143,
+  "area_frac_p95": 0.43085439253826524,
+  "empty_masks_lt_005": 8,
+  "oversized_masks_gt_075": 0
+}

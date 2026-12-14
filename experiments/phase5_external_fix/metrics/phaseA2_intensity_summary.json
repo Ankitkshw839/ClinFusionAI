@@ -1,0 +1,17 @@
+{
+  "train_sample_n": 800,
+  "train_p01_mean": 6.04875,
+  "train_p50_mean": 135.776875,
+  "train_p99_mean": 224.455,
+  "train_near_black_frac": 0.062418394909548564,
+  "kermany_p01_mean": 5.714462299134734,
+  "kermany_p50_mean": 131.48084054388133,
+  "kermany_p99_mean": 206.57849196538936,
+  "kermany_near_black_frac": 0.05210405599673438,
+  "ext_covid_p01_mean": 24.03030303030303,
+  "ext_covid_p50_mean": 138.36363636363637,
+  "ext_covid_p99_mean": 214.42424242424244,
+  "ext_covid_near_black_frac": 0.008018872927106305,
+  "wasserstein_train_vs_kermany": 8.014963935797356,
+  "wasserstein_train_vs_ext_covid": 6.810082325134459
+}

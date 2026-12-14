@@ -1,0 +1,18 @@
+{
+  "total_images": 33920,
+  "missing_masks": 0,
+  "sampled_sizes": {
+    "256x256": 1800
+  },
+  "lateral_tagged_bimcv": 324,
+  "bimcv_subjects": {
+    "train": 1953,
+    "val": 509,
+    "test": 724
+  },
+  "bimcv_cross_split_subject_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

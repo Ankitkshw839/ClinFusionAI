@@ -1,0 +1,23 @@
+{
+  "model": "DenseNet121_CenterCrop_Augs",
+  "seed": 456,
+  "best_val_macro_f1": 0.8008665417664041,
+  "internal_test_macro_f1": 0.783923461047603,
+  "internal_test_ci95": [
+    0.771949143597723,
+    0.7959754870296707
+  ],
+  "external_macro_f1": 0.22410436263010194,
+  "external_ci95": [
+    0.20018911030540573,
+    0.24881064518522247
+  ],
+  "pediatric_false_covid_count": 556,
+  "pediatric_false_covid_rate": 0.6872682323856613,
+  "adult_covid_tp": 5,
+  "adult_covid_sensitivity": 0.15151515151515152,
+  "gradcam_n": 30,
+  "gradcam_outside_lung_count": 12,
+  "gradcam_outside_lung_rate": 0.4,
+  "gradcam_outer_border_count": 12
+}

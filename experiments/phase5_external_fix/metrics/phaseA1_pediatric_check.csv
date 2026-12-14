@@ -1,0 +1,5 @@
+split,total,hawking32_sethy_total,kermany_pediatric_pattern,sethy_covid_pattern,wide_ar_gt_1.25_non_rsna_non_covidqu
+train,21676,84,29,56,78
+val,4672,15,1,14,18
+test,4828,13,0,13,10
+external_test,842,842,809,33,523

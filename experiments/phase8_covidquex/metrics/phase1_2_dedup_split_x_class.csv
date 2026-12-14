@@ -1,0 +1,10 @@
+split,class,n_before,removed_train,removed_val_test,removed_legacy_842,removed_adult_135,removed_cross_split,n_removed_total,n_after
+Train,Normal,6849,5879,4968,779,102,54,6607,242
+Train,Non-COVID Pneumonia,7208,4563,3423,786,36,160,5896,1312
+Train,COVID-19,7658,5497,4352,188,98,25,5983,1675
+Val,Normal,1712,1525,1300,122,20,12,1671,41
+Val,Non-COVID Pneumonia,1802,1135,828,103,11,39,1399,403
+Val,COVID-19,1903,1401,1120,39,25,3,1516,387
+Test,Normal,2140,1686,1387,324,27,0,1938,202
+Test,Non-COVID Pneumonia,2253,1431,1045,114,15,0,1714,539
+Test,COVID-19,2395,1744,1428,64,33,0,1892,503

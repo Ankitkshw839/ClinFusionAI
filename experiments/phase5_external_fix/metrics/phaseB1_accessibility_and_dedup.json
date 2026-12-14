@@ -1,0 +1,52 @@
+{
+  "candidates_evaluated": {
+    "BIMCV-COVID19+": {
+      "accessible": false,
+      "reason": "Requires registration/DTA on BIMCV portal; HF mirror cyd0806/BIMCV-R is gated; valerieyuan/bimcv_covid19_sampled contains metadata only (no image bytes).",
+      "license": "BIMCV-COVID19+ Data Use Agreement"
+    },
+    "COVID-QU-Ex": {
+      "accessible": false,
+      "reason": "Hosted on Kaggle; Kaggle CLI/credentials not configured in environment.",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    "CheXpert / MIMIC-CXR": {
+      "accessible": false,
+      "reason": "Requires Stanford/PhysioNet credentialed access and DTA.",
+      "license": "PhysioNet Credentialed / Stanford Research Use"
+    },
+    "Actualmed-COVID-chestxray-dataset": {
+      "accessible": true,
+      "url": "https://github.com/agchung/Actualmed-COVID-chestxray-dataset",
+      "license": "Open-access GitHub (research use)"
+    },
+    "Figure1-COVID-chestxray-dataset": {
+      "accessible": true,
+      "url": "https://github.com/agchung/Figure1-COVID-chestxray-dataset",
+      "license": "Open-access GitHub (research use)"
+    },
+    "NIH ChestX-ray14 (Sohaibsoussi/NIH-Chest-X-ray-dataset-small)": {
+      "accessible": true,
+      "url": "https://huggingface.co/datasets/Sohaibsoussi/NIH-Chest-X-ray-dataset-small",
+      "license": "CC0 1.0 Public Domain (NIH Clinical Center)"
+    }
+  },
+  "dedup_stats": {
+    "candidates_total": 245,
+    "removed_exact_sha": 0,
+    "removed_phash_le_8": 110,
+    "removed_cos_gt_098": 3,
+    "removed_union": 110,
+    "clean_retained": 135,
+    "clean_by_class": {
+      "Normal": 82,
+      "COVID-19": 36,
+      "Non-COVID Pneumonia": 17
+    },
+    "clean_by_source": {
+      "Actualmed_COVID_CXR": 81,
+      "NIH_ChestXray14": 54
+    }
+  },
+  "manifest_path": "D:\\ClinFusionAI\\experiments\\phase5_external_fix\\manifests\\adult_external_manifest.csv"
+}

@@ -1,0 +1,4 @@
+set,reference_train,n_before,n_removed_sha,n_removed_phash_le8,n_removed_swin_cos_gt098,n_removed_dn_cos_gt098,n_removed,n_after,normal_before,pneumonia_before,covid_before,normal_after,pneumonia_after,covid_after
+Legacy_External_842,vs_orig_train,842,0,143,0,0,143,699,304,505,33,225,466,8
+Legacy_External_842,vs_clean_train,842,0,126,0,0,126,716,304,505,33,240,468,8
+Adult_External_135,vs_clean_train,135,0,70,4,0,70,65,82,17,36,36,6,23

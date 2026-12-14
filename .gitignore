@@ -30,8 +30,9 @@ outputs/
 
 # Datasets (large external/raw data & embedded repos)
 datasets/
+experiments/phase5_external_fix/external_adult_data/
 
-# Large model weights / checkpoints / vector DBs / indices
+# Large model weights / checkpoints / vector DBs / indices / cached arrays
 models/Qwen2.5-1.5B-Instruct/
 checkpoints/
 vector_db/
@@ -44,6 +45,8 @@ embeddings/
 *.onnx
 *.h5
 *.index
+*.npy
+*.npz
 
 # Oversized generated CSV reports (>100MB GitHub limit)
 duplicate_detection_report.csv

@@ -1,0 +1,19 @@
+{
+  "train_orig_n": 21676,
+  "train_removed_kermany_n": 29,
+  "train_clean_n": 21647,
+  "train_removed_labels": {
+    "Non-COVID Pneumonia": 16,
+    "Normal": 13
+  },
+  "val_orig_n": 4672,
+  "val_removed_kermany_n": 1,
+  "val_clean_n": 4671,
+  "val_removed_labels": {
+    "Non-COVID Pneumonia": 1
+  },
+  "exact_sha_overlap_with_ext809": 0,
+  "phash_le_8_overlap_with_ext809": 9,
+  "phash_eq_0_overlap_with_ext809": 0,
+  "min_phash_dist": 4
+}

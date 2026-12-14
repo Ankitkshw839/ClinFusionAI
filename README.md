@@ -188,6 +188,10 @@ The `experiments/` directory documents a rigorous, multi-phase empirical audit a
 | **Phase 4, 4.1–4.2** | `phase4_retrieval_rag`, `phase4_external_validation`, `phase4_1_corrective_audit`, `phase4_2_corrective_audit` | FAISS visual retrieval (600 queries vs 6,000 gallery), BM25 vs MiniLM RAG retrieval, evidence-constrained LLM proposition audit, and locked external validation ($N=842$) |
 | **Phase 5, 5.1, 5.1.1** | `phase5_ablation_statistical_analysis`, `phase5_1_independent_verification`, `phase5_1_1_final_numerical_reconciliation` | Paired statistical tests, confidence intervals, ablation studies, and final numerical reconciliation |
 | **Phase 6 & 6.10** | `phase6_manuscript_preparation`, `phase6_10_final_manuscript_corrections` | Claim ledger, evidence inventory, manuscript drafts (`v1`–`v3`), reference verification audit, and final audit reports |
+| **Phase 5 (Ext. Fix)** | `phase5_external_fix` | Root-cause diagnosis of external collapse (pediatric/source confounding, Grad-CAM border shortcuts), adult 3-class external set (`Actualmed` + `NIH`), Mahalanobis OOD gate + Config D wrapper (`SafeClinFusionGate`) |
+| **Phase 6 (Dedup Fix)** | `phase6_fix` | Fixed `int32` pHash Hamming regression unit test (`tests/test_phash.py`), all-vs-all training deduplication (`842 → 699`, `135 → 65`), and corrected full vs. deduplicated external metrics |
+| **Phase 7 (Clean Base)** | `phase7_improve` | 3-seed (`42/123/456`) clean DenseNet121 baseline on `train_manifest_clean.csv` (`21,647`), establishing clean internal (`0.8226`), adult-dedup (`0.8108` CN-AUC), and pediatric (`82.67%` false-COVID) baselines |
+| **Phase 8 (COVID-QU-Ex)** | `phase8_covidquex` | COVID-QU-Ex (`33,920`) deduplication (`83.5%` overlap), lung-mask shortcut proof (`0.977` `BgOnly` AUC), border/embedding source probes, pediatric contamination audit, 3-seed lung-masked training (`Arm C-NoCQX` / `Audited Arm C`), temperature scaling, and Mahalanobis gate refresh |
 
 ---
 
@@ -284,6 +288,37 @@ All metrics, graphs, and statistical proofs below are computed directly from the
 | **Step 3: +Visual Retrieval** | `ImageRetrievalIndex` (FAISS) | **69.17%** P@1 / **0.7938** MRR (DenseNet121) | Visual similarity does not verify diagnostic correctness if query embedding is shifted; 60.7 ms full pipeline latency |
 | **Step 4: +Medical RAG** | `MedicalRAG` (BM25 / MiniLM) | **0.9361** mAP / **95.83%** P@1 (BM25) | Small curated corpus ($N=12$ docs); conditions on upstream predicted class $\hat{y}$ rather than ground truth |
 | **Step 5: Full System** | `Qwen2.5-1.5B-Instruct` (Config D) | **91.70%** factual consistency, **2.50%** hallucination, **13.04%** unsupported claims | **Cascading Error Vulnerability:** $P(\text{False Report} \mid \text{Classifier Error}) = 1.00$ ($888/4,828$ internal errors propagate 100% into fluent cited reports) |
+
+---
+
+### 9.6 External Validation Fix, Shortcut Diagnosis, Pediatric Audit & Mahalanobis Gate (Phases 5–8)
+> **Proof Artifacts & Reports:** [`phase5_external_fix/report.md`](experiments/phase5_external_fix/report.md) | [`phase6_fix/phase1_summary.md`](experiments/phase6_fix/phase1_summary.md) | [`phase7_improve/phase1_summary.md`](experiments/phase7_improve/phase1_summary.md) | [`phase8_covidquex/report.md`](experiments/phase8_covidquex/report.md) | [`phase8_covidquex/audit_summary.md`](experiments/phase8_covidquex/audit_summary.md)
+
+1. **Why Legacy External Validation Collapsed (`N=842`):**
+   - `809` images were Kermany pediatric scans (ages 1–5, wide aspect ratio `1.38±0.24`) vs. `33` adult web-scraped COVID-19 scans (`3.9%` prevalence).
+   - Grad-CAM on 30 random pediatric false-COVID cases showed **90.0% (27/30)** of Swin-Tiny and **80.0% (24/30)** of DenseNet121 peak activations fell **outside the lung region** (letterbox bars, outer borders, shoulders).
+   - After fixing a `uint8` pHash underflow bug (`tests/test_phash.py`) and deduplicating against all `21,676` training scans, `143/842` (`25/33` COVID-19) overlapped training (`n=8` clean COVID-19 left, sensitivity `25.0%`).
+
+![Grad-CAM Outside-Lung Shortcuts](experiments/phase5_external_fix/figures/phaseA5_gradcam_swin_tiny.png)
+
+2. **Lung-Mask Shortcut Proof & Source Probes (`phase8_covidquex`):**
+   - Evaluating the 3-seed Phase 1 clean DenseNet121 baseline on `Internal_Test_4828` with TorchXRayVision PSPNet lung masks (`area = 0.304±0.074`) showed that **blacking out the lungs completely (`background_only`) retained `0.9772 ± 0.0027` COVID-19 ROC-AUC** (`94.7%` sensitivity), whereas keeping **only the lungs (`lungs_only`)** collapsed COVID-19 ROC-AUC to **`0.6203 ± 0.0828`**.
+   - Outer 16-pixel border strips alone (`208-D`, zero lung pixels) predicted internal dataset source with **`87.5%`** accuracy and `BIMCV_COVID19` vs. `unknown` in COVID-QU-Ex with **`0.9435` COVID-19 ROC-AUC** (`0.9844` from frozen embeddings).
+
+![Lung-Mask Shortcut Bars](experiments/phase8_covidquex/figures/phase2_lung_mask_shortcut_bars.png)
+
+3. **COVID-QU-Ex Overlap & Pediatric Contamination Audit:**
+   - Of `33,920` COVID-QU-Ex scans, **`83.5%` (`28,323`)** overlapped existing splits (`pHash ≤ 8` / `cos > 0.98` / `SHA256`).
+   - A frozen-embedding pediatric probe (`Kermany 809` vs. `2,000 internal adult Normal/Pneumonia`) flagged **`98.1%` (`1,287/1,312`)** of remaining CQX Train Non-COVID Pneumonia and **`88.0%` (`213/242`)** of Normal as resized (`256×256`) Kermany pediatric scans. Pre-audit `Arm B`/`Arm C` runs are **retracted** in `phase8_covidquex/report.md`.
+
+![Top-100 Pediatric Probe Hits in COVID-QU-Ex](experiments/phase8_covidquex/figures/audit_top100_pediatric_probe.png)
+
+4. **Mitigations (3 Seeds: `42, 123, 456`, Mean ± SD) & Mahalanobis Gate Refresh:**
+   - **Lung-only masking (`Arm C-NoCQX`, clean train only):** Cut `BgOnly` shortcut AUC (`0.977 → 0.764`), halved pediatric false-COVID (`82.7% → 36.5%`) without pediatric training data, and reduced adult external gate false-abstention (`23.7% → 9.2%`), though it did not improve adult external COVID-vs-Normal AUC (`0.811 → 0.748`).
+   - **Temperature scaling (`val_clean` only):** Reduced `Arm C-NoCQX` internal ECE `0.0740 → 0.0145 ± 0.0037` ($T=1.653$) and `Adult_Ext_Dedup_65` ECE `0.3170 → 0.2507 ± 0.0601`.
+   - **Class-conditional Mahalanobis gate:** On the unmasked baseline (`phase5_external_fix`), achieved **`0.9750` AUROC** (`86.5%` pediatric abstention at `4.9%` in-dist false abstention, cutting pediatric cascading errors `100% → 9.1%` with Config D). On the masked `Arm C-NoCQX` embeddings, gate AUROC dropped to `0.8190 ± 0.0220` (`38.1%` pediatric abstention, `9.2%` adult external abstention), motivating a decoupled unmasked-gate + masked-classifier architecture.
+
+![Mahalanobis OOD Gate Distributions](experiments/phase8_covidquex/figures/phase4_mahalanobis_gate_distributions.png)
 
 ---
 
